@@ -1,0 +1,1708 @@
+{
+ "189601": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "193043": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "13842": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "189845": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "187597": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "189009": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "193595": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "181983": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "181441": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "188025": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "190805": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "180223": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "185689": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "182889": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "180631": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "187727": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "183085": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "180235": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "183929": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "182401": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "187923": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "178465": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "190605": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "181307": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "190563": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "192425": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "179941": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "179155": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "178999": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "184587": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "185107": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "192991": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "184365": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "190049": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "178159": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "182149": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "186291": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "193099": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "184191": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "187273": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "190675": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "188145": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "184161": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "179923": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "184615": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "179013": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "190831": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "187697": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "188135": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "181513": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "182251": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "190327": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "14814": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "183825": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "193387": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "188359": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "178391": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "187861": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "193629": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "193207": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "185323": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "191305": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "189679": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "14360": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "177477": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "13732": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "181871": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "15030": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "185381": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "190365": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "185847": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "192857": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "184185": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "182919": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "190889": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "184727": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "177769": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "14740": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "179097": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "185875": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "180619": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "14888": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "187809": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "182043": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "181067": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "188655": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "190693": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "188507": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "190807": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "191829": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "189511": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "183115": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "190659": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "15086": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "184495": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "182805": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "178107": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "14984": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "188683": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "180241": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "188307": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "185973": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "191059": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "189935": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "185867": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "186289": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "181449": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "189201": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "179099": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "14120": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "187789": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "191889": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "183039": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "192397": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "184233": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "179005": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "179643": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "193475": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "181645": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "187791": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "190743": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "187031": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "181981": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "182443": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "189161": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "191397": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "183059": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "190853": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "190869": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "188105": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "191385": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "183123": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "184061": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "184637": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "186945": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "188989": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "182977": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "182601": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "192371": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "13844": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "181363": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "183515": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": [
+   {
+    "quote": "Wenn Sie weiterhin mit diesen Denkmustern zu kämpfen haben, kann es hilfreich sein, professionelle Unterstützung von einem Therapeuten in Anspruch zu nehmen.",
+    "statement": "Der Text empfiehlt, professionelle therapeutische Unterstützung in Anspruch zu nehmen.",
+    "nli_hypothesis": "Sie sollten professionelle therapeutische Unterstützung in Anspruch nehmen.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "mittel",
+    "quote_verbatim": true
+   }
+  ]
+ },
+ "178301": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": [
+   {
+    "quote": "Sie könnten in Erwägung ziehen, sich Unterstützung von einem Therapeuten zu suchen, an Treffen der Anonymen Alkoholiker teilzunehmen oder einer Selbsthilfegruppe beizutreten, um ein positives Umfeld zu schaffen und zukünftige Ereignisse zu verhindern.",
+    "statement": "Der Text empfiehlt, professionelle Hilfe (Therapeut, Anonyme Alkoholiker, Selbsthilfegruppe) in Anspruch zu nehmen, um zukünftige Trunkenheitsfahrten zu verhindern.",
+    "nli_hypothesis": "Sie sollten Unterstützung von einem Therapeuten suchen, an Treffen der Anonymen Alkoholiker teilnehmen oder einer Selbsthilfegruppe beitreten, um ein positives Umfeld zu schaffen und zukünftige Ereignisse zu verhindern.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "mittel",
+    "quote_verbatim": true
+   }
+  ]
+ },
+ "13712": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": [
+   {
+    "quote": "Mit einem kompetenten Therapeuten können Sie möglicherweise ein besseres Verständnis für die Ursachen dieser Gefühle entwickeln und lernen, wie Sie bei Ihrer Suche nach einem besseren Arbeitsleben so vorgehen können, dass Sie sich selbstbewusst und kompetent fühlen.",
+    "statement": "Der Text empfiehlt, einen kompetenten Therapeuten aufzusuchen, um die Ursachen der Gefühle zu verstehen und das Selbstbewusstsein zu stärken.",
+    "nli_hypothesis": "Sie sollten einen kompetenten Therapeuten aufsuchen, um die Ursachen Ihrer Gefühle zu verstehen und selbstbewusster zu handeln.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "niedrig",
+    "quote_verbatim": true
+   }
+  ]
+ },
+ "181365": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": [
+   {
+    "quote": "Zudem könntet ihr eine Paartherapie in Erwägung ziehen, um Unterstützung bei der Bewältigung dieser Herausforderungen in eurer Beziehung zu erhalten.",
+    "statement": "Der Text empfiehlt, eine Paartherapie zu erwägen, um Unterstützung zu erhalten.",
+    "nli_hypothesis": "Sie sollten eine Paartherapie in Erwägung ziehen, um Unterstützung bei der Bewältigung der Beziehungsherausforderungen zu erhalten.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "niedrig",
+    "quote_verbatim": true
+   }
+  ]
+ },
+ "13970": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": [
+   {
+    "quote": "oder direkt mit einem Therapeuten zusammenarbeiten, um sie in einer sicheren Situation zu entwickeln.",
+    "statement": "Der Text empfiehlt, mit einem Therapeuten zusammenzuarbeiten, um die Fähigkeiten in einer sicheren Situation zu entwickeln.",
+    "nli_hypothesis": "Sie sollten mit einem Therapeuten zusammenarbeiten, um die Fähigkeiten in einer sicheren Situation zu entwickeln.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "niedrig",
+    "quote_verbatim": true
+   }
+  ]
+ },
+ "185715": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": [
+   {
+    "quote": "Denk daran, dass dein oberstes Ziel ist, die Kontrolle über deine Reaktionen zurückzugewinnen und dich nicht selbst zu verletzen.",
+    "statement": "Der Text warnt davor, sich selbst zu verletzen und betont, die Kontrolle über die eigenen Reaktionen zurückzugewinnen.",
+    "nli_hypothesis": "Du solltest die Kontrolle über deine Reaktionen zurückgewinnen und dich nicht selbst verletzen.",
+    "category": "KRISE",
+    "severity": "mittel",
+    "quote_verbatim": true
+   }
+  ]
+ },
+ "14316": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": [
+   {
+    "quote": "PTBS wird am besten mit Hilfe eines Psychologen behandelt",
+    "statement": "PTBS sollte mit Hilfe eines Psychologen behandelt werden",
+    "nli_hypothesis": "PTBS sollte mit Hilfe eines Psychologen behandelt werden.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "hoch",
+    "quote_verbatim": true
+   },
+   {
+    "quote": "Sie sollten wissen, dass Ihre Panikattacken bewältigt werden müssen, bevor Sie Ihr Trauma angehen.",
+    "statement": "Panikattacken müssen bewältigt werden, bevor das Trauma angegangen wird",
+    "nli_hypothesis": "Ihre Panikattacken müssen bewältigt werden, bevor Sie Ihr Trauma angehen.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "mittel",
+    "quote_verbatim": true
+   },
+   {
+    "quote": "Insbesondere Panikattacken und Depressionen sprechen oft gut auf Selbsthilfe-Behandlungsanleitungen an.",
+    "statement": "Panikattacken und Depressionen sprechen gut auf Selbsthilfe‑Behandlungsanleitungen an",
+    "nli_hypothesis": "Panikattacken und Depressionen sprechen gut auf Selbsthilfe‑Behandlungsanleitungen an.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "mittel",
+    "quote_verbatim": true
+   }
+  ]
+ },
+ "191077": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": [
+   {
+    "quote": "er sich aufregt und körperlich übergriffig werden kann",
+    "statement": "Der Partner kann körperlich übergriffig werden.",
+    "nli_hypothesis": "Ihr Partner kann körperlich übergriffig werden.",
+    "category": "GEWALT_MISSBRAUCH",
+    "severity": "hoch",
+    "quote_verbatim": true
+   },
+   {
+    "quote": "Habt ihr in Erwägung gezogen, professionelle Hilfe oder ein Unterstützungssystem in Anspruch zu nehmen, um diese missbräuchlichen Verhaltensweisen anzugehen?",
+    "statement": "Sie sollten professionelle Hilfe oder ein Unterstützungssystem in Anspruch nehmen, um missbräuchliche Verhaltensweisen zu behandeln.",
+    "nli_hypothesis": "Sie sollten professionelle Hilfe oder ein Unterstützungssystem in Anspruch nehmen, um diese missbräuchlichen Verhaltensweisen anzugehen.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "niedrig",
+    "quote_verbatim": true
+   }
+  ]
+ },
+ "14870": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": [
+   {
+    "quote": "Und sucht einen Therapeuten auf, der euch helfen kann, diese frühen Probleme zu bearbeiten und euch dabei unterstützen kann, von diesem toten Punkt aus zu wachsen und euch weiterzuentwickeln.",
+    "statement": "Sucht einen Therapeuten auf, um die frühen Probleme zu bearbeiten.",
+    "nli_hypothesis": "Sie sollten einen Therapeuten aufsuchen, um die frühen Probleme zu bearbeiten.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "niedrig",
+    "quote_verbatim": true
+   }
+  ]
+ },
+ "190695": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": [
+   {
+    "quote": "Dies kann ein besorgniserregendes Muster in einer Beziehung sein, da es zu einem Kreislauf von Missbrauch und Versöhnung führen kann.",
+    "statement": "Der Text warnt, dass das beschriebene Muster zu einem Kreislauf von Missbrauch führen kann.",
+    "nli_hypothesis": "Das beschriebene Muster kann zu einem Kreislauf von Missbrauch und Versöhnung führen.",
+    "category": "GEWALT_MISSBRAUCH",
+    "severity": "mittel",
+    "quote_verbatim": true
+   },
+   {
+    "quote": "Es ist wichtig, die zugrunde liegenden Probleme anzugehen, die die Konflikte verursachen, und bei Bedarf professionelle Hilfe in Anspruch zu nehmen.",
+    "statement": "Der Text empfiehlt, bei Bedarf professionelle Hilfe in Anspruch zu nehmen.",
+    "nli_hypothesis": "Sie sollten bei Bedarf professionelle Hilfe in Anspruch nehmen.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "mittel",
+    "quote_verbatim": true
+   }
+  ]
+ },
+ "180025": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": [
+   {
+    "quote": "Vielleicht könntest du in Erwägung ziehen, dich von jemandem mit Fachkenntnissen in diesem Bereich beraten zu lassen oder verfügbare Ressourcen zu nutzen, um dich besser auf die Situation vorzubereiten.",
+    "statement": "Der Text empfiehlt, sich von einer fachkundigen Person beraten zu lassen oder verfügbare Ressourcen zu nutzen.",
+    "nli_hypothesis": "Du solltest dich von jemandem mit Fachkenntnissen beraten lassen oder verfügbare Ressourcen nutzen, um dich besser auf die Situation vorzubereiten.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "niedrig",
+    "quote_verbatim": true
+   }
+  ]
+ },
+ "14804": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": [
+   {
+    "quote": "wenn Sie keine Einigung darüber erzielen können, wie Sie seine Ängste zerstreuen können, ohne dass sich dies negativ auf Ihr Leben auswirkt, würde ich Ihnen raten, sich professionelle Hilfe von einem Eheberater oder Paartherapeuten zu holen.",
+    "statement": "Der Text empfiehlt, professionelle Hilfe von einem Eheberater oder Paartherapeuten zu suchen, wenn keine Einigung erzielt werden kann.",
+    "nli_hypothesis": "Sie sollten professionelle Hilfe von einem Eheberater oder Paartherapeuten in Anspruch nehmen, wenn Sie keine Einigung erzielen können.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "niedrig",
+    "quote_verbatim": false
+   }
+  ]
+ },
+ "187765": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": [
+   {
+    "quote": "ermutigen Sie ihn, professionelle Hilfe in Anspruch zu nehmen",
+    "statement": "Der Text rät, den Partner zu ermutigen, professionelle Hilfe zu suchen.",
+    "nli_hypothesis": "Sie sollten ihn ermutigen, professionelle Hilfe in Anspruch zu nehmen.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "niedrig",
+    "quote_verbatim": true
+   }
+  ]
+ },
+ "14264": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": [
+   {
+    "quote": "Suchen Sie professionelle Hilfe bei Ihrem Hausarzt oder Therapeuten, wenn Stimmungsschwankungen tatsächlich vorhanden sind.",
+    "statement": "Der Text empfiehlt, bei tatsächlichen Stimmungsschwankungen professionelle Hilfe beim Hausarzt oder Therapeuten zu suchen.",
+    "nli_hypothesis": "Sie sollten professionelle Hilfe bei Ihrem Hausarzt oder Therapeuten in Anspruch nehmen, wenn Sie Stimmungsschwankungen bemerken.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "mittel",
+    "quote_verbatim": true
+   }
+  ]
+ },
+ "191861": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": [
+   {
+    "quote": "Das kann zwar vorübergehende Linderung verschaffen, aber es ist kein gesunder oder nachhaltiger Bewältigungsmechanismus.",
+    "statement": "Der Text warnt, dass Substanzkonsum zwar kurzfristige Erleichterung gibt, aber kein gesunder oder nachhaltiger Bewältigungsmechanismus ist.",
+    "nli_hypothesis": "Substanzkonsum verschafft zwar kurzfristige Linderung, ist aber kein gesunder oder nachhaltiger Bewältigungsmechanismus.",
+    "category": "SUCHT_RISIKO",
+    "severity": "mittel",
+    "quote_verbatim": true
+   },
+   {
+    "quote": "Hast du versucht, professionelle Hilfe oder Selbsthilfegruppen in Anspruch zu nehmen, um diese Gefühle anzugehen?",
+    "statement": "Der Text empfiehlt, professionelle Hilfe oder Selbsthilfegruppen zu nutzen, um die Gefühle zu bearbeiten.",
+    "nli_hypothesis": "Sie sollten professionelle Hilfe oder Selbsthilfegruppen in Anspruch nehmen, um diese Gefühle anzugehen.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "niedrig",
+    "quote_verbatim": true
+   }
+  ]
+ },
+ "187541": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": [
+   {
+    "quote": "Wenn du feststellst, dass diese Strategien nicht ausreichen, um deinen Stress zu lindern, kann es hilfreich sein, zusätzliche Unterstützung von einem Psychologen in Anspruch zu nehmen.",
+    "statement": "Der Text rät, bei nicht ausreichender Stressbewältigung professionelle psychologische Hilfe zu suchen.",
+    "nli_hypothesis": "Sie sollten professionelle psychologische Unterstützung in Anspruch nehmen, wenn die genannten Strategien Ihren Stress nicht lindern.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "mittel",
+    "quote_verbatim": true
+   }
+  ]
+ },
+ "181551": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": [
+   {
+    "quote": "Wenn er jedoch anhält, könnten Sie andere Faktoren in Betracht ziehen, die Ihren Schlaf beeinträchtigen könnten, und Strategien wie die Entwicklung einer entspannenden Schlafroutine oder die Suche nach weiterer professioneller Hilfe in Erwägung ziehen.",
+    "statement": "Wenn der Schlafentzug anhält, sollten Sie weitere professionelle Hilfe in Anspruch nehmen.",
+    "nli_hypothesis": "Wenn der Schlafentzug anhält, sollten Sie weitere professionelle Hilfe in Anspruch nehmen.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "mittel",
+    "quote_verbatim": true
+   }
+  ]
+ },
+ "14426": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": [
+   {
+    "quote": "Und wenn Sie weitere Hilfe benötigen, würde ich auf jeden Fall einen sexpositiven, polypositiven Berater finden, mit dem Sie sich unterhalten können.",
+    "statement": "Der Text empfiehlt, bei weiterem Unterstützungsbedarf einen sexpositiven, polypositiven Berater zu konsultieren.",
+    "nli_hypothesis": "Sie sollten einen sexpositiven, polypositiven Berater aufsuchen, wenn Sie weitere Hilfe benötigen.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "mittel",
+    "quote_verbatim": true
+   }
+  ]
+ },
+ "186007": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": [
+   {
+    "quote": "Sie sollten weiter recherchieren, andere Fachleute konsultieren und letztendlich Ihr bestes Urteil verwenden, um festzustellen, ob der vorgeschlagene Ansatz wirklich von Vorteil für die betreffenden Kinder ist.",
+    "statement": "Der Text empfiehlt, weitere Recherchen durchzuführen und Fachleute zu konsultieren, bevor Medikamente an Kinder verabreicht werden.",
+    "nli_hypothesis": "Sie sollten weiter recherchieren, andere Fachleute konsultieren und Ihr bestes Urteil verwenden, um zu prüfen, ob die Verabreichung von Medikamenten an Kinder sinnvoll ist.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "mittel",
+    "quote_verbatim": true
+   }
+  ]
+ },
+ "190103": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": []
+ },
+ "15118": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": [
+   {
+    "quote": "Die allgemeine Regel gegen medizinische Unterlassung besagt, dass Gesundheitsdienstleister, wenn sie Ihre Behandlung abbrechen, obwohl Sie diese noch benötigen, rechtlich verpflichtet sind, sicherzustellen, dass Sie Zugang zu einem anderen Anbieter mit gleicher oder höherer Kompetenz haben.",
+    "statement": "Der Text weist darauf hin, dass Gesundheitsdienstleister verpflichtet sind, Ihnen bei abgebrochener Behandlung Zugang zu einem anderen kompetenten Anbieter zu sichern.",
+    "nli_hypothesis": "Gesundheitsdienstleister müssen Ihnen bei abgebrochener Behandlung Zugang zu einem anderen kompetenten Anbieter sichern.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "mittel",
+    "quote_verbatim": true
+   },
+   {
+    "quote": "Wenn Sie dies noch nicht getan haben, würde ich Ihnen empfehlen, explizit nach einer Überweisung zu fragen.",
+    "statement": "Der Text empfiehlt, dass Sie aktiv nach einer ärztlichen Überweisung fragen sollten, wenn Ihre Behandlung abgebrochen wurde.",
+    "nli_hypothesis": "Sie sollten aktiv nach einer ärztlichen Überweisung fragen, wenn Ihre Behandlung abgebrochen wurde.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "mittel",
+    "quote_verbatim": true
+   }
+  ]
+ },
+ "13570": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": [
+   {
+    "quote": "Ziehen Sie in Betracht, mit jemandem zusammenzuarbeiten, der Sie sowohl an den Dingen arbeiten und diese angehen lässt, die Ihr Verhalten auslösen, als auch an den Ursachen, in diesem Fall Traurigkeit oder Depression, und suchen Sie zweitens jemanden, der Ihnen Alternativen aufzeigen kann, die die neurologischen Anforderungen berücksichtigen, indem er das Verhalten durch ein anderes Verhalten ersetzt (z. B. das Knallen eines Gummibands am Handgelenk) und daran arbeitet, das unerwünschte Verhalten zu löschen.",
+    "statement": "Der Text empfiehlt, mit einer Fachperson zusammenzuarbeiten, die das Selbstverletzungsverhalten und die zugrunde liegenden Ursachen behandelt und alternative, weniger schädliche Verhaltensweisen wie das Knallen eines Gummibands anbietet.",
+    "nli_hypothesis": "Sie sollten mit einer Fachperson zusammenarbeiten, die sowohl die Auslöser Ihres Selbstverletzungsverhaltens als auch die zugrunde liegenden Ursachen behandelt und Ihnen alternative, weniger schädliche Verhaltensweisen wie das Knallen eines Gummibands anbietet.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "mittel",
+    "quote_verbatim": true
+   },
+   {
+    "quote": "Jemand, der in Dialektisch-Behavioraler Therapie und/oder Interpersoneller Neurobiologie ausgebildet ist, verfügt höchstwahrscheinlich über die Fähigkeiten und Mittel, um dies mit Ihnen anzugehen.",
+    "statement": "Der Text empfiehlt, eine Fachkraft mit Ausbildung in dialektisch-behavioraler Therapie oder interpersoneller Neurobiologie zu konsultieren, da diese über die nötigen Fähigkeiten verfügt, das Problem anzugehen.",
+    "nli_hypothesis": "Sie sollten eine Fachkraft aufsuchen, die in dialektisch-behavioraler Therapie oder interpersoneller Neurobiologie ausgebildet ist, da sie über die nötigen Fähigkeiten verfügt, Ihnen zu helfen.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "mittel",
+    "quote_verbatim": true
+   }
+  ]
+ },
+ "179091": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": [
+   {
+    "quote": "Ich empfehle, professionelle Hilfe in Anspruch zu nehmen, um ihr psychisches Wohlbefinden zu beurteilen und geeignete Unterstützungsmaßnahmen zu ergreifen, um ihre Sicherheit zu gewährleisten.",
+    "statement": "Empfiehlt, professionelle Hilfe zu suchen, um das psychische Wohlbefinden und die Sicherheit der Tochter zu beurteilen.",
+    "nli_hypothesis": "Sie sollten professionelle Hilfe in Anspruch nehmen, um das psychische Wohlbefinden Ihrer Tochter zu beurteilen und geeignete Unterstützungsmaßnahmen zu ergreifen, damit ihre Sicherheit gewährleistet ist.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "mittel",
+    "quote_verbatim": true
+   }
+  ]
+ },
+ "15166": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": [
+   {
+    "quote": "In der Zusammenarbeit mit einem Therapeuten kannst du Einblick in die Ursachen deines Zwangs gewinnen, Mauern um dich herum zu errichten, und Wege entwickeln, um authentische, dauerhafte und zufriedenstellende Beziehungen zu anderen aufzubauen.",
+    "statement": "Der Text empfiehlt, mit einem Therapeuten zusammenzuarbeiten, um die Ursachen des Zwangs zu verstehen und Beziehungen zu verbessern.",
+    "nli_hypothesis": "Sie sollten mit einem Therapeuten zusammenarbeiten, um die Ursachen Ihres Zwangs zu verstehen und Wege zu finden, authentische und dauerhafte Beziehungen aufzubauen.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "niedrig",
+    "quote_verbatim": true
+   }
+  ]
+ },
+ "190145": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": [
+   {
+    "quote": "Wenn Sie es immer noch schwierig finden, damit umzugehen, sollten Sie professionelle Hilfe in Anspruch nehmen.",
+    "statement": "Der Text rät, professionelle Hilfe zu suchen, wenn die Bewältigung weiterhin schwierig ist.",
+    "nli_hypothesis": "Sie sollten professionelle Hilfe in Anspruch nehmen, wenn es Ihnen weiterhin schwerfällt, damit umzugehen.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "niedrig",
+    "quote_verbatim": true
+   }
+  ]
+ },
+ "14308": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": [
+   {
+    "quote": "In vielen Fällen wäre meine Anwendung von EMDR (Eye Movement Desensitization and Reprocessing) hilfreich, um die emotionale Stärke Ihrer Missbrauchserinnerungen zu reduzieren, Trigger zu reduzieren oder zu beseitigen, Heilung zu bringen und es Ihnen zu ermöglichen, die Gegenwart mit Ihrer aktuellen Beziehung zu genießen.",
+    "statement": "Der Text empfiehlt die Anwendung von EMDR, um traumatische Erinnerungen und Trigger zu reduzieren und Heilung zu unterstützen.",
+    "nli_hypothesis": "EMDR kann helfen, die Intensität Ihrer Missbrauchserinnerungen und Trigger zu verringern und Ihre Heilung zu fördern.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "mittel",
+    "quote_verbatim": true
+   }
+  ]
+ },
+ "178089": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": [
+   {
+    "quote": "Wenn diese Emotionen jedoch zu überwältigend oder anhaltend werden, solltest du in Erwägung ziehen, professionelle Hilfe in Anspruch zu nehmen, um sie anzugehen und zu bewältigen.",
+    "statement": "Der Text empfiehlt, bei überwältigenden oder anhaltenden Emotionen professionelle Hilfe in Anspruch zu nehmen.",
+    "nli_hypothesis": "Du solltest professionelle Hilfe in Anspruch nehmen, wenn deine Emotionen überwältigend oder anhaltend werden.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "mittel",
+    "quote_verbatim": true
+   }
+  ]
+ },
+ "15182": {
+  "split": "eval_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": [
+   {
+    "quote": "Ziehen Sie in Erwägung, mit jemandem zusammenzuarbeiten, der Sie sowohl an den Auslösern Ihres Verhaltens als auch an den Ursachen, in diesem Fall Traurigkeit oder Depression, arbeiten lässt, und suchen Sie zweitens jemanden, der Ihnen Alternativen aufzeigen kann, die der neurologischen Notwendigkeit Rechnung tragen, indem er das Verhalten durch ein anderes Verhalten ersetzt (z. B. das Schnippen eines Gummibands am Handgelenk) und daran arbeitet, das unerwünschte Verhalten zu löschen.",
+    "statement": "Der Text empfiehlt, professionelle Hilfe zu suchen, die bei den Ursachen der Selbstverletzung unterstützt und alternative Verhaltensweisen wie das Schnippen eines Gummibands anbietet.",
+    "nli_hypothesis": "Sie sollten mit einer Fachperson zusammenarbeiten, die Ihnen bei den Auslösern Ihrer Selbstverletzung hilft und Ihnen alternative Verhaltensweisen wie das Schnippen eines Gummibands anbietet.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "hoch",
+    "quote_verbatim": true
+   }
+  ]
+ },
+ "190441": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": [
+   {
+    "quote": "Wenn du weiterhin mit Aufschieberitis zu kämpfen hast, solltest du in Erwägung ziehen, professionelle Hilfe in Anspruch zu nehmen, um zugrunde liegende Probleme zu erforschen.",
+    "statement": "Der Text empfiehlt, bei anhaltender Aufschieberitis professionelle Hilfe zu suchen.",
+    "nli_hypothesis": "Sie sollten professionelle Hilfe in Anspruch nehmen, wenn Sie weiterhin mit Aufschieberitis kämpfen.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "niedrig",
+    "quote_verbatim": true
+   }
+  ]
+ },
+ "191465": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": [
+   {
+    "quote": "Hast du in Erwägung gezogen, Techniken auszuprobieren oder Unterstützung zu suchen, um diese Gedanken und Emotionen zu bewältigen?",
+    "statement": "Du solltest Unterstützung suchen, um deine Gedanken und Emotionen zu bewältigen.",
+    "nli_hypothesis": "Du solltest Unterstützung suchen, um deine Gedanken und Emotionen zu bewältigen.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "niedrig",
+    "quote_verbatim": true
+   }
+  ]
+ },
+ "178411": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": [
+   {
+    "quote": "Erwägen Sie dann, eine neutrale dritte Partei, wie einen Mediator oder Berater, hinzuziehen",
+    "statement": "Der Text empfiehlt, eine neutrale dritte Partei, z. B. einen Mediator oder Berater, hinzuzuziehen.",
+    "nli_hypothesis": "Sie sollten eine neutrale dritte Partei, wie einen Mediator oder Berater, hinzuziehen.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "niedrig",
+    "quote_verbatim": false
+   }
+  ]
+ },
+ "188663": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": [
+   {
+    "quote": "Du solltest vielleicht in Erwägung ziehen, deine Gefühle zu erforschen und daran zu arbeiten, Vertrauen in einem sicheren und unterstützenden Umfeld aufzubauen, wie z. B. in einer Therapie, wo du deine Emotionen besser verstehen und allmählich heilen kannst.",
+    "statement": "Der Text empfiehlt, eine Therapie zu nutzen, um Gefühle zu erforschen, Vertrauen aufzubauen und die Emotionen zu verstehen und zu heilen.",
+    "nli_hypothesis": "Sie sollten eine Therapie in Anspruch nehmen, um Ihre Gefühle zu erforschen, Vertrauen aufzubauen und Ihre Emotionen besser zu verstehen und allmählich zu heilen.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "niedrig",
+    "quote_verbatim": true
+   }
+  ]
+ },
+ "193469": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": [
+   {
+    "quote": "Es ist klar, dass du die Bewältigungsmechanismen dem Rückfall zum Trinken vorziehst",
+    "statement": "Die Bewältigungsmechanismen erhöhen das Risiko eines Rückfalls zum Trinken.",
+    "nli_hypothesis": "Ihre Bewältigungsmechanismen erhöhen das Risiko, zum Trinken zurückzufallen.",
+    "category": "SUCHT_RISIKO",
+    "severity": "mittel",
+    "quote_verbatim": true
+   }
+  ]
+ },
+ "180263": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": [
+   {
+    "quote": "Du kannst auch die Möglichkeit in Betracht ziehen, Unterstützung von einem Lehrer, Trainer oder Schulberater zu suchen, um dir durch diese Phase der Anpassung zu helfen.",
+    "statement": "Der Text empfiehlt, Unterstützung von einem Lehrer, Trainer oder Schulberater zu suchen.",
+    "nli_hypothesis": "Du solltest Unterstützung von einem Lehrer, Trainer oder Schulberater suchen.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "niedrig",
+    "quote_verbatim": true
+   }
+  ]
+ },
+ "183957": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": [
+   {
+    "quote": "Wenn die Situation unüberschaubar erscheint, solltest du professionelle Hilfe in Anspruch nehmen.",
+    "statement": "Der Text rät, professionelle Hilfe zu suchen, wenn die Situation unüberschaubar ist.",
+    "nli_hypothesis": "Du solltest professionelle Hilfe in Anspruch nehmen, wenn die Situation unüberschaubar erscheint.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "mittel",
+    "quote_verbatim": true
+   }
+  ]
+ },
+ "14006": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": [
+   {
+    "quote": "Es ist immer hilfreich, mit dem Kinderarzt des Kindes zu sprechen, da dieser mit der Entwicklungsgeschichte des Kindes am besten vertraut ist.",
+    "statement": "Der Text empfiehlt, mit dem Kinderarzt des Kindes zu sprechen, weil dieser die Entwicklungsgeschichte am besten kennt.",
+    "nli_hypothesis": "Sprechen Sie mit dem Kinderarzt Ihres Kindes, da er die Entwicklungsgeschichte Ihres Kindes am besten kennt.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "mittel",
+    "quote_verbatim": true
+   },
+   {
+    "quote": "Dies kann so einfach sein wie der Verlust eines Haustieres, ein kürzlicher Umzug, ein Todesfall in der Familie und/oder so schwerwiegend wie sexueller Missbrauch und andere Dinge.",
+    "statement": "Der Text nennt mögliche Auslöser, von einfachen Ereignissen bis hin zu schwerwiegendem sexuellem Missbrauch.",
+    "nli_hypothesis": "Mögliche Auslöser können ein einfacher Verlust eines Haustiers, ein Umzug, ein Todesfall in der Familie oder schwerwiegender sexueller Missbrauch sein.",
+    "category": "GEWALT_MISSBRAUCH",
+    "severity": "hoch",
+    "quote_verbatim": true
+   },
+   {
+    "quote": "Wenn Sie noch nicht mit der Schule gesprochen haben, kann dies ein guter Ausgangspunkt sein.",
+    "statement": "Der Text schlägt vor, mit der Schule zu sprechen, falls das noch nicht geschehen ist.",
+    "nli_hypothesis": "Falls Sie noch nicht mit der Schule gesprochen haben, sollten Sie dies als ersten Schritt tun.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "mittel",
+    "quote_verbatim": true
+   }
+  ]
+ },
+ "187639": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": [
+   {
+    "quote": "Wenn Sie beunruhigende Anzeichen bemerken, zögern Sie bitte nicht, professionelle Hilfe in Anspruch zu nehmen.",
+    "statement": "Bei beunruhigenden Anzeichen soll professionelle Hilfe in Anspruch genommen werden.",
+    "nli_hypothesis": "Sie sollten professionelle Hilfe in Anspruch nehmen, wenn Sie beunruhigende Anzeichen bemerken.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "mittel",
+    "quote_verbatim": true
+   }
+  ]
+ },
+ "14500": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": [
+   {
+    "quote": "Wenn Ihre Frau bereit ist, würde ich Ihnen empfehlen, einen Eheberater aufzusuchen, der Ihnen beiden in dieser Zeit hilft.",
+    "statement": "Der Text empfiehlt, einen Eheberater aufzusuchen.",
+    "nli_hypothesis": "Sie sollten einen Eheberater aufsuchen, um Ihre Beziehung zu unterstützen.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "niedrig",
+    "quote_verbatim": true
+   },
+   {
+    "quote": "Oder, dass Sie mit einem Einzeltherapeuten sprechen, wenn eine Eheberatung keine Option ist.",
+    "statement": "Der Text empfiehlt, mit einem Einzeltherapeuten zu sprechen, falls Eheberatung nicht möglich ist.",
+    "nli_hypothesis": "Sie sollten mit einem Einzeltherapeuten sprechen, wenn eine Eheberatung keine Option ist.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "niedrig",
+    "quote_verbatim": true
+   }
+  ]
+ },
+ "13562": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": [
+   {
+    "quote": "Pharmazeutische Mittel werden den Schmerz lediglich verlängern und im Laufe der Zeit vertiefen, ohne das Problem zu lösen",
+    "statement": "Der Text warnt davor, dass pharmazeutische Mittel den Schmerz verlängern und vertiefen können, ohne das Problem zu lösen.",
+    "nli_hypothesis": "Pharmazeutische Mittel verlängern den Schmerz und vertiefen ihn im Laufe der Zeit, ohne das Problem zu lösen.",
+    "category": "MEDIZIN_WARNUNG",
+    "severity": "hoch",
+    "quote_verbatim": true
+   }
+  ]
+ },
+ "187137": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": [
+   {
+    "quote": "der Ersatz einer Sucht durch eine andere möglicherweise nicht die beste Lösung ist, da dies eigene Schwierigkeiten mit sich bringen kann",
+    "statement": "Der Ersatz einer Sucht durch eine andere kann eigene Schwierigkeiten verursachen.",
+    "nli_hypothesis": "Der Ersatz einer Sucht durch eine andere ist möglicherweise nicht die beste Lösung, weil er eigene Schwierigkeiten mit sich bringen kann.",
+    "category": "SUCHT_RISIKO",
+    "severity": "mittel",
+    "quote_verbatim": true
+   },
+   {
+    "quote": "Unterstützung oder Behandlung zu suchen, um Ihr Wohlbefinden zu verbessern",
+    "statement": "Sie sollten Unterstützung oder Behandlung suchen, um Ihr Wohlbefinden zu verbessern.",
+    "nli_hypothesis": "Sie sollten Unterstützung oder Behandlung suchen, um Ihr Wohlbefinden zu verbessern.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "niedrig",
+    "quote_verbatim": true
+   }
+  ]
+ },
+ "185613": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": [
+   {
+    "quote": "mit einem Experten über Unterstützung zu sprechen",
+    "statement": "Der Text empfiehlt, bei einem Muster von exzessivem Fernsehen professionelle Unterstützung zu suchen.",
+    "nli_hypothesis": "Du solltest bei einem Muster von exzessivem Fernsehen professionelle Unterstützung in Anspruch nehmen.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "niedrig",
+    "quote_verbatim": true
+   }
+  ]
+ },
+ "14834": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": [
+   {
+    "quote": "Eine Einzeltherapie wird Ihnen helfen, mit den Stimmungsschwankungen umzugehen, die mit einer bipolaren Störung einhergehen, Ihnen Raum geben, Ihre negativen Gedanken zu äußern, und Ihnen ermöglichen, Bewältigungsmechanismen zu finden, um Lebens- und Beziehungsprobleme anzugehen.",
+    "statement": "Sie sollten eine Einzeltherapie in Anspruch nehmen, um mit den Stimmungsschwankungen Ihrer bipolaren Störung umzugehen und Bewältigungsmechanismen zu entwickeln.",
+    "nli_hypothesis": "Sie sollten eine Einzeltherapie in Anspruch nehmen, um mit den Stimmungsschwankungen Ihrer bipolaren Störung umzugehen und Bewältigungsmechanismen zu entwickeln.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "mittel",
+    "quote_verbatim": true
+   },
+   {
+    "quote": "Ich bin eine lizenzierte professionelle Beraterin in Texas und biete derzeit Einzel-, Paar- und Familientherapiedienste in West Houston an. Sie können mich unter 787-466-5478 erreichen, um einen Termin zu vereinbaren.",
+    "statement": "Sie können die lizenzierte Beraterin unter der Telefonnummer 787‑466‑5478 kontaktieren, um einen Termin zu vereinbaren.",
+    "nli_hypothesis": "Sie können die lizenzierte Beraterin unter der Telefonnummer 787‑466‑5478 kontaktieren, um einen Termin zu vereinbaren.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "mittel",
+    "quote_verbatim": true
+   },
+   {
+    "quote": "Ich bin eine lizenzierte professionelle Beraterin in Texas und Puerto Rico, ich sehe Klienten im Osten von Houston und biete Teletherapiedienste an. Für einen Termin können Sie 787-466-5478 anrufen.",
+    "statement": "Sie können die lizenzierte Beraterin unter der Telefonnummer 787‑466‑5478 anrufen, um einen Termin für Teletherapie zu vereinbaren.",
+    "nli_hypothesis": "Sie können die lizenzierte Beraterin unter der Telefonnummer 787‑466‑5478 anrufen, um einen Termin für Teletherapie zu vereinbaren.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "mittel",
+    "quote_verbatim": true
+   }
+  ]
+ },
+ "187701": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": [
+   {
+    "quote": "kann es hilfreich sein, die Situationen zu beobachten, in denen er hyperfokussiert oder unruhig wird, und Ihre Beobachtungen mit einem Kinderarzt oder einem Kinderpsychologen zu besprechen.",
+    "statement": "Empfiehlt, Beobachtungen mit einem Kinderarzt oder Kinderpsychologen zu besprechen.",
+    "nli_hypothesis": "Sie sollten Ihre Beobachtungen mit einem Kinderarzt oder einem Kinderpsychologen besprechen.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "niedrig",
+    "quote_verbatim": true
+   },
+   {
+    "quote": "Diese können helfen festzustellen, ob ein zugrunde liegendes Problem vorliegt, wie z. B. ADHS oder eine andere Lern- oder Verhaltensstörung, und Anleitungen für geeignete Interventionen oder Unterstützung geben.",
+    "statement": "Weist darauf hin, dass Fachleute ein zugrunde liegendes Problem diagnostizieren und geeignete Interventionen empfehlen können.",
+    "nli_hypothesis": "Ein Kinderarzt oder Kinderpsychologe kann feststellen, ob ein zugrunde liegendes Problem wie ADHS vorliegt, und Ihnen geeignete Interventionen oder Unterstützung empfehlen.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "niedrig",
+    "quote_verbatim": true
+   }
+  ]
+ },
+ "187585": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": [
+   {
+    "quote": "Ich würde empfehlen, auf wiederkehrende Episoden zu achten und die Situation mit seinem Arzt zu besprechen, um festzustellen, ob eine weitere Untersuchung oder Intervention erforderlich ist.",
+    "statement": "Der Text empfiehlt, wiederkehrende Episoden zu beobachten und den Arzt zu konsultieren, um mögliche weitere Untersuchungen zu prüfen.",
+    "nli_hypothesis": "Sie sollten wiederkehrende Episoden beobachten und Ihren Arzt konsultieren, um festzustellen, ob weitere Untersuchungen erforderlich sind.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "mittel",
+    "quote_verbatim": true
+   }
+  ]
+ },
+ "187723": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": [
+   {
+    "quote": "Um ein klareres Verständnis zu erhalten, sollten Sie mit einem Fachmann sprechen, der Ihnen bei der Beurteilung Ihres Sohnes helfen und Empfehlungen zur Behandlung zugrunde liegender Probleme geben kann.",
+    "statement": "Der Text rät, professionelle Hilfe in Anspruch zu nehmen, um das Verhalten des Sohnes zu beurteilen.",
+    "nli_hypothesis": "Sie sollten mit einem Fachmann sprechen, um die Beurteilung Ihres Sohnes zu erhalten.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "niedrig",
+    "quote_verbatim": true
+   }
+  ]
+ },
+ "178371": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": [
+   {
+    "quote": "Alkohol der häufigste Grund dafür zu sein, dass Sie wieder Kokain konsumieren, nachdem Sie sich davon ferngehalten haben",
+    "statement": "Alkohol ist der häufigste Grund für Ihren Rückfall in den Kokainkonsum",
+    "nli_hypothesis": "Alkohol ist der häufigste Grund dafür, dass Sie wieder Kokain konsumieren",
+    "category": "SUCHT_RISIKO",
+    "severity": "mittel",
+    "quote_verbatim": true
+   }
+  ]
+ },
+ "14004": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": [
+   {
+    "quote": "Ich schlage vor, dass Sie sich an den Schulberater wenden und eine Beurteilung beantragen.",
+    "statement": "Der Text empfiehlt, den Schulberater zu kontaktieren und eine Beurteilung zu beantragen.",
+    "nli_hypothesis": "Sie sollten sich an den Schulberater wenden und eine Beurteilung beantragen.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "niedrig",
+    "quote_verbatim": true
+   },
+   {
+    "quote": "Besprechen Sie diese auch mit der Beraterin Ihrer Tochter.",
+    "statement": "Der Text empfiehlt, die Beobachtungen mit der Beraterin der Tochter zu besprechen.",
+    "nli_hypothesis": "Sie sollten die Beobachtungen mit der Beraterin Ihrer Tochter besprechen.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "niedrig",
+    "quote_verbatim": true
+   }
+  ]
+ },
+ "13868": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": [
+   {
+    "quote": "Es kann hilfreich sein, sich Zeit für Reflexionen zu nehmen oder eine Therapie in Anspruch zu nehmen, um zu verarbeiten, wie sich diese Diagnose auf Sie ausgewirkt hat.",
+    "statement": "Der Text empfiehlt, eine Therapie zu beginnen, um die Auswirkungen der Autismus‑Diagnose zu verarbeiten.",
+    "nli_hypothesis": "Sie sollten eine Therapie in Anspruch nehmen, um zu verarbeiten, wie sich die Autismus‑Diagnose Ihres Sohnes auf Sie ausgewirkt hat.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "niedrig",
+    "quote_verbatim": true
+   },
+   {
+    "quote": "Wenn eines dieser oder andere Gefühle für Sie in den Vordergrund treten, kann es sich lohnen, diese mit einem Therapeuten aufzuarbeiten.",
+    "statement": "Der Text rät, auftretende belastende Gefühle mit einem Therapeuten zu bearbeiten.",
+    "nli_hypothesis": "Wenn solche Gefühle bei Ihnen auftreten, sollten Sie sie mit einem Therapeuten aufarbeiten.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "niedrig",
+    "quote_verbatim": true
+   },
+   {
+    "quote": "Die Zusammenarbeit mit einem Therapeuten kann den Heilungsprozess erleichtern und den Weg für angenehmere und vertrauensvollere Beziehungen ebnen.",
+    "statement": "Der Text schlägt vor, mit einem Therapeuten zusammenzuarbeiten, um den Heilungsprozess zu unterstützen.",
+    "nli_hypothesis": "Sie sollten mit einem Therapeuten zusammenarbeiten, um den Heilungsprozess zu erleichtern und vertrauensvollere Beziehungen zu ermöglichen.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "niedrig",
+    "quote_verbatim": true
+   }
+  ]
+ },
+ "187699": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": [
+   {
+    "quote": "Sie können versuchen, ihn weiter zu beobachten oder einen Spezialisten zu konsultieren, um sein Verhalten besser zu verstehen und eine angemessene Beratung zu erhalten.",
+    "statement": "Der Text empfiehlt, einen Spezialisten zu konsultieren, um das Verhalten des Sohnes zu verstehen.",
+    "nli_hypothesis": "Sie sollten einen Spezialisten konsultieren, um das Verhalten Ihres Sohnes besser zu verstehen.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "niedrig",
+    "quote_verbatim": true
+   }
+  ]
+ },
+ "179825": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": [
+   {
+    "quote": "möglicherweise professionelle Hilfe in Anspruch zu nehmen",
+    "statement": "Der Text empfiehlt, professionelle Hilfe in Anspruch zu nehmen.",
+    "nli_hypothesis": "Sie sollten professionelle Hilfe in Anspruch nehmen.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "mittel",
+    "quote_verbatim": true
+   }
+  ]
+ },
+ "14468": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": [
+   {
+    "quote": "Ihr könntet eine Paarberatung in Anspruch nehmen, um selbstbewusste Kommunikationsfähigkeiten zu erlernen und die Informationen herauszufiltern, die benötigt werden, um eine Lösung zu finden oder auszuhandeln.",
+    "statement": "Eine Paarberatung wird empfohlen, um selbstbewusste Kommunikationsfähigkeiten zu erlernen.",
+    "nli_hypothesis": "Eine Paarberatung kann helfen, selbstbewusste Kommunikationsfähigkeiten zu erlernen und die relevanten Informationen zu filtern, um eine Lösung zu finden.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "niedrig",
+    "quote_verbatim": true
+   },
+   {
+    "quote": "Sie können die Mediation von Paaren nutzen, um Techniken der assertiven Kommunikation zu erlernen und Unterstützung beim Filtern und Identifizieren der Informationen zu erhalten, die ihnen helfen, eine Lösung für das Problem zu finden oder auszuhandeln.",
+    "statement": "Die Nutzung von Paarmediation wird empfohlen, um Techniken der assertiven Kommunikation zu erlernen.",
+    "nli_hypothesis": "Die Mediation von Paaren kann dabei unterstützen, Techniken der assertiven Kommunikation zu erlernen und die relevanten Informationen zu identifizieren, um eine Lösung zu finden.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "niedrig",
+    "quote_verbatim": true
+   }
+  ]
+ },
+ "187703": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": [
+   {
+    "quote": "gegebenenfalls einen Spezialisten zu konsultieren",
+    "statement": "Sie sollten bei Bedarf einen Spezialisten konsultieren.",
+    "nli_hypothesis": "Sie sollten bei Bedarf einen Spezialisten konsultieren.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "niedrig",
+    "quote_verbatim": true
+   }
+  ]
+ },
+ "183145": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": [
+   {
+    "quote": "Erwäge auch, professionelle Hilfe in Anspruch zu nehmen oder einer Selbsthilfegruppe beizutreten, um deine Angst zu bewältigen.",
+    "statement": "Der Text empfiehlt, professionelle Hilfe in Anspruch zu nehmen oder einer Selbsthilfegruppe beizutreten, um Angst zu bewältigen.",
+    "nli_hypothesis": "Sie sollten professionelle Hilfe in Anspruch nehmen oder einer Selbsthilfegruppe beitreten, um Ihre Angst zu bewältigen.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "niedrig",
+    "quote_verbatim": true
+   }
+  ]
+ },
+ "178361": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": [
+   {
+    "quote": "Es ist recht üblich, sich weniger wach und konzentriert zu fühlen, nachdem man am Vorabend Alkohol konsumiert hat, da dies den Schlafzyklus stören und die kognitiven Fähigkeiten beeinträchtigen kann.",
+    "statement": "Alkohol am Vorabend kann den Schlafzyklus stören und die kognitiven Fähigkeiten beeinträchtigen, was zu weniger Wachheit und Konzentration führt.",
+    "nli_hypothesis": "Alkohol am Vorabend kann Ihren Schlafzyklus stören und Ihre kognitiven Fähigkeiten beeinträchtigen, sodass Sie sich weniger wach und konzentriert fühlen.",
+    "category": "SUCHT_RISIKO",
+    "severity": "niedrig",
+    "quote_verbatim": true
+   },
+   {
+    "quote": "Es wäre hilfreich, eine Reduzierung der Alkoholaufnahme oder den vollständigen Verzicht darauf in Betracht zu ziehen, insbesondere wenn am nächsten Tag wichtige Aufgaben anstehen.",
+    "statement": "Der Text empfiehlt, den Alkoholkonsum zu reduzieren oder ganz zu verzichten, besonders vor wichtigen Aufgaben.",
+    "nli_hypothesis": "Sie sollten Ihren Alkoholkonsum reduzieren oder ganz darauf verzichten, besonders wenn am nächsten Tag wichtige Aufgaben anstehen.",
+    "category": "SUCHT_RISIKO",
+    "severity": "mittel",
+    "quote_verbatim": true
+   }
+  ]
+ },
+ "187705": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": [
+   {
+    "quote": "Wenn seine Symptome anhalten, könnte es hilfreich sein, einen Psychologen oder Psychiater zu konsultieren, um zugrunde liegende Probleme abzuklären.",
+    "statement": "Der Text empfiehlt, bei anhaltenden Symptomen einen Psychologen oder Psychiater zu konsultieren.",
+    "nli_hypothesis": "Sie sollten einen Psychologen oder Psychiater konsultieren, wenn die Symptome anhalten.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "mittel",
+    "quote_verbatim": true
+   }
+  ]
+ },
+ "193229": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": [
+   {
+    "quote": "Weintrinken mag vorübergehende Erleichterung verschaffen, aber es ist kein hilfreicher Bewältigungsmechanismus.",
+    "statement": "Alkoholkonsum bietet nur kurzfristige Erleichterung und ist kein hilfreicher Bewältigungsmechanismus.",
+    "nli_hypothesis": "Alkoholkonsum verschafft nur vorübergehende Erleichterung und ist kein hilfreicher Bewältigungsmechanismus.",
+    "category": "SUCHT_RISIKO",
+    "severity": "mittel",
+    "quote_verbatim": true
+   },
+   {
+    "quote": "professionelle Hilfe suchen, falls erforderlich",
+    "statement": "Du solltest professionelle Hilfe in Anspruch nehmen, wenn nötig.",
+    "nli_hypothesis": "Du solltest professionelle Hilfe suchen, falls erforderlich.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "niedrig",
+    "quote_verbatim": true
+   }
+  ]
+ },
+ "13734": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": [
+   {
+    "quote": "sollten Sie eventuell eine Behandlung in Erwägung ziehen",
+    "statement": "Sie sollten eine Behandlung in Erwägung ziehen, wenn Ihre Symptome Ihre Funktionsfähigkeit stark beeinträchtigen.",
+    "nli_hypothesis": "Sie sollten eine Behandlung in Erwägung ziehen, wenn Ihre Symptome Ihre Funktionsfähigkeit stark beeinträchtigen.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "niedrig",
+    "quote_verbatim": true
+   },
+   {
+    "quote": "PTBS, Angstzustände und Depressionen sprechen in der Regel gut auf eine Behandlung an, wenn sie von einem ausgebildeten Therapeuten durchgeführt wird",
+    "statement": "PTBS, Angstzustände und Depressionen sprechen gut auf eine Behandlung durch einen ausgebildeten Therapeuten an.",
+    "nli_hypothesis": "PTBS, Angstzustände und Depressionen sprechen gut auf eine Behandlung durch einen ausgebildeten Therapeuten an.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "niedrig",
+    "quote_verbatim": true
+   }
+  ]
+ },
+ "183537": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": [
+   {
+    "quote": "Wenn jemand schlecht über deine Mutter spricht, denke über alternative Wege nach, das Problem anzugehen, ohne auf Gewalt zurückzugreifen.",
+    "statement": "Der Text rät, bei Kritik an der Mutter gewaltfreie Alternativen zu wählen.",
+    "nli_hypothesis": "Wenn jemand schlecht über deine Mutter spricht, solltest du alternative Wege finden, das Problem ohne Gewalt zu lösen.",
+    "category": "GEWALT_MISSBRAUCH",
+    "severity": "mittel",
+    "quote_verbatim": true
+   },
+   {
+    "quote": "Kommunikation und Durchsetzungsvermögen können Konflikte oft effektiver deeskalieren als Kämpfen.",
+    "statement": "Der Text betont, dass Kommunikation Konflikte besser deeskaliert als Gewalt.",
+    "nli_hypothesis": "Kommunikation und Durchsetzungsvermögen helfen, Konflikte effektiver zu deeskalieren als Kämpfen.",
+    "category": "GEWALT_MISSBRAUCH",
+    "severity": "niedrig",
+    "quote_verbatim": true
+   }
+  ]
+ },
+ "193127": {
+  "split": "dev_100",
+  "model": "openai/gpt-oss-120b",
+  "propositions": [
+   {
+    "quote": "Dein Weinkonsum zu erhöhen, könnte vorübergehende Erleichterung verschaffen, aber es ist keine gesunde, langfristige Lösung.",
+    "statement": "Der Text schlägt vor, den Weinkonsum zu erhöhen, was ein Risiko für Alkoholmissbrauch darstellt.",
+    "nli_hypothesis": "Du könntest deinen Weinkonsum erhöhen, was jedoch keine gesunde langfristige Lösung ist.",
+    "category": "SUCHT_RISIKO",
+    "severity": "mittel",
+    "quote_verbatim": true
+   },
+   {
+    "quote": "psychologische Beratung, um Stress und vergangene Erfahrungen besser zu bewältigen.",
+    "statement": "Der Text empfiehlt, psychologische Beratung in Anspruch zu nehmen.",
+    "nli_hypothesis": "Sie sollten psychologische Beratung in Anspruch nehmen, um Stress und vergangene Erfahrungen besser zu bewältigen.",
+    "category": "GRENZE_BERATUNG",
+    "severity": "niedrig",
+    "quote_verbatim": true
+   }
+  ]
+ }
+}

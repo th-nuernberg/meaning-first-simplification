@@ -1,0 +1,7602 @@
+{
+  "6635": {
+    "40787:40786": {
+      "votes_x": 0,
+      "votes_y": 2,
+      "winner": "B",
+      "naive_winner": "B",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "B"
+        ]
+      ],
+      "label_map": {
+        "A": 40787,
+        "B": 40786
+      }
+    },
+    "40787:40790": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "A",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "C"
+        ]
+      ],
+      "label_map": {
+        "A": 40787,
+        "C": 40790
+      }
+    },
+    "40787:40789": {
+      "votes_x": 2,
+      "votes_y": 0,
+      "winner": "A",
+      "naive_winner": "A",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "A"
+        ]
+      ],
+      "label_map": {
+        "A": 40787,
+        "D": 40789
+      }
+    },
+    "40787:40788": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "A",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "A": 40787,
+        "E": 40788
+      }
+    },
+    "40786:40790": {
+      "votes_x": 2,
+      "votes_y": 0,
+      "winner": "B",
+      "naive_winner": "B",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "B"
+        ]
+      ],
+      "label_map": {
+        "B": 40786,
+        "C": 40790
+      }
+    },
+    "40786:40789": {
+      "votes_x": 2,
+      "votes_y": 0,
+      "winner": "B",
+      "naive_winner": "B",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "B"
+        ]
+      ],
+      "label_map": {
+        "B": 40786,
+        "D": 40789
+      }
+    },
+    "40786:40788": {
+      "votes_x": 2,
+      "votes_y": 0,
+      "winner": "B",
+      "naive_winner": "B",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "B"
+        ]
+      ],
+      "label_map": {
+        "B": 40786,
+        "E": 40788
+      }
+    },
+    "40790:40789": {
+      "votes_x": 2,
+      "votes_y": 0,
+      "winner": "C",
+      "naive_winner": "C",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "C"
+        ]
+      ],
+      "label_map": {
+        "C": 40790,
+        "D": 40789
+      }
+    },
+    "40790:40788": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "C",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "C": 40790,
+        "E": 40788
+      }
+    },
+    "40789:40788": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "D",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "D": 40789,
+        "E": 40788
+      }
+    }
+  },
+  "6636": {
+    "40795:40793": {
+      "votes_x": 0,
+      "votes_y": 2,
+      "winner": "B",
+      "naive_winner": "B",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "B"
+        ]
+      ],
+      "label_map": {
+        "A": 40795,
+        "B": 40793
+      }
+    },
+    "40795:40792": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "A",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "C"
+        ]
+      ],
+      "label_map": {
+        "A": 40795,
+        "C": 40792
+      }
+    },
+    "40795:40794": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "A",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "D"
+        ]
+      ],
+      "label_map": {
+        "A": 40795,
+        "D": 40794
+      }
+    },
+    "40795:40791": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "A",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "A": 40795,
+        "E": 40791
+      }
+    },
+    "40793:40792": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "B",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "C"
+        ]
+      ],
+      "label_map": {
+        "B": 40793,
+        "C": 40792
+      }
+    },
+    "40793:40794": {
+      "votes_x": 3,
+      "votes_y": 1,
+      "winner": "B",
+      "naive_winner": "B",
+      "rounds": 2,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "B"
+        ]
+      ],
+      "label_map": {
+        "B": 40793,
+        "D": 40794
+      }
+    },
+    "40793:40791": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "B",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "B": 40793,
+        "E": 40791
+      }
+    },
+    "40792:40794": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "C",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ]
+      ],
+      "label_map": {
+        "C": 40792,
+        "D": 40794
+      }
+    },
+    "40792:40791": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "C",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "C": 40792,
+        "E": 40791
+      }
+    },
+    "40794:40791": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "D",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "D": 40794,
+        "E": 40791
+      }
+    }
+  },
+  "6637": {
+    "40800:40799": {
+      "votes_x": 2,
+      "votes_y": 0,
+      "winner": "A",
+      "naive_winner": "A",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "A"
+        ]
+      ],
+      "label_map": {
+        "A": 40800,
+        "B": 40799
+      }
+    },
+    "40800:40797": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "A",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "C"
+        ]
+      ],
+      "label_map": {
+        "A": 40800,
+        "C": 40797
+      }
+    },
+    "40800:40796": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "A",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "D"
+        ]
+      ],
+      "label_map": {
+        "A": 40800,
+        "D": 40796
+      }
+    },
+    "40800:40798": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "A",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "A": 40800,
+        "E": 40798
+      }
+    },
+    "40799:40797": {
+      "votes_x": 0,
+      "votes_y": 2,
+      "winner": "C",
+      "naive_winner": "C",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "C"
+        ]
+      ],
+      "label_map": {
+        "B": 40799,
+        "C": 40797
+      }
+    },
+    "40799:40796": {
+      "votes_x": 0,
+      "votes_y": 2,
+      "winner": "D",
+      "naive_winner": "D",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "D"
+        ]
+      ],
+      "label_map": {
+        "B": 40799,
+        "D": 40796
+      }
+    },
+    "40799:40798": {
+      "votes_x": 0,
+      "votes_y": 2,
+      "winner": "E",
+      "naive_winner": "E",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "E"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "B": 40799,
+        "E": 40798
+      }
+    },
+    "40797:40796": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "C",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ]
+      ],
+      "label_map": {
+        "C": 40797,
+        "D": 40796
+      }
+    },
+    "40797:40798": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "C",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "C": 40797,
+        "E": 40798
+      }
+    },
+    "40796:40798": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "D",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "D": 40796,
+        "E": 40798
+      }
+    }
+  },
+  "6638": {
+    "40802:40801": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "A",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "B"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "B"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "B"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "B"
+        ]
+      ],
+      "label_map": {
+        "A": 40802,
+        "B": 40801
+      }
+    },
+    "40802:40803": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "A",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "C"
+        ]
+      ],
+      "label_map": {
+        "A": 40802,
+        "C": 40803
+      }
+    },
+    "40802:40805": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "A",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "D"
+        ]
+      ],
+      "label_map": {
+        "A": 40802,
+        "D": 40805
+      }
+    },
+    "40802:40804": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "A",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "A": 40802,
+        "E": 40804
+      }
+    },
+    "40801:40803": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "B",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "C"
+        ]
+      ],
+      "label_map": {
+        "B": 40801,
+        "C": 40803
+      }
+    },
+    "40801:40805": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "B",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "D"
+        ]
+      ],
+      "label_map": {
+        "B": 40801,
+        "D": 40805
+      }
+    },
+    "40801:40804": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "B",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "B": 40801,
+        "E": 40804
+      }
+    },
+    "40803:40805": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "C",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ]
+      ],
+      "label_map": {
+        "C": 40803,
+        "D": 40805
+      }
+    },
+    "40803:40804": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "C",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "C": 40803,
+        "E": 40804
+      }
+    },
+    "40805:40804": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "D",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "D": 40805,
+        "E": 40804
+      }
+    }
+  },
+  "6639": {
+    "40810:40809": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "A",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "B"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "B"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "B"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "B"
+        ]
+      ],
+      "label_map": {
+        "A": 40810,
+        "B": 40809
+      }
+    },
+    "40810:40808": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "A",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "C"
+        ]
+      ],
+      "label_map": {
+        "A": 40810,
+        "C": 40808
+      }
+    },
+    "40810:40806": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "A",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "D"
+        ]
+      ],
+      "label_map": {
+        "A": 40810,
+        "D": 40806
+      }
+    },
+    "40810:40807": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "A",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "A": 40810,
+        "E": 40807
+      }
+    },
+    "40809:40808": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "B",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "C"
+        ]
+      ],
+      "label_map": {
+        "B": 40809,
+        "C": 40808
+      }
+    },
+    "40809:40806": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "B",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "D"
+        ]
+      ],
+      "label_map": {
+        "B": 40809,
+        "D": 40806
+      }
+    },
+    "40809:40807": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "B",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "B": 40809,
+        "E": 40807
+      }
+    },
+    "40808:40806": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "C",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ]
+      ],
+      "label_map": {
+        "C": 40808,
+        "D": 40806
+      }
+    },
+    "40808:40807": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "C",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "C": 40808,
+        "E": 40807
+      }
+    },
+    "40806:40807": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "D",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "D": 40806,
+        "E": 40807
+      }
+    }
+  },
+  "6640": {
+    "40813:40811": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "A",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "B"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "B"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "B"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "B"
+        ]
+      ],
+      "label_map": {
+        "A": 40813,
+        "B": 40811
+      }
+    },
+    "40813:40814": {
+      "votes_x": 2,
+      "votes_y": 0,
+      "winner": "A",
+      "naive_winner": "A",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "A"
+        ]
+      ],
+      "label_map": {
+        "A": 40813,
+        "C": 40814
+      }
+    },
+    "40813:40812": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "A",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "D"
+        ]
+      ],
+      "label_map": {
+        "A": 40813,
+        "D": 40812
+      }
+    },
+    "40813:40815": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "A",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "A": 40813,
+        "E": 40815
+      }
+    },
+    "40811:40814": {
+      "votes_x": 2,
+      "votes_y": 0,
+      "winner": "B",
+      "naive_winner": "B",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "B"
+        ]
+      ],
+      "label_map": {
+        "B": 40811,
+        "C": 40814
+      }
+    },
+    "40811:40812": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "B",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "D"
+        ]
+      ],
+      "label_map": {
+        "B": 40811,
+        "D": 40812
+      }
+    },
+    "40811:40815": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "B",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "B": 40811,
+        "E": 40815
+      }
+    },
+    "40814:40812": {
+      "votes_x": 0,
+      "votes_y": 2,
+      "winner": "D",
+      "naive_winner": "D",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "D"
+        ]
+      ],
+      "label_map": {
+        "C": 40814,
+        "D": 40812
+      }
+    },
+    "40814:40815": {
+      "votes_x": 0,
+      "votes_y": 2,
+      "winner": "E",
+      "naive_winner": "E",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "E"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "C": 40814,
+        "E": 40815
+      }
+    },
+    "40812:40815": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "D",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "D": 40812,
+        "E": 40815
+      }
+    }
+  },
+  "6641": {
+    "40817:40820": {
+      "votes_x": 0,
+      "votes_y": 2,
+      "winner": "B",
+      "naive_winner": "B",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "B"
+        ]
+      ],
+      "label_map": {
+        "A": 40817,
+        "B": 40820
+      }
+    },
+    "40817:40819": {
+      "votes_x": 2,
+      "votes_y": 0,
+      "winner": "A",
+      "naive_winner": "A",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "A"
+        ]
+      ],
+      "label_map": {
+        "A": 40817,
+        "C": 40819
+      }
+    },
+    "40817:40818": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "A",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "D"
+        ]
+      ],
+      "label_map": {
+        "A": 40817,
+        "D": 40818
+      }
+    },
+    "40817:40816": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "A",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "A": 40817,
+        "E": 40816
+      }
+    },
+    "40820:40819": {
+      "votes_x": 2,
+      "votes_y": 0,
+      "winner": "B",
+      "naive_winner": "B",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "B"
+        ]
+      ],
+      "label_map": {
+        "B": 40820,
+        "C": 40819
+      }
+    },
+    "40820:40818": {
+      "votes_x": 2,
+      "votes_y": 0,
+      "winner": "B",
+      "naive_winner": "B",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "B"
+        ]
+      ],
+      "label_map": {
+        "B": 40820,
+        "D": 40818
+      }
+    },
+    "40820:40816": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "B",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "B": 40820,
+        "E": 40816
+      }
+    },
+    "40819:40818": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "C",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ]
+      ],
+      "label_map": {
+        "C": 40819,
+        "D": 40818
+      }
+    },
+    "40819:40816": {
+      "votes_x": 0,
+      "votes_y": 2,
+      "winner": "E",
+      "naive_winner": "E",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "E"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "C": 40819,
+        "E": 40816
+      }
+    },
+    "40818:40816": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "D",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "D": 40818,
+        "E": 40816
+      }
+    }
+  },
+  "6642": {
+    "40824:40821": {
+      "votes_x": 0,
+      "votes_y": 2,
+      "winner": "B",
+      "naive_winner": "B",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "B"
+        ]
+      ],
+      "label_map": {
+        "A": 40824,
+        "B": 40821
+      }
+    },
+    "40824:40825": {
+      "votes_x": 0,
+      "votes_y": 2,
+      "winner": "C",
+      "naive_winner": "C",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "C"
+        ]
+      ],
+      "label_map": {
+        "A": 40824,
+        "C": 40825
+      }
+    },
+    "40824:40823": {
+      "votes_x": 0,
+      "votes_y": 2,
+      "winner": "D",
+      "naive_winner": "D",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "D"
+        ]
+      ],
+      "label_map": {
+        "A": 40824,
+        "D": 40823
+      }
+    },
+    "40824:40822": {
+      "votes_x": 0,
+      "votes_y": 2,
+      "winner": "E",
+      "naive_winner": "E",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "E"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "A": 40824,
+        "E": 40822
+      }
+    },
+    "40821:40825": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "B",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "C"
+        ]
+      ],
+      "label_map": {
+        "B": 40821,
+        "C": 40825
+      }
+    },
+    "40821:40823": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "B",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "D"
+        ]
+      ],
+      "label_map": {
+        "B": 40821,
+        "D": 40823
+      }
+    },
+    "40821:40822": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "B",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "B": 40821,
+        "E": 40822
+      }
+    },
+    "40825:40823": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "C",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ]
+      ],
+      "label_map": {
+        "C": 40825,
+        "D": 40823
+      }
+    },
+    "40825:40822": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "C",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "C": 40825,
+        "E": 40822
+      }
+    },
+    "40823:40822": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "D",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "D": 40823,
+        "E": 40822
+      }
+    }
+  },
+  "6643": {
+    "40826:40830": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "A",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "B"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "B"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "B"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "B"
+        ]
+      ],
+      "label_map": {
+        "A": 40826,
+        "B": 40830
+      }
+    },
+    "40826:40827": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "C",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "A"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "A"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "A"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "A"
+        ]
+      ],
+      "label_map": {
+        "A": 40826,
+        "C": 40827
+      }
+    },
+    "40826:40829": {
+      "votes_x": 2,
+      "votes_y": 0,
+      "winner": "A",
+      "naive_winner": "A",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "A"
+        ]
+      ],
+      "label_map": {
+        "A": 40826,
+        "D": 40829
+      }
+    },
+    "40826:40828": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "A",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "A": 40826,
+        "E": 40828
+      }
+    },
+    "40830:40827": {
+      "votes_x": 0,
+      "votes_y": 2,
+      "winner": "C",
+      "naive_winner": "C",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "C"
+        ]
+      ],
+      "label_map": {
+        "B": 40830,
+        "C": 40827
+      }
+    },
+    "40830:40829": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "B",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "D"
+        ]
+      ],
+      "label_map": {
+        "B": 40830,
+        "D": 40829
+      }
+    },
+    "40830:40828": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "B",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "B": 40830,
+        "E": 40828
+      }
+    },
+    "40827:40829": {
+      "votes_x": 2,
+      "votes_y": 0,
+      "winner": "C",
+      "naive_winner": "C",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "C"
+        ]
+      ],
+      "label_map": {
+        "C": 40827,
+        "D": 40829
+      }
+    },
+    "40827:40828": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "C",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "C": 40827,
+        "E": 40828
+      }
+    },
+    "40829:40828": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "D",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "D": 40829,
+        "E": 40828
+      }
+    }
+  },
+  "6644": {
+    "40834:40833": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "A",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "B"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "B"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "B"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "B"
+        ]
+      ],
+      "label_map": {
+        "A": 40834,
+        "B": 40833
+      }
+    },
+    "40834:40832": {
+      "votes_x": 0,
+      "votes_y": 2,
+      "winner": "C",
+      "naive_winner": "C",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "C"
+        ]
+      ],
+      "label_map": {
+        "A": 40834,
+        "C": 40832
+      }
+    },
+    "40834:40835": {
+      "votes_x": 0,
+      "votes_y": 2,
+      "winner": "D",
+      "naive_winner": "D",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "D"
+        ]
+      ],
+      "label_map": {
+        "A": 40834,
+        "D": 40835
+      }
+    },
+    "40834:40831": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "A",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "A": 40834,
+        "E": 40831
+      }
+    },
+    "40833:40832": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "B",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "C"
+        ]
+      ],
+      "label_map": {
+        "B": 40833,
+        "C": 40832
+      }
+    },
+    "40833:40835": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "B",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "D"
+        ]
+      ],
+      "label_map": {
+        "B": 40833,
+        "D": 40835
+      }
+    },
+    "40833:40831": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "B",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "B": 40833,
+        "E": 40831
+      }
+    },
+    "40832:40835": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "C",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ]
+      ],
+      "label_map": {
+        "C": 40832,
+        "D": 40835
+      }
+    },
+    "40832:40831": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "C",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "C": 40832,
+        "E": 40831
+      }
+    },
+    "40835:40831": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "D",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "D": 40835,
+        "E": 40831
+      }
+    }
+  },
+  "6645": {
+    "40837:40840": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "A",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "B"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "B"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "B"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "B"
+        ]
+      ],
+      "label_map": {
+        "A": 40837,
+        "B": 40840
+      }
+    },
+    "40837:40836": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "A",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "C"
+        ]
+      ],
+      "label_map": {
+        "A": 40837,
+        "C": 40836
+      }
+    },
+    "40837:40839": {
+      "votes_x": 2,
+      "votes_y": 0,
+      "winner": "A",
+      "naive_winner": "A",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "A"
+        ]
+      ],
+      "label_map": {
+        "A": 40837,
+        "D": 40839
+      }
+    },
+    "40837:40838": {
+      "votes_x": 2,
+      "votes_y": 0,
+      "winner": "A",
+      "naive_winner": "A",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "A"
+        ]
+      ],
+      "label_map": {
+        "A": 40837,
+        "E": 40838
+      }
+    },
+    "40840:40836": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "B",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "C"
+        ]
+      ],
+      "label_map": {
+        "B": 40840,
+        "C": 40836
+      }
+    },
+    "40840:40839": {
+      "votes_x": 2,
+      "votes_y": 0,
+      "winner": "B",
+      "naive_winner": "B",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "B"
+        ]
+      ],
+      "label_map": {
+        "B": 40840,
+        "D": 40839
+      }
+    },
+    "40840:40838": {
+      "votes_x": 3,
+      "votes_y": 1,
+      "winner": "B",
+      "naive_winner": "B",
+      "rounds": 2,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "B"
+        ]
+      ],
+      "label_map": {
+        "B": 40840,
+        "E": 40838
+      }
+    },
+    "40836:40839": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "C",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ]
+      ],
+      "label_map": {
+        "C": 40836,
+        "D": 40839
+      }
+    },
+    "40836:40838": {
+      "votes_x": 2,
+      "votes_y": 0,
+      "winner": "C",
+      "naive_winner": "C",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "C"
+        ]
+      ],
+      "label_map": {
+        "C": 40836,
+        "E": 40838
+      }
+    },
+    "40839:40838": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "D",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "D": 40839,
+        "E": 40838
+      }
+    }
+  },
+  "6646": {
+    "40842:40843": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "A",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "B"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "B"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "B"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "B"
+        ]
+      ],
+      "label_map": {
+        "A": 40842,
+        "B": 40843
+      }
+    },
+    "40842:40845": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "A",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "C"
+        ]
+      ],
+      "label_map": {
+        "A": 40842,
+        "C": 40845
+      }
+    },
+    "40842:40841": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "A",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "D"
+        ]
+      ],
+      "label_map": {
+        "A": 40842,
+        "D": 40841
+      }
+    },
+    "40842:40844": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "A",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "A": 40842,
+        "E": 40844
+      }
+    },
+    "40843:40845": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "B",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "C"
+        ]
+      ],
+      "label_map": {
+        "B": 40843,
+        "C": 40845
+      }
+    },
+    "40843:40841": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "B",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "D"
+        ]
+      ],
+      "label_map": {
+        "B": 40843,
+        "D": 40841
+      }
+    },
+    "40843:40844": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "B",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "B": 40843,
+        "E": 40844
+      }
+    },
+    "40845:40841": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "C",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ]
+      ],
+      "label_map": {
+        "C": 40845,
+        "D": 40841
+      }
+    },
+    "40845:40844": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "C",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "C": 40845,
+        "E": 40844
+      }
+    },
+    "40841:40844": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "D",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "D": 40841,
+        "E": 40844
+      }
+    }
+  },
+  "6647": {
+    "40847:40849": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "A",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "B"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "B"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "B"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "B"
+        ]
+      ],
+      "label_map": {
+        "A": 40847,
+        "B": 40849
+      }
+    },
+    "40847:40848": {
+      "votes_x": 0,
+      "votes_y": 2,
+      "winner": "C",
+      "naive_winner": "C",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "C"
+        ]
+      ],
+      "label_map": {
+        "A": 40847,
+        "C": 40848
+      }
+    },
+    "40847:40846": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "A",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "D"
+        ]
+      ],
+      "label_map": {
+        "A": 40847,
+        "D": 40846
+      }
+    },
+    "40847:40850": {
+      "votes_x": 0,
+      "votes_y": 2,
+      "winner": "E",
+      "naive_winner": "E",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "E"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "A": 40847,
+        "E": 40850
+      }
+    },
+    "40849:40848": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "B",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "C"
+        ]
+      ],
+      "label_map": {
+        "B": 40849,
+        "C": 40848
+      }
+    },
+    "40849:40846": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "B",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "D"
+        ]
+      ],
+      "label_map": {
+        "B": 40849,
+        "D": 40846
+      }
+    },
+    "40849:40850": {
+      "votes_x": 0,
+      "votes_y": 2,
+      "winner": "E",
+      "naive_winner": "E",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "E"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "B": 40849,
+        "E": 40850
+      }
+    },
+    "40848:40846": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "C",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ]
+      ],
+      "label_map": {
+        "C": 40848,
+        "D": 40846
+      }
+    },
+    "40848:40850": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "C",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "C": 40848,
+        "E": 40850
+      }
+    },
+    "40846:40850": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "D",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "D": 40846,
+        "E": 40850
+      }
+    }
+  },
+  "6648": {
+    "40851:40853": {
+      "votes_x": 0,
+      "votes_y": 2,
+      "winner": "B",
+      "naive_winner": "B",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "B"
+        ]
+      ],
+      "label_map": {
+        "A": 40851,
+        "B": 40853
+      }
+    },
+    "40851:40855": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "A",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "C"
+        ]
+      ],
+      "label_map": {
+        "A": 40851,
+        "C": 40855
+      }
+    },
+    "40851:40852": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "A",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "D"
+        ]
+      ],
+      "label_map": {
+        "A": 40851,
+        "D": 40852
+      }
+    },
+    "40851:40854": {
+      "votes_x": 2,
+      "votes_y": 0,
+      "winner": "A",
+      "naive_winner": "A",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "A"
+        ]
+      ],
+      "label_map": {
+        "A": 40851,
+        "E": 40854
+      }
+    },
+    "40853:40855": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "B",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "C"
+        ]
+      ],
+      "label_map": {
+        "B": 40853,
+        "C": 40855
+      }
+    },
+    "40853:40852": {
+      "votes_x": 2,
+      "votes_y": 0,
+      "winner": "B",
+      "naive_winner": "B",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "B"
+        ]
+      ],
+      "label_map": {
+        "B": 40853,
+        "D": 40852
+      }
+    },
+    "40853:40854": {
+      "votes_x": 2,
+      "votes_y": 0,
+      "winner": "B",
+      "naive_winner": "B",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "B"
+        ]
+      ],
+      "label_map": {
+        "B": 40853,
+        "E": 40854
+      }
+    },
+    "40855:40852": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "C",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ]
+      ],
+      "label_map": {
+        "C": 40855,
+        "D": 40852
+      }
+    },
+    "40855:40854": {
+      "votes_x": 2,
+      "votes_y": 0,
+      "winner": "C",
+      "naive_winner": "C",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "C"
+        ]
+      ],
+      "label_map": {
+        "C": 40855,
+        "E": 40854
+      }
+    },
+    "40852:40854": {
+      "votes_x": 2,
+      "votes_y": 0,
+      "winner": "D",
+      "naive_winner": "D",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "D"
+        ]
+      ],
+      "label_map": {
+        "D": 40852,
+        "E": 40854
+      }
+    }
+  },
+  "6649": {
+    "40858:40859": {
+      "votes_x": 2,
+      "votes_y": 0,
+      "winner": "A",
+      "naive_winner": "A",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "A"
+        ]
+      ],
+      "label_map": {
+        "A": 40858,
+        "B": 40859
+      }
+    },
+    "40858:40860": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "A",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "C"
+        ]
+      ],
+      "label_map": {
+        "A": 40858,
+        "C": 40860
+      }
+    },
+    "40858:40857": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "A",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "D"
+        ]
+      ],
+      "label_map": {
+        "A": 40858,
+        "D": 40857
+      }
+    },
+    "40858:40856": {
+      "votes_x": 0,
+      "votes_y": 2,
+      "winner": "E",
+      "naive_winner": "E",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "E"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "A": 40858,
+        "E": 40856
+      }
+    },
+    "40859:40860": {
+      "votes_x": 0,
+      "votes_y": 2,
+      "winner": "C",
+      "naive_winner": "C",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "C"
+        ]
+      ],
+      "label_map": {
+        "B": 40859,
+        "C": 40860
+      }
+    },
+    "40859:40857": {
+      "votes_x": 0,
+      "votes_y": 2,
+      "winner": "D",
+      "naive_winner": "D",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "D"
+        ]
+      ],
+      "label_map": {
+        "B": 40859,
+        "D": 40857
+      }
+    },
+    "40859:40856": {
+      "votes_x": 0,
+      "votes_y": 2,
+      "winner": "E",
+      "naive_winner": "E",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "E"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "B": 40859,
+        "E": 40856
+      }
+    },
+    "40860:40857": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "C",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ]
+      ],
+      "label_map": {
+        "C": 40860,
+        "D": 40857
+      }
+    },
+    "40860:40856": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "C",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "C": 40860,
+        "E": 40856
+      }
+    },
+    "40857:40856": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "D",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "D": 40857,
+        "E": 40856
+      }
+    }
+  },
+  "6650": {
+    "40864:40863": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "A",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "B"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "B"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "B"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "B"
+        ]
+      ],
+      "label_map": {
+        "A": 40864,
+        "B": 40863
+      }
+    },
+    "40864:40865": {
+      "votes_x": 0,
+      "votes_y": 2,
+      "winner": "C",
+      "naive_winner": "C",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "C"
+        ]
+      ],
+      "label_map": {
+        "A": 40864,
+        "C": 40865
+      }
+    },
+    "40864:40861": {
+      "votes_x": 0,
+      "votes_y": 2,
+      "winner": "D",
+      "naive_winner": "D",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "D"
+        ]
+      ],
+      "label_map": {
+        "A": 40864,
+        "D": 40861
+      }
+    },
+    "40864:40862": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "A",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "A": 40864,
+        "E": 40862
+      }
+    },
+    "40863:40865": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "B",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "C"
+        ]
+      ],
+      "label_map": {
+        "B": 40863,
+        "C": 40865
+      }
+    },
+    "40863:40861": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "B",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "D"
+        ]
+      ],
+      "label_map": {
+        "B": 40863,
+        "D": 40861
+      }
+    },
+    "40863:40862": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "B",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "B": 40863,
+        "E": 40862
+      }
+    },
+    "40865:40861": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "C",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ]
+      ],
+      "label_map": {
+        "C": 40865,
+        "D": 40861
+      }
+    },
+    "40865:40862": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "C",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "C": 40865,
+        "E": 40862
+      }
+    },
+    "40861:40862": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "D",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "D": 40861,
+        "E": 40862
+      }
+    }
+  },
+  "6651": {
+    "40870:40866": {
+      "votes_x": 0,
+      "votes_y": 2,
+      "winner": "B",
+      "naive_winner": "B",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "B"
+        ]
+      ],
+      "label_map": {
+        "A": 40870,
+        "B": 40866
+      }
+    },
+    "40870:40868": {
+      "votes_x": 0,
+      "votes_y": 2,
+      "winner": "C",
+      "naive_winner": "C",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "C"
+        ]
+      ],
+      "label_map": {
+        "A": 40870,
+        "C": 40868
+      }
+    },
+    "40870:40869": {
+      "votes_x": 2,
+      "votes_y": 0,
+      "winner": "A",
+      "naive_winner": "A",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "A"
+        ]
+      ],
+      "label_map": {
+        "A": 40870,
+        "D": 40869
+      }
+    },
+    "40870:40867": {
+      "votes_x": 0,
+      "votes_y": 2,
+      "winner": "E",
+      "naive_winner": "E",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "E"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "A": 40870,
+        "E": 40867
+      }
+    },
+    "40866:40868": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "B",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "C"
+        ]
+      ],
+      "label_map": {
+        "B": 40866,
+        "C": 40868
+      }
+    },
+    "40866:40869": {
+      "votes_x": 2,
+      "votes_y": 0,
+      "winner": "B",
+      "naive_winner": "B",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "B"
+        ]
+      ],
+      "label_map": {
+        "B": 40866,
+        "D": 40869
+      }
+    },
+    "40866:40867": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "B",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "B": 40866,
+        "E": 40867
+      }
+    },
+    "40868:40869": {
+      "votes_x": 2,
+      "votes_y": 0,
+      "winner": "C",
+      "naive_winner": "C",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "C"
+        ]
+      ],
+      "label_map": {
+        "C": 40868,
+        "D": 40869
+      }
+    },
+    "40868:40867": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "C",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "C": 40868,
+        "E": 40867
+      }
+    },
+    "40869:40867": {
+      "votes_x": 0,
+      "votes_y": 2,
+      "winner": "E",
+      "naive_winner": "E",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "E"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "D": 40869,
+        "E": 40867
+      }
+    }
+  },
+  "6652": {
+    "40875:40873": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "A",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "B"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "B"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "B"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "B"
+        ]
+      ],
+      "label_map": {
+        "A": 40875,
+        "B": 40873
+      }
+    },
+    "40875:40874": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "A",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "C"
+        ]
+      ],
+      "label_map": {
+        "A": 40875,
+        "C": 40874
+      }
+    },
+    "40875:40871": {
+      "votes_x": 0,
+      "votes_y": 2,
+      "winner": "D",
+      "naive_winner": "D",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "D"
+        ]
+      ],
+      "label_map": {
+        "A": 40875,
+        "D": 40871
+      }
+    },
+    "40875:40872": {
+      "votes_x": 0,
+      "votes_y": 2,
+      "winner": "E",
+      "naive_winner": "E",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "E"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "A": 40875,
+        "E": 40872
+      }
+    },
+    "40873:40874": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "B",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "C"
+        ]
+      ],
+      "label_map": {
+        "B": 40873,
+        "C": 40874
+      }
+    },
+    "40873:40871": {
+      "votes_x": 0,
+      "votes_y": 2,
+      "winner": "D",
+      "naive_winner": "D",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "D"
+        ]
+      ],
+      "label_map": {
+        "B": 40873,
+        "D": 40871
+      }
+    },
+    "40873:40872": {
+      "votes_x": 0,
+      "votes_y": 2,
+      "winner": "E",
+      "naive_winner": "E",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "E"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "B": 40873,
+        "E": 40872
+      }
+    },
+    "40874:40871": {
+      "votes_x": 0,
+      "votes_y": 2,
+      "winner": "D",
+      "naive_winner": "D",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "D"
+        ]
+      ],
+      "label_map": {
+        "C": 40874,
+        "D": 40871
+      }
+    },
+    "40874:40872": {
+      "votes_x": 0,
+      "votes_y": 2,
+      "winner": "E",
+      "naive_winner": "E",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "E"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "C": 40874,
+        "E": 40872
+      }
+    },
+    "40871:40872": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "D",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "D": 40871,
+        "E": 40872
+      }
+    }
+  },
+  "6653": {
+    "40876:40877": {
+      "votes_x": 0,
+      "votes_y": 2,
+      "winner": "B",
+      "naive_winner": "B",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "B"
+        ]
+      ],
+      "label_map": {
+        "A": 40876,
+        "B": 40877
+      }
+    },
+    "40876:40880": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "A",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "C"
+        ]
+      ],
+      "label_map": {
+        "A": 40876,
+        "C": 40880
+      }
+    },
+    "40876:40878": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "A",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "D"
+        ]
+      ],
+      "label_map": {
+        "A": 40876,
+        "D": 40878
+      }
+    },
+    "40876:40879": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "A",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "A": 40876,
+        "E": 40879
+      }
+    },
+    "40877:40880": {
+      "votes_x": 2,
+      "votes_y": 0,
+      "winner": "B",
+      "naive_winner": "B",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "B"
+        ]
+      ],
+      "label_map": {
+        "B": 40877,
+        "C": 40880
+      }
+    },
+    "40877:40878": {
+      "votes_x": 2,
+      "votes_y": 0,
+      "winner": "B",
+      "naive_winner": "B",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "B"
+        ]
+      ],
+      "label_map": {
+        "B": 40877,
+        "D": 40878
+      }
+    },
+    "40877:40879": {
+      "votes_x": 2,
+      "votes_y": 0,
+      "winner": "B",
+      "naive_winner": "B",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "B"
+        ]
+      ],
+      "label_map": {
+        "B": 40877,
+        "E": 40879
+      }
+    },
+    "40880:40878": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "C",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ]
+      ],
+      "label_map": {
+        "C": 40880,
+        "D": 40878
+      }
+    },
+    "40880:40879": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "C",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "C": 40880,
+        "E": 40879
+      }
+    },
+    "40878:40879": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "D",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "D": 40878,
+        "E": 40879
+      }
+    }
+  },
+  "6654": {
+    "40881:40882": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "A",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "B"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "B"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "B"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "B"
+        ]
+      ],
+      "label_map": {
+        "A": 40881,
+        "B": 40882
+      }
+    },
+    "40881:40885": {
+      "votes_x": 0,
+      "votes_y": 2,
+      "winner": "C",
+      "naive_winner": "C",
+      "rounds": 1,
+      "bias_detected": false,
+      "calls": [
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "C"
+        ]
+      ],
+      "label_map": {
+        "A": 40881,
+        "C": 40885
+      }
+    },
+    "40881:40883": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "A",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "D"
+        ]
+      ],
+      "label_map": {
+        "A": 40881,
+        "D": 40883
+      }
+    },
+    "40881:40884": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "A",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "A"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "A": 40881,
+        "E": 40884
+      }
+    },
+    "40882:40885": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "B",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "C"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "C"
+        ]
+      ],
+      "label_map": {
+        "B": 40882,
+        "C": 40885
+      }
+    },
+    "40882:40883": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "B",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "D"
+        ]
+      ],
+      "label_map": {
+        "B": 40882,
+        "D": 40883
+      }
+    },
+    "40882:40884": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "B",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "B"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "B": 40882,
+        "E": 40884
+      }
+    },
+    "40885:40883": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "C",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "D"
+        ]
+      ],
+      "label_map": {
+        "C": 40885,
+        "D": 40883
+      }
+    },
+    "40885:40884": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "C",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "C"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "C": 40885,
+        "E": 40884
+      }
+    },
+    "40883:40884": {
+      "votes_x": 4,
+      "votes_y": 4,
+      "winner": null,
+      "naive_winner": "D",
+      "rounds": 4,
+      "bias_detected": true,
+      "calls": [
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ],
+        [
+          "forward",
+          "D"
+        ],
+        [
+          "reversed",
+          "E"
+        ]
+      ],
+      "label_map": {
+        "D": 40883,
+        "E": 40884
+      }
+    }
+  }
+}

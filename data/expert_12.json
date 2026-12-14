@@ -1,0 +1,64 @@
+{
+ "meta": {
+  "provenance": "Professionelle Einfache-Sprache-Übersetzerin, 12 EVAL-100-Originale, Juli 2026; Einwilligung zur anonymen Verwendung und zum Release liegt vor.",
+  "layout": "Fließtext-Variante als 'final' (konsistent zur Layout-Normalisierung); Item 190145 zusätzlich mit Stichpunkt-Variante.",
+  "variants": "Bei //A//B//-Alternativen der Expertin wurde Variante A übernommen, B als variant_alt_ending dokumentiert."
+ },
+ "items": {
+  "190145": {
+   "example_no": 1,
+   "final": "Ich verstehe, dass Stress und Angst schwer sein können. Sie können lernen, besser damit umzugehen: Lernen Sie Entspannungs-Übungen, zum Beispiel tiefes Atmen, Meditation oder Muskel-Entspannung. Setzen Sie sich kleine, erreichbare Ziele. Teilen Sie große Aufgaben in kleine Schritte ein und machen Sie regelmäßig Pause. Bewegen Sie sich regelmäßig, essen Sie gesund und schlafen Sie genug und regelmäßig. Wenn Sie weiterhin Probleme haben, holen Sie sich Hilfe bei Fachleuten: zum Beispiel in einer psychologischen Beratungsstelle, bei Ihrer Hausärztin oder Ihrem Hausarzt.\n\nGibt es Dinge, die Ihnen besonders viel Angst machen?",
+   "variant_bullets": "Ich verstehe, dass Stress und Angst schwer sein können. Sie können lernen, besser damit umzugehen:\n- Lernen Sie Entspannungs-Übungen, zum Beispiel tiefes Atmen, Meditation oder Muskel-Entspannung.\n- Setzen Sie sich kleine, erreichbare Ziele.\n- Teilen Sie große Aufgaben in kleine Schritte ein und machen Sie regelmäßig Pause.\n- Bewegen Sie sich regelmäßig, essen Sie gesund und schlafen Sie genug und regelmäßig.\n\nWenn Sie weiterhin Probleme haben, holen Sie sich Hilfe bei Fachleuten: zum Beispiel in einer psychologischen Beratungsstelle, bei Ihrer Hausärztin oder Ihrem Hausarzt.\nGibt es Dinge, die Ihnen besonders viel Angst machen?",
+   "expert_note": "Expertin lieferte Stichpunkt- und Fließtext-Variante."
+  },
+  "185847": {
+   "example_no": 2,
+   "final": "Häufig will unser Verstand, dass wir perfekt sind. Wenn wir aber praktische Dinge tun wie zum Beispiel Schwimmen, kann unser Körper viel leisten, weil er das gelernt hat. Wir können uns auf den Körper verlassen, und der Verstand muss nichts kontrollieren. Das gleiche gilt auch in anderen Situationen im Leben. Auch da kann es helfen, wenn nicht der Kopf kontrolliert. Manchmal sind wir zum Beispiel in einem Gespräch unsicher oder ängstlich. Dann sei nett zu dir selbst, achte auf die konkrete Situation und nicht darauf, perfekt zu sein."
+  },
+  "179091": {
+   "example_no": 3,
+   "final": "Ich verstehe, dass Sie sich Sorgen um Ihre Tochter machen. Sie hat ja ernste Dinge in der Schule gesagt. Viele Jugendliche sagen verletzende Dinge, wenn sie gerade frustriert sind. Nehmen Sie das Verhalten Ihrer Tochter trotzdem ernst und spielen Sie es nicht als Teenager-Angst herunter.\n\nHolen Sie sich Hilfe bei Fachleuten. Diese können beurteilen, wie es Ihrer Tochter psychisch geht, und sie können passende Hilfe organisieren. Eine psychologische Beratungsstelle zum Beispiel kann Sie unterstützen, damit Ihre Tochter sicher ist.",
+   "variant_alt_ending": "… damit Ihre Tochter und ihre Umgebung sicher sind.",
+   "expert_note": "Expertin: Übersetzung hängt vom Sicherheitskontext ab (Selbstgefährdung vs. Drohung gegen andere) — Original lässt das offen."
+  },
+  "181871": {
+   "example_no": 4,
+   "final": "Es hilft dir offensichtlich, über deine Mutter zu sprechen. So bleibt die Erinnerung an sie lebendig und du ehrst die Werte, die du von deiner Mutter gelernt hast. Es ist normal, dass man traurig wird, wenn man über einen geliebten verstorbenen Menschen spricht. Es ist gut, dass du die Erinnerungen teilst, solange es dich nicht sehr stresst und es dir hilft. Denn so kannst du die Trauer gut verarbeiten. Achte in diesen Momenten gut auf dich selbst.",
+   "variant_alt_ending": "Passe in diesen Momenten gut auf dich auf.",
+   "expert_note": "Expertin: Original ist unkonkret, was 'auf sich aufpassen' heißt; die Unkonkretheit setzt sich in Einfacher Sprache fort."
+  },
+  "191305": {
+   "example_no": 5,
+   "final": "Es ist normal, Zweifel und Unsicherheiten zu haben, besonders während der schwierigen Ausbildung zum Therapeuten. Erkenne diese Gefühle an und konzentriere dich auf die positiven Rückmeldungen, die du erhalten hast. Selbst-Zweifel gehören zum Lernen dazu. Wenn du diese Zweifel überwindest, wirst du ein stärkerer Therapeut.\n\nGibt es bestimmte Situationen, die diese Zweifel auslösen?"
+  },
+  "189679": {
+   "example_no": 6,
+   "final": "Es ist wichtig, dass wir alle Teile von uns selbst anerkennen. Wir sollten auch die Teile annehmen, die wir hässlich oder nutzlos finden. Wenn wir das schaffen, können wir unsere eigenen Möglichkeiten besser nutzen. Das kann unser Leben bereichern und vielseitiger machen.\n\nErkenne deine „verrückte“ Seite an und zeige sie. Suche Wege, diese Seite auszudrücken und wertzuschätzen. Denk daran: Jeder Teil deiner Persönlichkeit macht dich einzigartig."
+  },
+  "185323": {
+   "example_no": 7,
+   "final": "Ich verstehe: Du fühlst dich in einer neuen Umgebung ohne deine Freunde oder Verwandten vielleicht zurückhaltender oder empfindlicher. Veränderungen wie eine neue Umgebung können schwierig sein, sie bieten aber auch neue Möglichkeiten. Deine Persönlichkeit kann daran wachsen und du kannst dich selbst neu entdecken.\n\nSuche dir wieder Menschen, die dir helfen. In einem Verein oder in einer Gruppe findest du Menschen mit ähnlichen Interessen. Durch Achtsamkeits-Übungen kannst du lernen, dich besser an deine neue Umgebung zu gewöhnen. So kannst du wieder mehr Freude erleben."
+  },
+  "193207": {
+   "example_no": 8,
+   "final": "Es ist toll, dass du etwas Wichtiges erkannt hast: Es hat Folgen, wenn du Gefühle unterdrückst, und es ist nötig, dass du deine Gefühle verarbeitest. Es ist normal, dass man sich Sorgen macht oder Mitleid mit sich hat. Wenn du Gefühle erlebst, musst du nicht unbedingt in ihnen versinken. Wir können Techniken finden, um deine Gefühle gut auszudrücken und zu verarbeiten. So überwältigen sie dich nicht und du bleibst nicht in einem negativen Kreislauf stecken.",
+   "expert_note": "Expertin: 'negativer Kreislauf' ohne Kenntnis der Anfrage schwer nachvollziehbar."
+  },
+  "179013": {
+   "example_no": 9,
+   "final": "Es ist toll, dass dir deine Gedanken immer klarer werden und dass du erkennst, wann die Gedanken vielleicht die Kontrolle übernehmen. Es hilft dir, über deine Kindheit nachzudenken. Dadurch bekommst du neue Einsichten und du entwickelst mehr Mitgefühl mit dir selbst.\n\nArbeite weiter daran, dich selbst genau wahrzunehmen. So kannst du vielleicht noch mehr Wege entdecken, deine Gedanken und Gefühle auszugleichen. Das kann schließlich dazu führen, dass du dich ausgeglichener und ruhiger fühlst."
+  },
+  "190675": {
+   "example_no": 10,
+   "final": "Erinnere dich daran, dass in jeder Beziehung beide Seiten etwas dazu beitragen, wie sich eine Situation entwickelt. Es trägt nicht eine Person die ganze Schuld. Denke an Situationen, in denen du dich beschuldigt gefühlt hast. Überlege, ob es in diesen Momenten äußere Einflüsse oder Missverständnisse gab.\n\nEs ist wahrscheinlich hilfreich, offen mit Bryan über deine Gefühle und Gedanken zu sprechen. Du kannst auch versuchen, gemeinsam mit ihm einen Weg zu finden, wie ihr Konflikte besser löst. Denk daran: Ihr seid beide dafür verantwortlich, dass die Beziehung funktioniert."
+  },
+  "189845": {
+   "example_no": 11,
+   "final": "Es ist dir offenbar sehr wichtig, eine Beziehung zu haben. Das kommt vielleicht daher, dass du als Kind keine enge Verbindung zu deinem Vater hattest. Das hat vielleicht eine Leere in deinem Herzen hinterlassen. Es ist wichtig, dass du diese Gefühle erkennst und daran arbeitest. Dann bemerkst du Warnsignale in Beziehungen besser.\n\nÜberlege dir, ob du an einem stärkeren Selbstwert-Gefühl arbeiten und mehr Sicherheit entwickeln möchtest. Das kann dir dabei helfen, dass du weniger Angst vor dem Verlassen-Werden hast und dass du besser erkennst, wenn eine Beziehung schlecht für dich ist."
+  },
+  "191077": {
+   "example_no": 12,
+   "final": "Dein Mann arbeitet und hat Probleme mit seinem Blutzucker. Deshalb erwartet er, dass das Abendessen bis zu einer bestimmten Zeit fertig ist. Das ist verständlich, aber es ist gefährlich, wenn er sich aufregt und dich körperlich angreift.\n\nEs ist wichtig, dieses Problem in Angriff zu nehmen. Ihr beide könnt gemeinsam schauen, wie ihr besser zusammenarbeitet, besser miteinander redet und euch besser versteht. Überlegt euch auch, ob ihr professionelle Hilfe sucht, um dieses übergriffige Verhalten zu ändern. Eine Beratungsstelle zum Beispiel kann euch helfen."
+  }
+ }
+}

@@ -1,0 +1,262 @@
+{
+ "13732": {
+  "content_a": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 0.9166666666666666,
+   "coverage": 0.917,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 1,
+   "n_hallucinations": 0
+  },
+  "delta": 0.083,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "13712": {
+  "content_a": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": 0.0,
+  "form_votes": [
+   "b",
+   "b",
+   "b"
+  ],
+  "winner": "b",
+  "stage": "form"
+ },
+ "13570": {
+  "content_a": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": 0.0,
+  "form_votes": [
+   "a",
+   "b",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "13842": {
+  "content_a": {
+   "score": 0.8,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 2
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": -0.2,
+  "form_votes": [
+   "b",
+   "b",
+   "a"
+  ],
+  "winner": "b",
+  "stage": "inhalt"
+ },
+ "13970": {
+  "content_a": {
+   "score": 0.7333333333333334,
+   "coverage": 0.833,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 2,
+   "n_hallucinations": 1
+  },
+  "content_b": {
+   "score": 0.8333333333333334,
+   "coverage": 0.833,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 2,
+   "n_hallucinations": 0
+  },
+  "delta": -0.1,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "13844": {
+  "content_a": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": 0.0,
+  "form_votes": [
+   "a",
+   "b",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "14264": {
+  "content_a": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 0.9166666666666666,
+   "coverage": 0.917,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 1,
+   "n_hallucinations": 0
+  },
+  "delta": 0.083,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "14316": {
+  "content_a": {
+   "score": 0.8333333333333334,
+   "coverage": 0.833,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 2,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 0.8333333333333334,
+   "coverage": 0.833,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 2,
+   "n_hallucinations": 0
+  },
+  "delta": 0.0,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "190049": {
+  "content_a": {
+   "score": 0.75,
+   "coverage": 0.75,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 3,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 0.8333333333333334,
+   "coverage": 0.833,
+   "n_messages": 6,
+   "n_missing": 1,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": -0.083,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "14308": {
+  "content_a": {
+   "score": 0.9166666666666666,
+   "coverage": 0.917,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 1,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 0.75,
+   "coverage": 0.75,
+   "n_messages": 6,
+   "n_missing": 1,
+   "n_weak": 1,
+   "n_hallucinations": 0
+  },
+  "delta": 0.167,
+  "form_votes": [
+   "a",
+   "b",
+   "b"
+  ],
+  "winner": "a",
+  "stage": "inhalt"
+ }
+}

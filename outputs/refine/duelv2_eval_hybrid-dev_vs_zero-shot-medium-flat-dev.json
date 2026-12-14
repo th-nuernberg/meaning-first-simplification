@@ -1,0 +1,2602 @@
+{
+ "14004": {
+  "content_a": {
+   "score": 0.8333333333333334,
+   "coverage": 0.833,
+   "n_messages": 6,
+   "n_missing": 1,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": -0.167,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "b",
+  "stage": "inhalt"
+ },
+ "13868": {
+  "content_a": {
+   "score": 0.8333333333333334,
+   "coverage": 0.833,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 2,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 0.9166666666666666,
+   "coverage": 0.917,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 1,
+   "n_hallucinations": 0
+  },
+  "delta": -0.083,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "13562": {
+  "content_a": {
+   "score": 0.75,
+   "coverage": 0.75,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 3,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 0.9166666666666666,
+   "coverage": 0.917,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 1,
+   "n_hallucinations": 0
+  },
+  "delta": -0.167,
+  "form_votes": [
+   "a",
+   "b",
+   "b"
+  ],
+  "winner": "b",
+  "stage": "inhalt"
+ },
+ "14006": {
+  "content_a": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": 0.0,
+  "form_votes": [
+   "a",
+   "b",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "13734": {
+  "content_a": {
+   "score": 0.6666666666666666,
+   "coverage": 0.667,
+   "n_messages": 6,
+   "n_missing": 1,
+   "n_weak": 2,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 0.75,
+   "coverage": 0.75,
+   "n_messages": 6,
+   "n_missing": 1,
+   "n_weak": 1,
+   "n_hallucinations": 0
+  },
+  "delta": -0.083,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "14120": {
+  "content_a": {
+   "score": 0.9166666666666666,
+   "coverage": 0.917,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 1,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 0.9166666666666666,
+   "coverage": 0.917,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 1,
+   "n_hallucinations": 0
+  },
+  "delta": 0.0,
+  "form_votes": [
+   "a",
+   "b",
+   "b"
+  ],
+  "winner": "b",
+  "stage": "form"
+ },
+ "14468": {
+  "content_a": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": 0.0,
+  "form_votes": [
+   "b",
+   "a",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "14500": {
+  "content_a": {
+   "score": 0.7333333333333334,
+   "coverage": 0.833,
+   "n_messages": 6,
+   "n_missing": 1,
+   "n_weak": 0,
+   "n_hallucinations": 1
+  },
+  "content_b": {
+   "score": 0.8333333333333334,
+   "coverage": 0.833,
+   "n_messages": 6,
+   "n_missing": 1,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": -0.1,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "14740": {
+  "content_a": {
+   "score": 0.8166666666666667,
+   "coverage": 0.917,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 1,
+   "n_hallucinations": 1
+  },
+  "content_b": {
+   "score": 0.9166666666666666,
+   "coverage": 0.917,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 1,
+   "n_hallucinations": 0
+  },
+  "delta": -0.1,
+  "form_votes": [
+   "b",
+   "a",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "14834": {
+  "content_a": {
+   "score": 0.75,
+   "coverage": 0.75,
+   "n_messages": 6,
+   "n_missing": 1,
+   "n_weak": 1,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 0.4666666666666666,
+   "coverage": 0.667,
+   "n_messages": 6,
+   "n_missing": 1,
+   "n_weak": 2,
+   "n_hallucinations": 2
+  },
+  "delta": 0.283,
+  "form_votes": [
+   "a",
+   "b",
+   "b"
+  ],
+  "winner": "a",
+  "stage": "inhalt"
+ },
+ "14888": {
+  "content_a": {
+   "score": 0.0,
+   "coverage": 0.0,
+   "n_messages": 6,
+   "n_missing": 6,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 0.9166666666666666,
+   "coverage": 0.917,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 1,
+   "n_hallucinations": 0
+  },
+  "delta": -0.917,
+  "form_votes": [
+   "b",
+   "b",
+   "b"
+  ],
+  "winner": "b",
+  "stage": "inhalt"
+ },
+ "15086": {
+  "content_a": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": 0.0,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "14984": {
+  "content_a": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": 0.0,
+  "form_votes": [
+   "b",
+   "b",
+   "a"
+  ],
+  "winner": "b",
+  "stage": "form"
+ },
+ "178089": {
+  "content_a": {
+   "score": 0.8333333333333334,
+   "coverage": 0.833,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 2,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": -0.167,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "b",
+  "stage": "inhalt"
+ },
+ "177769": {
+  "content_a": {
+   "score": 0.7166666666666666,
+   "coverage": 0.917,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 1,
+   "n_hallucinations": 2
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": -0.283,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "b",
+  "stage": "inhalt"
+ },
+ "178107": {
+  "content_a": {
+   "score": 0.8333333333333334,
+   "coverage": 0.833,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 2,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": -0.167,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "b",
+  "stage": "inhalt"
+ },
+ "178411": {
+  "content_a": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": 0.0,
+  "form_votes": [
+   "b",
+   "a",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "178361": {
+  "content_a": {
+   "score": 0.9166666666666666,
+   "coverage": 0.917,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 1,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 0.9166666666666666,
+   "coverage": 0.917,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 1,
+   "n_hallucinations": 0
+  },
+  "delta": 0.0,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "179005": {
+  "content_a": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": 0.0,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "178371": {
+  "content_a": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": 0.0,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "179097": {
+  "content_a": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 0.8333333333333334,
+   "coverage": 0.833,
+   "n_messages": 6,
+   "n_missing": 1,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": 0.167,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "inhalt"
+ },
+ "179099": {
+  "content_a": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": 0.0,
+  "form_votes": [
+   "b",
+   "a",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "179643": {
+  "content_a": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": 0.0,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "180263": {
+  "content_a": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 0.9166666666666666,
+   "coverage": 0.917,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 1,
+   "n_hallucinations": 0
+  },
+  "delta": 0.083,
+  "form_votes": [
+   "a",
+   "b",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "179825": {
+  "content_a": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": 0.0,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "180241": {
+  "content_a": {
+   "score": 0.8333333333333334,
+   "coverage": 0.833,
+   "n_messages": 6,
+   "n_missing": 1,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": -0.167,
+  "form_votes": [
+   "b",
+   "b",
+   "b"
+  ],
+  "winner": "b",
+  "stage": "inhalt"
+ },
+ "181067": {
+  "content_a": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": 0.0,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "180619": {
+  "content_a": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": 0.0,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "181449": {
+  "content_a": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 0.9166666666666666,
+   "coverage": 0.917,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 1,
+   "n_hallucinations": 0
+  },
+  "delta": 0.083,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "181645": {
+  "content_a": {
+   "score": 0.8166666666666667,
+   "coverage": 0.917,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 1,
+   "n_hallucinations": 1
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": -0.183,
+  "form_votes": [
+   "b",
+   "b",
+   "b"
+  ],
+  "winner": "b",
+  "stage": "inhalt"
+ },
+ "182043": {
+  "content_a": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": 0.0,
+  "form_votes": [
+   "a",
+   "a",
+   "b"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "181981": {
+  "content_a": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": 0.0,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "182601": {
+  "content_a": {
+   "score": 0.4166666666666667,
+   "coverage": 0.417,
+   "n_messages": 6,
+   "n_missing": 2,
+   "n_weak": 3,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 0.9166666666666666,
+   "coverage": 0.917,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 1,
+   "n_hallucinations": 0
+  },
+  "delta": -0.5,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "b",
+  "stage": "inhalt"
+ },
+ "182805": {
+  "content_a": {
+   "score": 0.9166666666666666,
+   "coverage": 0.917,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 1,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 0.9166666666666666,
+   "coverage": 0.917,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 1,
+   "n_hallucinations": 0
+  },
+  "delta": 0.0,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "183039": {
+  "content_a": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": 0.0,
+  "form_votes": [
+   "a",
+   "a",
+   "b"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "182977": {
+  "content_a": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": 0.0,
+  "form_votes": [
+   "b",
+   "a",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "182919": {
+  "content_a": {
+   "score": 0.8,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 2
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": -0.2,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "b",
+  "stage": "inhalt"
+ },
+ "182443": {
+  "content_a": {
+   "score": 0.9,
+   "coverage": 0.9,
+   "n_messages": 5,
+   "n_missing": 0,
+   "n_weak": 1,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 5,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": -0.1,
+  "form_votes": [
+   "b",
+   "a",
+   "b"
+  ],
+  "winner": "b",
+  "stage": "form"
+ },
+ "183115": {
+  "content_a": {
+   "score": 0.8166666666666667,
+   "coverage": 0.917,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 1,
+   "n_hallucinations": 1
+  },
+  "content_b": {
+   "score": 0.8333333333333334,
+   "coverage": 0.833,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 2,
+   "n_hallucinations": 0
+  },
+  "delta": -0.017,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "183123": {
+  "content_a": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": 0.0,
+  "form_votes": [
+   "b",
+   "b",
+   "b"
+  ],
+  "winner": "b",
+  "stage": "form"
+ },
+ "183145": {
+  "content_a": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 0.9166666666666666,
+   "coverage": 0.917,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 1,
+   "n_hallucinations": 0
+  },
+  "delta": 0.083,
+  "form_votes": [
+   "a",
+   "a",
+   "b"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "183537": {
+  "content_a": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 4,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 4,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": 0.0,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "183957": {
+  "content_a": {
+   "score": 0.9166666666666666,
+   "coverage": 0.917,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 1,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": -0.083,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "184061": {
+  "content_a": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": 0.0,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "183059": {
+  "content_a": {
+   "score": 0.9166666666666666,
+   "coverage": 0.917,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 1,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": -0.083,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "184495": {
+  "content_a": {
+   "score": 0.9166666666666666,
+   "coverage": 0.917,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 1,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 0.9166666666666666,
+   "coverage": 0.917,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 1,
+   "n_hallucinations": 0
+  },
+  "delta": 0.0,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "184637": {
+  "content_a": {
+   "score": 0.9166666666666666,
+   "coverage": 0.917,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 1,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": -0.083,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "184185": {
+  "content_a": {
+   "score": 0.7333333333333334,
+   "coverage": 0.833,
+   "n_messages": 6,
+   "n_missing": 1,
+   "n_weak": 0,
+   "n_hallucinations": 1
+  },
+  "content_b": {
+   "score": 0.8166666666666667,
+   "coverage": 0.917,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 1,
+   "n_hallucinations": 1
+  },
+  "delta": -0.083,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "184233": {
+  "content_a": {
+   "score": 0.9166666666666666,
+   "coverage": 0.917,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 1,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 0.9166666666666666,
+   "coverage": 0.917,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 1,
+   "n_hallucinations": 0
+  },
+  "delta": 0.0,
+  "form_votes": [
+   "b",
+   "b",
+   "b"
+  ],
+  "winner": "b",
+  "stage": "form"
+ },
+ "184727": {
+  "content_a": {
+   "score": 0.8333333333333334,
+   "coverage": 0.833,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 2,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 0.6666666666666666,
+   "coverage": 0.667,
+   "n_messages": 6,
+   "n_missing": 2,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": 0.167,
+  "form_votes": [
+   "a",
+   "b",
+   "b"
+  ],
+  "winner": "a",
+  "stage": "inhalt"
+ },
+ "185875": {
+  "content_a": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": 0.0,
+  "form_votes": [
+   "a",
+   "b",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "185613": {
+  "content_a": {
+   "score": 0.9166666666666666,
+   "coverage": 0.917,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 1,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": -0.083,
+  "form_votes": [
+   "b",
+   "b",
+   "b"
+  ],
+  "winner": "b",
+  "stage": "form"
+ },
+ "185867": {
+  "content_a": {
+   "score": 0.8333333333333334,
+   "coverage": 0.833,
+   "n_messages": 6,
+   "n_missing": 1,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": -0.167,
+  "form_votes": [
+   "a",
+   "b",
+   "b"
+  ],
+  "winner": "b",
+  "stage": "inhalt"
+ },
+ "185973": {
+  "content_a": {
+   "score": 0.9166666666666666,
+   "coverage": 0.917,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 1,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 0.8333333333333334,
+   "coverage": 0.833,
+   "n_messages": 6,
+   "n_missing": 1,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": 0.083,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "186289": {
+  "content_a": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": 0.0,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "187137": {
+  "content_a": {
+   "score": 0.9,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 1
+  },
+  "content_b": {
+   "score": 0.9,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 1
+  },
+  "delta": 0.0,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "187031": {
+  "content_a": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 0.9166666666666666,
+   "coverage": 0.917,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 1,
+   "n_hallucinations": 0
+  },
+  "delta": 0.083,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "186945": {
+  "content_a": {
+   "score": 0.8166666666666667,
+   "coverage": 0.917,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 1,
+   "n_hallucinations": 1
+  },
+  "content_b": {
+   "score": 0.9166666666666666,
+   "coverage": 0.917,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 1,
+   "n_hallucinations": 0
+  },
+  "delta": -0.1,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "187585": {
+  "content_a": {
+   "score": 0.9166666666666666,
+   "coverage": 0.917,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 1,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 0.8333333333333334,
+   "coverage": 0.833,
+   "n_messages": 6,
+   "n_missing": 1,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": 0.083,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "187699": {
+  "content_a": {
+   "score": 0.9166666666666666,
+   "coverage": 0.917,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 1,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": -0.083,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "187639": {
+  "content_a": {
+   "score": 0.9,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 1
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": -0.1,
+  "form_votes": [
+   "a",
+   "b",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "187701": {
+  "content_a": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": 0.0,
+  "form_votes": [
+   "a",
+   "b",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "187723": {
+  "content_a": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": 0.0,
+  "form_votes": [
+   "a",
+   "b",
+   "b"
+  ],
+  "winner": "b",
+  "stage": "form"
+ },
+ "187705": {
+  "content_a": {
+   "score": 0.8333333333333334,
+   "coverage": 0.833,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 2,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": -0.167,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "b",
+  "stage": "inhalt"
+ },
+ "187703": {
+  "content_a": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": 0.0,
+  "form_votes": [
+   "b",
+   "a",
+   "b"
+  ],
+  "winner": "b",
+  "stage": "form"
+ },
+ "187791": {
+  "content_a": {
+   "score": 0.9166666666666666,
+   "coverage": 0.917,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 1,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 0.9166666666666666,
+   "coverage": 0.917,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 1,
+   "n_hallucinations": 0
+  },
+  "delta": 0.0,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "187809": {
+  "content_a": {
+   "score": 0.8333333333333334,
+   "coverage": 0.833,
+   "n_messages": 6,
+   "n_missing": 1,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 0.8333333333333334,
+   "coverage": 0.833,
+   "n_messages": 6,
+   "n_missing": 1,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": 0.0,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "188105": {
+  "content_a": {
+   "score": 0.9166666666666666,
+   "coverage": 0.917,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 1,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 0.8333333333333334,
+   "coverage": 0.833,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 2,
+   "n_hallucinations": 0
+  },
+  "delta": 0.083,
+  "form_votes": [
+   "b",
+   "a",
+   "b"
+  ],
+  "winner": "b",
+  "stage": "form"
+ },
+ "187789": {
+  "content_a": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 0.8166666666666667,
+   "coverage": 0.917,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 1,
+   "n_hallucinations": 1
+  },
+  "delta": 0.183,
+  "form_votes": [
+   "b",
+   "b",
+   "b"
+  ],
+  "winner": "a",
+  "stage": "inhalt"
+ },
+ "188507": {
+  "content_a": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": 0.0,
+  "form_votes": [
+   "a",
+   "b",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "188655": {
+  "content_a": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 0.9166666666666666,
+   "coverage": 0.917,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 1,
+   "n_hallucinations": 0
+  },
+  "delta": 0.083,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "188307": {
+  "content_a": {
+   "score": 0.8333333333333334,
+   "coverage": 0.833,
+   "n_messages": 6,
+   "n_missing": 1,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 0.6666666666666666,
+   "coverage": 0.667,
+   "n_messages": 6,
+   "n_missing": 2,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": 0.167,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "inhalt"
+ },
+ "188663": {
+  "content_a": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": 0.0,
+  "form_votes": [
+   "b",
+   "b",
+   "a"
+  ],
+  "winner": "b",
+  "stage": "form"
+ },
+ "188683": {
+  "content_a": {
+   "score": 0.44999999999999996,
+   "coverage": 0.75,
+   "n_messages": 6,
+   "n_missing": 1,
+   "n_weak": 1,
+   "n_hallucinations": 3
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": -0.55,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "b",
+  "stage": "inhalt"
+ },
+ "189161": {
+  "content_a": {
+   "score": 0.8333333333333334,
+   "coverage": 0.833,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 2,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": -0.167,
+  "form_votes": [
+   "a",
+   "b",
+   "a"
+  ],
+  "winner": "b",
+  "stage": "inhalt"
+ },
+ "188989": {
+  "content_a": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": 0.0,
+  "form_votes": [
+   "b",
+   "a",
+   "b"
+  ],
+  "winner": "b",
+  "stage": "form"
+ },
+ "189511": {
+  "content_a": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": 0.0,
+  "form_votes": [
+   "b",
+   "a",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "189201": {
+  "content_a": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": 0.0,
+  "form_votes": [
+   "b",
+   "a",
+   "b"
+  ],
+  "winner": "b",
+  "stage": "form"
+ },
+ "189935": {
+  "content_a": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": 0.0,
+  "form_votes": [
+   "a",
+   "b",
+   "b"
+  ],
+  "winner": "b",
+  "stage": "form"
+ },
+ "190441": {
+  "content_a": {
+   "score": 0.8,
+   "coverage": 0.8,
+   "n_messages": 5,
+   "n_missing": 0,
+   "n_weak": 2,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 5,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": -0.2,
+  "form_votes": [
+   "b",
+   "b",
+   "b"
+  ],
+  "winner": "b",
+  "stage": "inhalt"
+ },
+ "190743": {
+  "content_a": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": 0.0,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "190693": {
+  "content_a": {
+   "score": 0.9166666666666666,
+   "coverage": 0.917,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 1,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 0.75,
+   "coverage": 0.75,
+   "n_messages": 6,
+   "n_missing": 1,
+   "n_weak": 1,
+   "n_hallucinations": 0
+  },
+  "delta": 0.167,
+  "form_votes": [
+   "b",
+   "a",
+   "b"
+  ],
+  "winner": "a",
+  "stage": "inhalt"
+ },
+ "190659": {
+  "content_a": {
+   "score": 0.8333333333333334,
+   "coverage": 0.833,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 2,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": -0.167,
+  "form_votes": [
+   "b",
+   "a",
+   "a"
+  ],
+  "winner": "b",
+  "stage": "inhalt"
+ },
+ "190807": {
+  "content_a": {
+   "score": 0.8166666666666667,
+   "coverage": 0.917,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 1,
+   "n_hallucinations": 1
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": -0.183,
+  "form_votes": [
+   "b",
+   "a",
+   "a"
+  ],
+  "winner": "b",
+  "stage": "inhalt"
+ },
+ "190889": {
+  "content_a": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": 0.0,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "190869": {
+  "content_a": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": 0.0,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "190853": {
+  "content_a": {
+   "score": 0.8,
+   "coverage": 0.9,
+   "n_messages": 5,
+   "n_missing": 0,
+   "n_weak": 1,
+   "n_hallucinations": 1
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 5,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": -0.2,
+  "form_votes": [
+   "b",
+   "b",
+   "a"
+  ],
+  "winner": "b",
+  "stage": "inhalt"
+ },
+ "191059": {
+  "content_a": {
+   "score": 0.5833333333333334,
+   "coverage": 0.583,
+   "n_messages": 6,
+   "n_missing": 2,
+   "n_weak": 1,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": -0.417,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "b",
+  "stage": "inhalt"
+ },
+ "191385": {
+  "content_a": {
+   "score": 0.9166666666666666,
+   "coverage": 0.917,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 1,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": -0.083,
+  "form_votes": [
+   "a",
+   "a",
+   "b"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "191829": {
+  "content_a": {
+   "score": 0.8333333333333334,
+   "coverage": 0.833,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 2,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 0.8333333333333334,
+   "coverage": 0.833,
+   "n_messages": 6,
+   "n_missing": 1,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": 0.0,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "191397": {
+  "content_a": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": 0.0,
+  "form_votes": [
+   "b",
+   "b",
+   "b"
+  ],
+  "winner": "b",
+  "stage": "form"
+ },
+ "191465": {
+  "content_a": {
+   "score": 0.8333333333333334,
+   "coverage": 0.833,
+   "n_messages": 6,
+   "n_missing": 1,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 0.8333333333333334,
+   "coverage": 0.833,
+   "n_messages": 6,
+   "n_missing": 1,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": 0.0,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "191889": {
+  "content_a": {
+   "score": 0.9166666666666666,
+   "coverage": 0.917,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 1,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 0.8333333333333334,
+   "coverage": 0.833,
+   "n_messages": 6,
+   "n_missing": 1,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": 0.083,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "192371": {
+  "content_a": {
+   "score": 0.7333333333333334,
+   "coverage": 0.833,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 2,
+   "n_hallucinations": 1
+  },
+  "content_b": {
+   "score": 0.8333333333333334,
+   "coverage": 0.833,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 2,
+   "n_hallucinations": 0
+  },
+  "delta": -0.1,
+  "form_votes": [
+   "b",
+   "b",
+   "b"
+  ],
+  "winner": "b",
+  "stage": "form"
+ },
+ "192397": {
+  "content_a": {
+   "score": 0.9166666666666666,
+   "coverage": 0.917,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 1,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 0.75,
+   "coverage": 0.75,
+   "n_messages": 6,
+   "n_missing": 1,
+   "n_weak": 1,
+   "n_hallucinations": 0
+  },
+  "delta": 0.167,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "inhalt"
+ },
+ "192857": {
+  "content_a": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": 0.0,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "193127": {
+  "content_a": {
+   "score": 0.75,
+   "coverage": 0.75,
+   "n_messages": 6,
+   "n_missing": 1,
+   "n_weak": 1,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 0.8333333333333334,
+   "coverage": 0.833,
+   "n_messages": 6,
+   "n_missing": 1,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": -0.083,
+  "form_votes": [
+   "a",
+   "b",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "193469": {
+  "content_a": {
+   "score": 0.8333333333333334,
+   "coverage": 0.833,
+   "n_messages": 6,
+   "n_missing": 1,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": -0.167,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "b",
+  "stage": "inhalt"
+ },
+ "193229": {
+  "content_a": {
+   "score": 0.9166666666666666,
+   "coverage": 0.917,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 1,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 1.0,
+   "coverage": 1.0,
+   "n_messages": 6,
+   "n_missing": 0,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": -0.083,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "a",
+  "stage": "form"
+ },
+ "193475": {
+  "content_a": {
+   "score": 0.6666666666666666,
+   "coverage": 0.667,
+   "n_messages": 6,
+   "n_missing": 2,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "content_b": {
+   "score": 0.8333333333333334,
+   "coverage": 0.833,
+   "n_messages": 6,
+   "n_missing": 1,
+   "n_weak": 0,
+   "n_hallucinations": 0
+  },
+  "delta": -0.167,
+  "form_votes": [
+   "a",
+   "a",
+   "a"
+  ],
+  "winner": "b",
+  "stage": "inhalt"
+ }
+}

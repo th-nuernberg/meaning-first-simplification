@@ -1,0 +1,1502 @@
+{
+ "193043": {
+  "final": "Es ist okay, wenn Sie sich überfordert fühlen. Besonders, wenn Sie alles allein machen.\n\nIch rate Ihnen: Redet mit Ihrem Partner. Sagt ihm, wie viel Arbeit Sie haben. Oder: Überlegt, welche Aufgaben Sie an andere Menschen abgeben.\n\nDas kann den Stress weniger machen. Und es kann Ihnen helfen, bessere Entscheidungen zu treffen.\n\nGibt es eine Möglichkeit, dass Sie diese Ideen prüfen? Oder dass Sie Ihrem Partner oder anderen Menschen mitteilen, was Sie tun möchten?",
+  "first_draft": "Es ist okay, wenn Sie sich überfordert fühlen. Besonders, wenn Sie alles allein machen.\n\nIch rate Ihnen: Redet mit Ihrem Partner. Sagt ihm, wie viel Arbeit Sie haben. Oder: Überlegt, welche Aufgaben Sie an andere Menschen abgeben.\n\nDas kann den Stress weniger machen. Und es kann Ihnen helfen, bessere Entscheidungen zu treffen.\n\nGibt es eine Möglichkeit, dass Sie diese Ideen prüfen? Oder dass Sie Ihrem Partner oder anderen Menschen mitteilen, was Sie tun möchten?",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 9.9,
+   "completion_tokens": 108,
+   "prompt_tokens": 1435
+  }
+ },
+ "13842": {
+  "final": "Du hast schon für das gesorgt, was du „feige“ findest. Du hast deine Handlung erkannt. Du hast versucht, sie zu ändern. Du hast gesehen, dass deine Handlung nicht gut war. Du hast gezeigt, dass du bereit bist, richtig zu handeln. Das sind Beispiele dafür, wie man Dinge in Ordnung bringt.\n\nDer eigentliche Fahrer ist nicht da. Er will wissen, was er tun soll. Er will wissen, was er tun muss. Er will wissen, was er tun soll. Er will wissen, was er fühlen soll. Das ist das Beste, was du tun kannst. Du hast die Situation aus der Sicht des Fahrers gesehen.",
+  "first_draft": "Du hast schon für das gesorgt, was du „feige“ findest. Du hast deine Handlung erkannt. Du hast versucht, sie zu ändern. Du hast gesehen, dass deine Handlung nicht gut war. Du hast gezeigt, dass du bereit bist, richtig zu handeln. Das sind Beispiele dafür, wie man Dinge in Ordnung bringt.\n\nDer eigentliche Fahrer ist nicht da. Er will wissen, was er tun soll. Er will wissen, was er tun muss. Er will wissen, was er tun soll. Er will wissen, was er fühlen soll. Das ist das Beste, was du tun kannst. Du hast die Situation aus der Sicht des Fahrers gesehen.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 4.6,
+   "completion_tokens": 138,
+   "prompt_tokens": 1429
+  }
+ },
+ "189845": {
+  "final": "Es klingt so: Du willst in einer Beziehung sein. Aber du hast das Gefühl: Du hast keine gute Beziehung zu deinem Vater. Das macht dich traurig. Das fühlt sich an wie ein leeres Herz.\n\nEs ist wichtig: Du erkennst diese Gefühle. Du arbeitest daran. Dann ignorierst du nicht mehr die Warnsignale in Beziehungen.\n\nHast du schon daran gedacht: Du willst dich stärker fühlen. Du willst dich sicherer fühlen. Dann traust du dich nicht mehr, allein zu sein. Dann weißt du nicht mehr: Eine Beziehung ist vielleicht nicht gut für dich.\n\nDu kannst das machen: Du arbeitest an dir selbst. Du lernst, dich besser zu fühlen. Dann traust du dich nicht mehr, allein zu sein. Dann weißt du nicht mehr: Eine Beziehung ist vielleicht nicht gut für dich.",
+  "first_draft": "Es klingt so: Du willst in einer Beziehung sein. Aber du hast das Gefühl: Du hast keine gute Beziehung zu deinem Vater. Das macht dich traurig. Das fühlt sich an wie ein leeres Herz.\n\nEs ist wichtig: Du erkennst diese Gefühle. Du arbeitest daran. Dann ignorierst du nicht mehr die Warnsignale in Beziehungen.\n\nHast du schon daran gedacht: Du willst dich stärker fühlen. Du willst dich sicherer fühlen. Dann traust du dich nicht mehr, allein zu sein. Dann weißt du nicht mehr: Eine Beziehung ist vielleicht nicht gut für dich.\n\nDu kannst das machen: Du arbeitest an dir selbst. Du lernst, dich besser zu fühlen. Dann traust du dich nicht mehr, allein zu sein. Dann weißt du nicht mehr: Eine Beziehung ist vielleicht nicht gut für dich.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 5.8,
+   "completion_tokens": 178,
+   "prompt_tokens": 1431
+  }
+ },
+ "13844": {
+  "final": "Angst ist normal. Sie zeigt ein Problem, das jetzt ist. Sie fühlt sich oft so: Sie sind traurig. Oder Sie fühlen sich verletzt. Oder Sie fühlen sich durch Menschen verletzt.\n\nVersuchen Sie: Wer bin ich? Was mag ich? Worüber mache ich mich unwohl? Besonders über meine Gefühle. Ich fühle mich verletzt. Oder ich fühle mich durch Menschen verletzt. Oder ich fühle mich durch wichtige Menschen verletzt.\n\nAngst kann man nicht direkt loswerden. Dafür ist es besser: Sie verstehen alte Verletzungen. Sie verstehen alte Ängste. Sie akzeptieren diese Ängste freundlich.\n\nWenn Sie sich mit den alten Situationen wohlfühlen, dann wird die Angst weniger.\n\nSie lernen neue Wege. Sie finden neue Wege, um mit anderen zu reden. Sie finden neue Wege, um mit anderen zu verwickern. Sie finden neue Wege, um mit anderen zu helfen.",
+  "first_draft": "Angst ist normal. Sie zeigt ein Problem, das jetzt ist. Sie fühlt sich oft so: Sie sind traurig. Oder Sie fühlen sich verletzt. Oder Sie fühlen sich durch Menschen verletzt.\n\nVersuchen Sie: Wer bin ich? Was mag ich? Worüber mache ich mich unwohl? Besonders über meine Gefühle. Ich fühle mich verletzt. Oder ich fühle mich durch Menschen verletzt. Oder ich fühle mich durch wichtige Menschen verletzt.\n\nAngst kann man nicht direkt loswerden. Dafür ist es besser: Sie verstehen alte Verletzungen. Sie verstehen alte Ängste. Sie akzeptieren diese Ängste freundlich.\n\nWenn Sie sich mit den alten Situationen wohlfühlen, dann wird die Angst weniger.\n\nSie lernen neue Wege. Sie finden neue Wege, um mit anderen zu reden. Sie finden neue Wege, um mit anderen zu verwickern. Sie finden neue Wege, um mit anderen zu helfen.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 10.8,
+   "completion_tokens": 194,
+   "prompt_tokens": 1480
+  }
+ },
+ "189601": {
+  "final": "Du hast Fortschritte gemacht. Du hast in diesen Treffen Respekt gezeigt. Du hast dich durchgesetzt. Wenn du das weiter machst, wirst du sich wohler fühlen. Du wirst besser mit der Nervosität und Angst umgehen.\n\nMach weiter so. Denk an die Fortschritte. Versuche, Respekt zu zeigen. Versuche, für dich selbst einzustehen.",
+  "first_draft": "Du hast Fortschritte gemacht. Du hast in diesen Treffen Respekt gezeigt. Du hast dich durchgesetzt. Wenn du das weiter machst, wirst du sich wohler fühlen. Du wirst besser mit der Nervosität und Angst umgehen.\n\nMach weiter so. Denk an die Fortschritte. Versuche, Respekt zu zeigen. Versuche, für dich selbst einzustehen.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 3.0,
+   "completion_tokens": 82,
+   "prompt_tokens": 1406
+  }
+ },
+ "181983": {
+  "final": "Du machst dir viel Gedanken um deine Mutter. Du willst nicht, dass sie sich verletzt. Aber du willst auch nicht, dass es zu Streit kommt.\n\nDu hast Probleme, weil du zu viel für dich und deine Mutter tun willst. Aber du weißt nicht, was genau die Probleme auslöst.\n\nVielleicht hilft es, wenn du schaust, was dich stört. Dann könnt ihr besser reden. So wird die Beziehung besser. Und du musst nicht so viel Stress haben.\n\nWichtig ist: Du musst Grenzen setzen. So geht es dir besser.",
+  "first_draft": "Du machst dir viel Gedanken um deine Mutter. Du willst nicht, dass sie sich verletzt. Aber du willst auch nicht, dass es zu Streit kommt.\n\nDu hast Probleme, weil du zu viel für dich und deine Mutter tun willst. Aber du weißt nicht, was genau die Probleme auslöst.\n\nVielleicht hilft es, wenn du schaust, was dich stört. Dann könnt ihr besser reden. So wird die Beziehung besser. Und du musst nicht so viel Stress haben.\n\nWichtig ist: Du musst Grenzen setzen. So geht es dir besser.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 4.3,
+   "completion_tokens": 118,
+   "prompt_tokens": 1437
+  }
+ },
+ "14316": {
+  "final": "Wenn Sie ein Trauma haben, ist es schwer, selbst zu helfen. Das liegt daran, dass Sie Angst haben. Diese Angst ist so stark, dass Sie nicht mehr auf die Erinnerung zurückkommen wollen.\n\nAm besten helfen Sie sich mit einem Psychologen. Dort können Sie lernen, wie Sie mit Ihren Gedanken umgehen.\n\nViele andere Probleme können einzeln behandelt werden. Wenn Sie selbst etwas tun wollen.\n\nPanikattacken und Depressionen können gut mit Selbsthilfe behandelt werden. Das Centre for Clinical Interventions hat viele Bücher für Selbsthilfe. Die Bücher helfen Ihnen, Panikattacken und Depressionen zu verstehen.\n\nEgal, ob Sie die Probleme selbst lösen oder mit einem Profi helfen: Ihre Panikattacken müssen zuerst gelöst werden. Dann können Sie mit Ihrer Erinnerung arbeiten.\n\nIch hoffe, das hilft Ihnen. Wenn Sie noch Fragen haben, können Sie sie stellen.",
+  "first_draft": "Wenn Sie ein Trauma haben, ist es schwer, selbst zu helfen. Das liegt daran, dass Sie Angst haben. Diese Angst ist so stark, dass Sie nicht mehr auf die Erinnerung zurückkommen wollen.\n\nAm besten helfen Sie sich mit einem Psychologen. Dort können Sie lernen, wie Sie mit Ihren Gedanken umgehen.\n\nViele andere Probleme können einzeln behandelt werden. Wenn Sie selbst etwas tun wollen.\n\nPanikattacken und Depressionen können gut mit Selbsthilfe behandelt werden. Das Centre for Clinical Interventions hat viele Bücher für Selbsthilfe. Die Bücher helfen Ihnen, Panikattacken und Depressionen zu verstehen.\n\nEgal, ob Sie die Probleme selbst lösen oder mit einem Profi helfen: Ihre Panikattacken müssen zuerst gelöst werden. Dann können Sie mit Ihrer Erinnerung arbeiten.\n\nIch hoffe, das hilft Ihnen. Wenn Sie noch Fragen haben, können Sie sie stellen.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 6.9,
+   "completion_tokens": 186,
+   "prompt_tokens": 1554
+  }
+ },
+ "191077": {
+  "final": "Dein Mann erwartet, dass das Abendessen wegen seiner Arbeit und seinem Blutzucker fertig ist. Das ist nicht unzumutbar. Aber es ist auch nicht okay, dass er sich aufregt und sich körperlich überfordert.\n\nEs ist wichtig, das Problem zu lösen. Und zu prüfen, ob ihr beide zusammen arbeiten könnt. Dann könnt ihr besser reden. Und ihr versteht besser, was passiert.\n\nHast ihr schon daran gedacht, Hilfe zu suchen? Oder ein Unterstützungssystem? Damit ihr das Problem angeht?",
+  "first_draft": "Dein Mann erwartet, dass das Abendessen wegen seiner Arbeit und seinem Blutzucker fertig ist. Das ist nicht unzumutbar. Aber es ist auch nicht okay, dass er sich aufregt und sich körperlich überfordert.\n\nEs ist wichtig, das Problem zu lösen. Und zu prüfen, ob ihr beide zusammen arbeiten könnt. Dann könnt ihr besser reden. Und ihr versteht besser, was passiert.\n\nHast ihr schon daran gedacht, Hilfe zu suchen? Oder ein Unterstützungssystem? Damit ihr das Problem angeht?",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 5.9,
+   "completion_tokens": 112,
+   "prompt_tokens": 1435
+  }
+ },
+ "189009": {
+  "final": "Es ist gut, dass du siehst, wie Angst dein Verhalten beeinflusst. Und dass du Hilfe suchst, um damit umzugehen.\n\nEin guter Weg ist: Wenn du viel Stress hast, übst du Achtsamkeit und tiefe Atemübungen. Das hilft dir, ruhig zu werden. Dann kannst du besser über deine Wünsche reden. Du verlierst nicht die Kontrolle.\n\nDu kannst auch lernen, schlechte Gedanken zu hinterfragen. Das hilft dir, Ängste weniger zu haben. Und du kannst besser reden.\n\nDenk daran: Es braucht Zeit und Übung. Sei geduldig mit dir selbst. Wenn du an diesen Übungen arbeitest.",
+  "first_draft": "Es ist gut, dass du siehst, wie Angst dein Verhalten beeinflusst. Und dass du Hilfe suchst, um damit umzugehen.\n\nEin guter Weg ist: Wenn du viel Stress hast, übst du Achtsamkeit und tiefe Atemübungen. Das hilft dir, ruhig zu werden. Dann kannst du besser über deine Wünsche reden. Du verlierst nicht die Kontrolle.\n\nDu kannst auch lernen, schlechte Gedanken zu hinterfragen. Das hilft dir, Ängste weniger zu haben. Und du kannst besser reden.\n\nDenk daran: Es braucht Zeit und Übung. Sei geduldig mit dir selbst. Wenn du an diesen Übungen arbeitest.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 5.0,
+   "completion_tokens": 146,
+   "prompt_tokens": 1448
+  }
+ },
+ "181363": {
+  "final": "Es ist klar, dass deine leibliche Mutter jetzt traurig ist. Das ist schwer für sie. Sie kann sich nicht gut erholen. Das kann ihre Erziehung für andere Kinder schwierig machen.\n\nJeder Mensch heilt sich anders. Manche Menschen heilen schneller. Manche Menschen heilen langsamer. Aber es ist wichtig, dass du weißt, was du fühlst. Und dass du verstehst, was du fühlst. So kannst du deine Gefühle besser verarbeiten.",
+  "first_draft": "Es ist klar, dass deine leibliche Mutter jetzt traurig ist. Das ist schwer für sie. Sie kann sich nicht gut erholen. Das kann ihre Erziehung für andere Kinder schwierig machen.\n\nJeder Mensch heilt sich anders. Manche Menschen heilen schneller. Manche Menschen heilen langsamer. Aber es ist wichtig, dass du weißt, was du fühlst. Und dass du verstehst, was du fühlst. So kannst du deine Gefühle besser verarbeiten.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 3.4,
+   "completion_tokens": 102,
+   "prompt_tokens": 1407
+  }
+ },
+ "187597": {
+  "final": "Ihr Kind hat eine gute Art, über Gefühle und Konflikte nachzudenken. Es kann über Situationen nachdenken und Lösungen finden. Es reagiert nicht wütend oder traurig. Das zeigt: Ihr Kind versteht seine Gefühle und versteht, was passiert.\n\nErmutigen Sie Ihr Kind. Behalten Sie diese Art. Dann schafft es leichter, schwierige Dinge im Leben zu meistern.",
+  "first_draft": "Ihr Kind hat eine gute Art, über Gefühle und Konflikte nachzudenken. Es kann über Situationen nachdenken und Lösungen finden. Es reagiert nicht wütend oder traurig. Das zeigt: Ihr Kind versteht seine Gefühle und versteht, was passiert.\n\nErmutigen Sie Ihr Kind. Behalten Sie diese Art. Dann schafft es leichter, schwierige Dinge im Leben zu meistern.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 3.2,
+   "completion_tokens": 91,
+   "prompt_tokens": 1411
+  }
+ },
+ "181441": {
+  "final": "Die Beziehung von Ihrem Partner zu seiner Mutter zeigt: Ihr Partner hat vielleicht eine bestimmte Art von Bindung. Er kontrolliert seine Mutter. Er bestraft sie vielleicht. Das passiert oft bei Jungen. Sie stoßen ihre Mutter weg. Aber sie wollen trotzdem Aufmerksamkeit.\n\nDie Scheidung von seinen Adoptiveltern in jungen Jahren kann dazu geführt haben. Es ist wichtig: Sie müssen mit Ihrem Partner über das Thema reden. Sie müssen verstehen, was passiert ist. Sie müssen sich nicht zu schnell auf das Thema einlassen.",
+  "first_draft": "Die Beziehung von Ihrem Partner zu seiner Mutter zeigt: Ihr Partner hat vielleicht eine bestimmte Art von Bindung. Er kontrolliert seine Mutter. Er bestraft sie vielleicht. Das passiert oft bei Jungen. Sie stoßen ihre Mutter weg. Aber sie wollen trotzdem Aufmerksamkeit.\n\nDie Scheidung von seinen Adoptiveltern in jungen Jahren kann dazu geführt haben. Es ist wichtig: Sie müssen mit Ihrem Partner über das Thema reden. Sie müssen verstehen, was passiert ist. Sie müssen sich nicht zu schnell auf das Thema einlassen.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 3.6,
+   "completion_tokens": 107,
+   "prompt_tokens": 1414
+  }
+ },
+ "193595": {
+  "final": "Es klingt so: In deiner Kindheit warst du in deiner Familie sehr warm. Deine Eltern haben dich gut umgesorgt. Deine Verwandten haben dich gut unterstützt.\n\nEs ist normal: Manchmal kannst du alte Erinnerungen nicht gut abrufen. Aber die Gefühle von Trost und Verbundenheit zeigen: Deine Familie war gut.\n\nKannst du sehen: Wie deine frühen Erlebnisse deine Beziehungen heute beeinflussen? Oder wie deine Familie heute deine Familie beeinflusst?",
+  "first_draft": "Es klingt so: In deiner Kindheit warst du in deiner Familie sehr warm. Deine Eltern haben dich gut umgesorgt. Deine Verwandten haben dich gut unterstützt.\n\nEs ist normal: Manchmal kannst du alte Erinnerungen nicht gut abrufen. Aber die Gefühle von Trost und Verbundenheit zeigen: Deine Familie war gut.\n\nKannst du sehen: Wie deine frühen Erlebnisse deine Beziehungen heute beeinflussen? Oder wie deine Familie heute deine Familie beeinflusst?",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 3.6,
+   "completion_tokens": 104,
+   "prompt_tokens": 1427
+  }
+ },
+ "188025": {
+  "final": "Es ist okay, dass Sie sich Sorgen um den Patienten machen. Aber es ist wichtig, dass Sie ihm vertrauen. Vertrauen ist in einer Therapie sehr wichtig.\n\nSagen Sie Harriets Gefühle und Erlebnisse weiter. Fragen Sie sie auch nach ihren Zielen und Motivationen. So verstehen Sie besser, was sie wirklich ändern wollen.\n\nDenken Sie daran: Der Therapie-Prozess ist oft schwer. Manchmal sieht man Fortschritte erst später.",
+  "first_draft": "Es ist okay, dass Sie sich Sorgen um den Patienten machen. Aber es ist wichtig, dass Sie ihm vertrauen. Vertrauen ist in einer Therapie sehr wichtig.\n\nSagen Sie Harriets Gefühle und Erlebnisse weiter. Fragen Sie sie auch nach ihren Zielen und Motivationen. So verstehen Sie besser, was sie wirklich ändern wollen.\n\nDenken Sie daran: Der Therapie-Prozess ist oft schwer. Manchmal sieht man Fortschritte erst später.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 3.4,
+   "completion_tokens": 99,
+   "prompt_tokens": 1415
+  }
+ },
+ "190805": {
+  "final": "Ihre Gefühle sind oft schwach und schwer. Das kommt, weil Sie immer aufpassen müssen. Das kann sein, weil Sie viel unterdrückt werden.\n\nWir müssen über verschiedene Dinge reden. Diese Dinge können Sie belasten. Wir müssen überlegen, wie Sie Ihre Gefühle besser verarbeiten können. Und wie Sie mehr Energie haben.\n\nWir können zusammen üben, wie Sie Ihre Gefühle besser verarbeiten können. Und wie Sie mit Ihren Gefühlen umgehen können.",
+  "first_draft": "Ihre Gefühle sind oft schwach und schwer. Das kommt, weil Sie immer aufpassen müssen. Das kann sein, weil Sie viel unterdrückt werden.\n\nWir müssen über verschiedene Dinge reden. Diese Dinge können Sie belasten. Wir müssen überlegen, wie Sie Ihre Gefühle besser verarbeiten können. Und wie Sie mehr Energie haben.\n\nWir können zusammen üben, wie Sie Ihre Gefühle besser verarbeiten können. Und wie Sie mit Ihren Gefühlen umgehen können.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 3.3,
+   "completion_tokens": 99,
+   "prompt_tokens": 1403
+  }
+ },
+ "185689": {
+  "final": "Es ist klar, dass Sie als Frau und als schwarze Frau im Militär Probleme hatten. Deshalb wollen Sie jetzt besser arbeiten. Und Sie wollen eine starke Fassade haben.\n\nDas macht Ihnen Probleme. Sie fühlen sich nicht mehr so, wie Sie wirklich sind. Deshalb ist es schwer, sich zu öffnen.\n\nWenn Sie diese Probleme sehen, ist das ein guter Schritt. Sie können lernen, was Sie wirklich fühlen. Dann können Sie sich wieder öffnen.",
+  "first_draft": "Es ist klar, dass Sie als Frau und als schwarze Frau im Militär Probleme hatten. Deshalb wollen Sie jetzt besser arbeiten. Und Sie wollen eine starke Fassade haben.\n\nDas macht Ihnen Probleme. Sie fühlen sich nicht mehr so, wie Sie wirklich sind. Deshalb ist es schwer, sich zu öffnen.\n\nWenn Sie diese Probleme sehen, ist das ein guter Schritt. Sie können lernen, was Sie wirklich fühlen. Dann können Sie sich wieder öffnen.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 3.3,
+   "completion_tokens": 94,
+   "prompt_tokens": 1410
+  }
+ },
+ "180223": {
+  "final": "Du hast vielleicht zwei Wünsche oder Ziele. Aber sie können sich widersprechen. Beide Gefühle sind wichtig. Sie müssen nicht gegeneinander arbeiten.\n\nKonzentriere dich nicht auf den Konflikt. Versuche, jede Seite in deiner Situation zu verstehen. Dann verstehst du vielleicht mehr. Dann kannst du bessere Entscheidungen treffen. So kommst du voran.",
+  "first_draft": "Du hast vielleicht zwei Wünsche oder Ziele. Aber sie können sich widersprechen. Beide Gefühle sind wichtig. Sie müssen nicht gegeneinander arbeiten.\n\nKonzentriere dich nicht auf den Konflikt. Versuche, jede Seite in deiner Situation zu verstehen. Dann verstehst du vielleicht mehr. Dann kannst du bessere Entscheidungen treffen. So kommst du voran.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 2.7,
+   "completion_tokens": 77,
+   "prompt_tokens": 1408
+  }
+ },
+ "180631": {
+  "final": "Es ist normal: Man ist nicht mehr so begeistert wie früher. Oder man ist nicht mehr so glücklich wie früher. Das kann sein, weil man etwas nicht mehr mag.\n\nDas ist so bei Substanzabhängigkeit: Am Anfang macht man Spaß. Später macht man weniger Spaß. Aber am Anfang macht man noch mehr Spaß.\n\nEs ist wichtig: Man muss ein Gleichgewicht finden. Man muss verschiedene Dinge ausprobieren. So fühlt man sich wieder normal.\n\nSo fühlt man sich wieder glücklich. So fühlt man sich wieder normal.",
+  "first_draft": "Es ist normal: Man ist nicht mehr so begeistert wie früher. Oder man ist nicht mehr so glücklich wie früher. Das kann sein, weil man etwas nicht mehr mag.\n\nDas ist so bei Substanzabhängigkeit: Am Anfang macht man Spaß. Später macht man weniger Spaß. Aber am Anfang macht man noch mehr Spaß.\n\nEs ist wichtig: Man muss ein Gleichgewicht finden. Man muss verschiedene Dinge ausprobieren. So fühlt man sich wieder normal.\n\nSo fühlt man sich wieder glücklich. So fühlt man sich wieder normal.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 3.8,
+   "completion_tokens": 116,
+   "prompt_tokens": 1405
+  }
+ },
+ "187727": {
+  "final": "Es klingt so: Sie haben Probleme mit Ihrem Kind. Das Kind ist in der Pubertät. Es streitet oft wütend. Das ist normal. Aber das Kind ist nicht mit anderen Erwachsenen streitet.\n\nVielleicht streitet das Kind, weil es sich selbst allein fühlt. Oder weil es Grenzen für sich selbst setzt.\n\nSie können versuchen: Klare Regeln für das Kind festlegen. Konsequenzen festlegen. Aber auch, wie das Kind mit Ihnen reden kann. Und wie ein sicheres Umfeld für das Kind ist.\n\nWie haben Sie bisher versucht, die Streits zu lösen?",
+  "first_draft": "Es klingt so: Sie haben Probleme mit Ihrem Kind. Das Kind ist in der Pubertät. Es streitet oft wütend. Das ist normal. Aber das Kind ist nicht mit anderen Erwachsenen streitet.\n\nVielleicht streitet das Kind, weil es sich selbst allein fühlt. Oder weil es Grenzen für sich selbst setzt.\n\nSie können versuchen: Klare Regeln für das Kind festlegen. Konsequenzen festlegen. Aber auch, wie das Kind mit Ihnen reden kann. Und wie ein sicheres Umfeld für das Kind ist.\n\nWie haben Sie bisher versucht, die Streits zu lösen?",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 4.4,
+   "completion_tokens": 127,
+   "prompt_tokens": 1443
+  }
+ },
+ "182889": {
+  "final": "Externalisierung ist eine Methode in der Beratung. Die Berater nutzen sie in der Beratung. Die Berater kommen von Michael Wordsworth und David Thexton.\n\nDie Berater trennen das Problem von der Person. Die Berater behandeln das Problem wie eine eigene Sache. Die Berater schauen nicht auf die Ursache des Problems.\n\nSo kann die Berater die Person besser verstehen. Die Berater können neue Ideen bekommen. Die Berater können Wege finden, um das Problem zu überwinden.\n\nFragen Sie gerne, wenn Sie Fragen dazu haben. Fragen Sie gerne, wie es in Ihrem Gespräch mit Donna angewendet wurde.",
+  "first_draft": "Externalisierung ist eine Methode in der Beratung. Die Berater nutzen sie in der Beratung. Die Berater kommen von Michael Wordsworth und David Thexton.\n\nDie Berater trennen das Problem von der Person. Die Berater behandeln das Problem wie eine eigene Sache. Die Berater schauen nicht auf die Ursache des Problems.\n\nSo kann die Berater die Person besser verstehen. Die Berater können neue Ideen bekommen. Die Berater können Wege finden, um das Problem zu überwinden.\n\nFragen Sie gerne, wenn Sie Fragen dazu haben. Fragen Sie gerne, wie es in Ihrem Gespräch mit Donna angewendet wurde.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 4.5,
+   "completion_tokens": 131,
+   "prompt_tokens": 1430
+  }
+ },
+ "183515": {
+  "final": "Es sieht so aus: Sie denken oft schlecht. Sie sehen nur die schlechten Dinge. Und Sie sehen die guten Dinge nicht.\n\nDas ist nicht gut für Sie. Ihr Stimmung ist schlechter. Ihr Wohlbefinden ist schlechter.\n\nWenn Sie das merken: Sie denken oft schlecht. Dann können Sie Ihre Gedanken ändern. Sie können auch die guten Dinge sehen.\n\nWenn Sie oft so denken: Dann können Sie Hilfe holen. Holen Sie sich Hilfe von einem Therapeuten.",
+  "first_draft": "Es sieht so aus: Sie denken oft schlecht. Sie sehen nur die schlechten Dinge. Und Sie sehen die guten Dinge nicht.\n\nDas ist nicht gut für Sie. Ihr Stimmung ist schlechter. Ihr Wohlbefinden ist schlechter.\n\nWenn Sie das merken: Sie denken oft schlecht. Dann können Sie Ihre Gedanken ändern. Sie können auch die guten Dinge sehen.\n\nWenn Sie oft so denken: Dann können Sie Hilfe holen. Holen Sie sich Hilfe von einem Therapeuten.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 3.6,
+   "completion_tokens": 101,
+   "prompt_tokens": 1433
+  }
+ },
+ "183085": {
+  "final": "Es ist okay, dass du zukünftige Probleme antizipieren willst. Das kann in manchen Situationen helfen. Aber zu viel Sorgen kann auch deine Gegenwart beeinträchtigen. Und du kannst dich dann nicht gut auf andere Dinge konzentrieren.\n\nEs ist wichtig: Du musst wissen, wann deine Sorgen zu viel sind. Dann kannst du sie abschalten.\n\nSuche ein Gleichgewicht: Du sollst Probleme lösen. Aber du sollst auch leben, was jetzt ist.\n\nHast du schon etwas, das dir hilft, mit deinen Sorgen umzugehen?",
+  "first_draft": "Es ist okay, dass du zukünftige Probleme antizipieren willst. Das kann in manchen Situationen helfen. Aber zu viel Sorgen kann auch deine Gegenwart beeinträchtigen. Und du kannst dich dann nicht gut auf andere Dinge konzentrieren.\n\nEs ist wichtig: Du musst wissen, wann deine Sorgen zu viel sind. Dann kannst du sie abschalten.\n\nSuche ein Gleichgewicht: Du sollst Probleme lösen. Aber du sollst auch leben, was jetzt ist.\n\nHast du schon etwas, das dir hilft, mit deinen Sorgen umzugehen?",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 4.3,
+   "completion_tokens": 123,
+   "prompt_tokens": 1449
+  }
+ },
+ "180235": {
+  "final": "Es klingt so: Sie sind in einem Kreis ohne Entscheidungen. Das hält Sie zurück. Sie können nicht weiterkommen.\n\nEs ist wichtig: Sie müssen mit Ihren Ängsten umgehen. Sie müssen überlegen, was Sie tun.\n\nWenn Sie möchten: Wir machen ein Gespräch in ein paar Tagen. Dort können wir über Ihre Gedanken reden. Wir suchen Lösungen. So können Sie eine bessere Entscheidung treffen. Und Sie können sich nicht feststecken.",
+  "first_draft": "Es klingt so: Sie sind in einem Kreis ohne Entscheidungen. Das hält Sie zurück. Sie können nicht weiterkommen.\n\nEs ist wichtig: Sie müssen mit Ihren Ängsten umgehen. Sie müssen überlegen, was Sie tun.\n\nWenn Sie möchten: Wir machen ein Gespräch in ein paar Tagen. Dort können wir über Ihre Gedanken reden. Wir suchen Lösungen. So können Sie eine bessere Entscheidung treffen. Und Sie können sich nicht feststecken.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 3.4,
+   "completion_tokens": 96,
+   "prompt_tokens": 1414
+  }
+ },
+ "13970": {
+  "final": "Eine gute Möglichkeit für sich selbst ist: Lernen, wie man sich durchsetzt. Das ist besser als viele denken. Mit klaren Worten kann man Konflikte lösen. Und man kann Grenzen einhalten.\n\nWenn man sich die Grenzen annimmt, weiß man dann: Ich habe das Recht, meine Grenzen zu haben.\n\nWenn man sich die Grenzen annimmt, kann man selbst motivieren. Dann fühlt man sich besser.\n\nVielleicht lohnt es sich, ein Arbeitsbuch zu kaufen. Das Buch hilft, diese Fähigkeiten zu lernen. Oder man geht zu einem Therapeuten. Dort kann man üben, diese Fähigkeiten zu lernen. In einer sicheren Umgebung.\n\nVielleicht hilft es auch, ein Arbeitsbuch zu kaufen. Das Buch hilft, diese Fähigkeiten zu lernen. Oder man geht zu einem Therapeuten. Dort kann man üben, diese Fähigkeiten zu lernen. In einer sicheren Umgebung.",
+  "first_draft": "Eine gute Möglichkeit für sich selbst ist: Lernen, wie man sich durchsetzt. Das ist besser als viele denken. Mit klaren Worten kann man Konflikte lösen. Und man kann Grenzen einhalten.\n\nWenn man sich die Grenzen annimmt, weiß man dann: Ich habe das Recht, meine Grenzen zu haben.\n\nWenn man sich die Grenzen annimmt, kann man selbst motivieren. Dann fühlt man sich besser.\n\nVielleicht lohnt es sich, ein Arbeitsbuch zu kaufen. Das Buch hilft, diese Fähigkeiten zu lernen. Oder man geht zu einem Therapeuten. Dort kann man üben, diese Fähigkeiten zu lernen. In einer sicheren Umgebung.\n\nVielleicht hilft es auch, ein Arbeitsbuch zu kaufen. Das Buch hilft, diese Fähigkeiten zu lernen. Oder man geht zu einem Therapeuten. Dort kann man üben, diese Fähigkeiten zu lernen. In einer sicheren Umgebung.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 6.9,
+   "completion_tokens": 197,
+   "prompt_tokens": 1509
+  }
+ },
+ "183929": {
+  "final": "Es ist schön, dass du schöne Dinge an deiner Arbeit siehst. Du fühlst dich jetzt besser, um Aufgaben zu schaffen. Eine bessere Laune hilft dir auch, Aufgaben besser zu machen.\n\nWenn du dich besser fühlst, kannst du Aufgaben besser machen. Das ist gut für dich.\n\nSuche kleine Dinge, die dir im Alltag Spaß machen. Das hilft dir, dich besser zu fühlen. Das hilft dir auch, dich besser zu fühlen und deine Arbeit besser zu machen.",
+  "first_draft": "Es ist schön, dass du schöne Dinge an deiner Arbeit siehst. Du fühlst dich jetzt besser, um Aufgaben zu schaffen. Eine bessere Laune hilft dir auch, Aufgaben besser zu machen.\n\nWenn du dich besser fühlst, kannst du Aufgaben besser machen. Das ist gut für dich.\n\nSuche kleine Dinge, die dir im Alltag Spaß machen. Das hilft dir, dich besser zu fühlen. Das hilft dir auch, dich besser zu fühlen und deine Arbeit besser zu machen.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 3.6,
+   "completion_tokens": 107,
+   "prompt_tokens": 1421
+  }
+ },
+ "182401": {
+  "final": "Es ist spannend: Wut kann dich dazu bringen, Dinge zu tun, die du nicht magst. Wenn du die Wut weniger stark fühlst, kannst du besser denken und handeln.\n\nWenn du die Wut weniger stark fühlst, kannst du besser überlegen und handeln. Wenn du wütend bist, versuche: Mach nicht so wütend. Setze Grenzen. Mach Ausreden. So vermeidest du, dass sich die Situation noch schlimmer wird.\n\nWie oft bist du in solchen Situationen? Was könnte die Situation auslösen?",
+  "first_draft": "Es ist spannend: Wut kann dich dazu bringen, Dinge zu tun, die du nicht magst. Wenn du die Wut weniger stark fühlst, kannst du besser denken und handeln.\n\nWenn du die Wut weniger stark fühlst, kannst du besser überlegen und handeln. Wenn du wütend bist, versuche: Mach nicht so wütend. Setze Grenzen. Mach Ausreden. So vermeidest du, dass sich die Situation noch schlimmer wird.\n\nWie oft bist du in solchen Situationen? Was könnte die Situation auslösen?",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 4.2,
+   "completion_tokens": 118,
+   "prompt_tokens": 1444
+  }
+ },
+ "178301": {
+  "final": "Ich verstehe: Sie machen sich Sorgen, weil Sie oft Alkohol trinken.\n\nEs ist wichtig: Sie müssen wissen, warum Sie oft Alkohol trinken. Dann können Sie etwas dagegen tun.\n\nSie können sich Hilfe suchen. Zum Beispiel: - Ein Therapeuter hilft Ihnen. - Sie gehen zu einer Selbsthilfegruppe. - Sie machen etwas für sich selbst. Dann ist es leichter, mit Alkohol umzugehen.\n\nSo können Sie das Problem lösen.",
+  "first_draft": "Ich verstehe: Sie machen sich Sorgen, weil Sie oft Alkohol trinken.\n\nEs ist wichtig: Sie müssen wissen, warum Sie oft Alkohol trinken. Dann können Sie etwas dagegen tun.\n\nSie können sich Hilfe suchen. Zum Beispiel: - Ein Therapeuter hilft Ihnen. - Sie gehen zu einer Selbsthilfegruppe. - Sie machen etwas für sich selbst. Dann ist es leichter, mit Alkohol umzugehen.\n\nSo können Sie das Problem lösen.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 3.4,
+   "completion_tokens": 101,
+   "prompt_tokens": 1406
+  }
+ },
+ "187923": {
+  "final": "Es ist normal: Menschen in verschiedenen Lebensphasen überlegen ihr Leben. Sie wollen sich verbessern. Zum Beispiel bei der Arbeit, in Beziehungen oder bei sich selbst.\n\nEs kann helfen: Sie machen eine Liste mit Dingen, die Ihnen wichtig sind. Sie überlegen: Was ist mir wichtig? Was schaffe ich? Was will ich?\n\nSie können einen Plan machen. Sie können kleine Schritte machen. So erreichen Sie Ihre Ziele. Dann sind Sie glücklicher. Und Sie sind zufriedener.",
+  "first_draft": "Es ist normal: Menschen in verschiedenen Lebensphasen überlegen ihr Leben. Sie wollen sich verbessern. Zum Beispiel bei der Arbeit, in Beziehungen oder bei sich selbst.\n\nEs kann helfen: Sie machen eine Liste mit Dingen, die Ihnen wichtig sind. Sie überlegen: Was ist mir wichtig? Was schaffe ich? Was will ich?\n\nSie können einen Plan machen. Sie können kleine Schritte machen. So erreichen Sie Ihre Ziele. Dann sind Sie glücklicher. Und Sie sind zufriedener.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 3.5,
+   "completion_tokens": 102,
+   "prompt_tokens": 1417
+  }
+ },
+ "13712": {
+  "final": "Es klingt so: Sie fühlen sich überfordert. Sie sind unsicher. Sie haben Angst, dass Sie es nicht schaffen.\n\nVielleicht haben Sie auch Unsicherheit und Zweifel. Das kann Ihre Arbeit schwer machen. Vielleicht finden Sie es schwer, eine gute Arbeit zu behalten.\n\nEin guter Therapeut kann Ihnen helfen. Er kann Ihnen zeigen, warum Sie diese Gefühle haben. Dann können Sie lernen, wie Sie besser arbeiten können. So fühlen Sie sich selbstbewusst und kompetent.",
+  "first_draft": "Es klingt so: Sie fühlen sich überfordert. Sie sind unsicher. Sie haben Angst, dass Sie es nicht schaffen.\n\nVielleicht haben Sie auch Unsicherheit und Zweifel. Das kann Ihre Arbeit schwer machen. Vielleicht finden Sie es schwer, eine gute Arbeit zu behalten.\n\nEin guter Therapeut kann Ihnen helfen. Er kann Ihnen zeigen, warum Sie diese Gefühle haben. Dann können Sie lernen, wie Sie besser arbeiten können. So fühlen Sie sich selbstbewusst und kompetent.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 3.9,
+   "completion_tokens": 104,
+   "prompt_tokens": 1472
+  }
+ },
+ "190605": {
+  "final": "Du hast dich seit deiner Ehe vor Schmerz geschützt. Du hast dich aus Beziehungen zurückgezogen. Das war dein Weg, um sicher zu bleiben. Aber du kannst dich anderen nicht öffnen.\n\nEs ist schwer, Sicherheit und Offenheit zu finden. Aber vielleicht hilft es, wenn du deine Grenzen kennst. Wenn du lernst, wie du dich redest. Wenn du Strategien findest, um Vertrauen aufzubauen. Dann kannst du dich langsam anderen öffnen. Und du bleibst trotzdem sicher.",
+  "first_draft": "Du hast dich seit deiner Ehe vor Schmerz geschützt. Du hast dich aus Beziehungen zurückgezogen. Das war dein Weg, um sicher zu bleiben. Aber du kannst dich anderen nicht öffnen.\n\nEs ist schwer, Sicherheit und Offenheit zu finden. Aber vielleicht hilft es, wenn du deine Grenzen kennst. Wenn du lernst, wie du dich redest. Wenn du Strategien findest, um Vertrauen aufzubauen. Dann kannst du dich langsam anderen öffnen. Und du bleibst trotzdem sicher.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 3.6,
+   "completion_tokens": 107,
+   "prompt_tokens": 1414
+  }
+ },
+ "178465": {
+  "final": "Es ist wichtig: Unterschiede in der Behandlung wegen der Hautfarbe können Probleme machen. Die Probleme kommen aus der Zeit und aus der Geschichte.\n\nManche Menschen haben Vorurteile. Diese Vorurteile können über viele Jahre weitergehen. Sie können sich in Familien festsetzen.\n\nEs ist gut, wenn man diese Vorurteile hinterfragt. Man kann auch überlegen: Was ist meine eigene Hautfarbe? Was ist meine Beziehung zu meiner Familie?\n\nGibt es Beispiele, in denen solche Vorurteile Probleme gemacht haben?",
+  "first_draft": "Es ist wichtig: Unterschiede in der Behandlung wegen der Hautfarbe können Probleme machen. Die Probleme kommen aus der Zeit und aus der Geschichte.\n\nManche Menschen haben Vorurteile. Diese Vorurteile können über viele Jahre weitergehen. Sie können sich in Familien festsetzen.\n\nEs ist gut, wenn man diese Vorurteile hinterfragt. Man kann auch überlegen: Was ist meine eigene Hautfarbe? Was ist meine Beziehung zu meiner Familie?\n\nGibt es Beispiele, in denen solche Vorurteile Probleme gemacht haben?",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 3.6,
+   "completion_tokens": 108,
+   "prompt_tokens": 1418
+  }
+ },
+ "190563": {
+  "final": "Manchmal zeigt Wut, dass man traurig ist. Oder dass man Angst hat. Wut ist oft eine starke Fassade. Sie zeigt, dass man sich verletzt fühlt.\n\nWenn du besser lernst, weniger wütend zu sein, kannst du vielleicht besser verstehen, was du traurig fühlst. Das kann helfen. Du kannst dann besser mit deiner Trauer umgehen. Du kannst auch über deine Trauer nachdenken. Du kannst auch deine Trauer verarbeiten. Und du kannst deine Trauer wirklich loslassen.",
+  "first_draft": "Manchmal zeigt Wut, dass man traurig ist. Oder dass man Angst hat. Wut ist oft eine starke Fassade. Sie zeigt, dass man sich verletzt fühlt.\n\nWenn du besser lernst, weniger wütend zu sein, kannst du vielleicht besser verstehen, was du traurig fühlst. Das kann helfen. Du kannst dann besser mit deiner Trauer umgehen. Du kannst auch über deine Trauer nachdenken. Du kannst auch deine Trauer verarbeiten. Und du kannst deine Trauer wirklich loslassen.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 3.9,
+   "completion_tokens": 114,
+   "prompt_tokens": 1414
+  }
+ },
+ "181307": {
+  "final": "Du musst dich nicht nur auf deine Kraft konzentrieren. Dann fühlst du dich gut. Und du zeigst deine Stärke.\n\nDenk über andere Dinge in dir nach. Dinge, die dir wichtig sind. Dinge, die du stolz machen kannst. Dinge, auf die du dich freuen kannst.\n\nDu kannst zum Beispiel Sport machen. Zum Beispiel Kampfsport. Oder Yoga. Sport macht nicht nur deinen Körper stark. Er macht auch deinen Kopf stark.\n\nDu kannst auch andere Dinge ausprobieren. Zum Beispiel: Lerne neue Fähigkeiten. Oder hilf anderen Menschen. Das hilft dir.\n\nFällt dir etwas ein? Etwas, das dir wichtig ist. Etwas, das du stolz machen kannst. Etwas, das nicht schadet.",
+  "first_draft": "Du musst dich nicht nur auf deine Kraft konzentrieren. Dann fühlst du dich gut. Und du zeigst deine Stärke.\n\nDenk über andere Dinge in dir nach. Dinge, die dir wichtig sind. Dinge, die du stolz machen kannst. Dinge, auf die du dich freuen kannst.\n\nDu kannst zum Beispiel Sport machen. Zum Beispiel Kampfsport. Oder Yoga. Sport macht nicht nur deinen Körper stark. Er macht auch deinen Kopf stark.\n\nDu kannst auch andere Dinge ausprobieren. Zum Beispiel: Lerne neue Fähigkeiten. Oder hilf anderen Menschen. Das hilft dir.\n\nFällt dir etwas ein? Etwas, das dir wichtig ist. Etwas, das du stolz machen kannst. Etwas, das nicht schadet.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 5.3,
+   "completion_tokens": 158,
+   "prompt_tokens": 1452
+  }
+ },
+ "185715": {
+  "final": "Deine Angst ist wichtig. Aber sie ist zu stark. Du hast Angst, wenn du etwas Schlimmes passiert.\n\nAber du hast Angst zu viel. Das ist nicht gut.\n\nDu musst lernen, dich selbst zu beruhigen. Wenn du erschrocken bist. Oder wenn du Angst hast. Du musst dich nicht verurteilen.\n\nDeine normalen Wege, um mit der Angst umzugehen, wie Lesen eines Buches, helfen nicht immer. Dann musst du tief durchatmen. Dann schau um dich. So findest du dich wieder.\n\nDein Hauptziel ist: Du willst die Kontrolle über deine Reaktionen. Du willst dich nicht verletzen.",
+  "first_draft": "Deine Angst ist wichtig. Aber sie ist zu stark. Du hast Angst, wenn du etwas Schlimmes passiert.\n\nAber du hast Angst zu viel. Das ist nicht gut.\n\nDu musst lernen, dich selbst zu beruhigen. Wenn du erschrocken bist. Oder wenn du Angst hast. Du musst dich nicht verurteilen.\n\nDeine normalen Wege, um mit der Angst umzugehen, wie Lesen eines Buches, helfen nicht immer. Dann musst du tief durchatmen. Dann schau um dich. So findest du dich wieder.\n\nDein Hauptziel ist: Du willst die Kontrolle über deine Reaktionen. Du willst dich nicht verletzen.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 5.0,
+   "completion_tokens": 140,
+   "prompt_tokens": 1444
+  }
+ },
+ "192425": {
+  "final": "Du willst dich selbstbewusster fühlen. Du willst besser mit anderen reden.\n\nWenn du selbstbewusst bist: Du stehst für dich ein. Aber du achtest auch auf andere.\n\nIn solchen Situationen: Sag deine Entschuldigung. Erkläre, warum du so handelst. Mach das ohne Vorwurf.\n\nIn der Situation, die du beschrieben hast: Sag deine ehrliche Entschuldigung. Erkläre, warum du so handelst. Mach das ohne Vorwurf.",
+  "first_draft": "Du willst dich selbstbewusster fühlen. Du willst besser mit anderen reden.\n\nWenn du selbstbewusst bist: Du stehst für dich ein. Aber du achtest auch auf andere.\n\nIn solchen Situationen: Sag deine Entschuldigung. Erkläre, warum du so handelst. Mach das ohne Vorwurf.\n\nIn der Situation, die du beschrieben hast: Sag deine ehrliche Entschuldigung. Erkläre, warum du so handelst. Mach das ohne Vorwurf.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 3.5,
+   "completion_tokens": 103,
+   "prompt_tokens": 1406
+  }
+ },
+ "179941": {
+  "final": "Es klingt so: Du hast schon in deiner Kindheit das Gefühl gehabt, dass andere dich nicht so wichtig finden. Oder dass andere dich nicht so wichtig finden wie du.\n\nIn solchen Situationen ist es normal, dass du dich so fühlst: Du willst dazugehören. Du willst wie andere sein.\n\nDas kann auch zu anderen Gefühlen führen: Du fühlst dich selbstwertig. Du weißt, wer du bist. Du fühlst dich dazugehören.\n\nWir können weiter reden. Wir schauen, wie diese Erfahrungen deine Gedanken, Werte und Gefühle heute geprägt haben.\n\nKannst du mir mehr erzählen? Wie hat sich das auf deine Beziehung zu deiner Familie beeinflusst? Oder wie hat sich das auf dein Zugehörigkeitsgefühl beeinflusst?",
+  "first_draft": "Es klingt so: Du hast schon in deiner Kindheit das Gefühl gehabt, dass andere dich nicht so wichtig finden. Oder dass andere dich nicht so wichtig finden wie du.\n\nIn solchen Situationen ist es normal, dass du dich so fühlst: Du willst dazugehören. Du willst wie andere sein.\n\nDas kann auch zu anderen Gefühlen führen: Du fühlst dich selbstwertig. Du weißt, wer du bist. Du fühlst dich dazugehören.\n\nWir können weiter reden. Wir schauen, wie diese Erfahrungen deine Gedanken, Werte und Gefühle heute geprägt haben.\n\nKannst du mir mehr erzählen? Wie hat sich das auf deine Beziehung zu deiner Familie beeinflusst? Oder wie hat sich das auf dein Zugehörigkeitsgefühl beeinflusst?",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 5.4,
+   "completion_tokens": 160,
+   "prompt_tokens": 1454
+  }
+ },
+ "179155": {
+  "final": "Es ist schön, dass Sie besser schlafen. Die Übungen helfen Ihnen, besser zu schlafen.\n\nEs ist selten, dass jemand, der gerade erst anfängt, die Übungen in der Realität gut macht. Aber Sie sind besonders gut darin.\n\nIhre Sorgfalt und Ihr Einsatz können Ihnen helfen. Sie können auch eine Herausforderung sein. Und sie können Ihnen auch helfen.\n\nDenken Sie daran: Konzentrieren Sie sich auf Ihr Wohlbefinden. Konzentrieren Sie sich auf ein gutes Leben. Versuchen Sie nicht, anderen zu gefallen.",
+  "first_draft": "Es ist schön, dass Sie besser schlafen. Die Übungen helfen Ihnen, besser zu schlafen.\n\nEs ist selten, dass jemand, der gerade erst anfängt, die Übungen in der Realität gut macht. Aber Sie sind besonders gut darin.\n\nIhre Sorgfalt und Ihr Einsatz können Ihnen helfen. Sie können auch eine Herausforderung sein. Und sie können Ihnen auch helfen.\n\nDenken Sie daran: Konzentrieren Sie sich auf Ihr Wohlbefinden. Konzentrieren Sie sich auf ein gutes Leben. Versuchen Sie nicht, anderen zu gefallen.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 3.9,
+   "completion_tokens": 117,
+   "prompt_tokens": 1418
+  }
+ },
+ "181365": {
+  "final": "Dein Partner hat vielleicht eine Art, sich zu schützen. Das macht es schwer, starke Bindungen zu haben. Und es macht es schwer, Liebe zu empfinden.\n\nIch rate dir: Redet offen und ehrlich über eure Gefühle. Versteht, wie jeder andere sich bindet.\n\nVielleicht könnt ihr auch eine Paartherapie machen. Dort bekommt ihr Hilfe bei euren Problemen.",
+  "first_draft": "Dein Partner hat vielleicht eine Art, sich zu schützen. Das macht es schwer, starke Bindungen zu haben. Und es macht es schwer, Liebe zu empfinden.\n\nIch rate dir: Redet offen und ehrlich über eure Gefühle. Versteht, wie jeder andere sich bindet.\n\nVielleicht könnt ihr auch eine Paartherapie machen. Dort bekommt ihr Hilfe bei euren Problemen.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 3.0,
+   "completion_tokens": 86,
+   "prompt_tokens": 1412
+  }
+ },
+ "184587": {
+  "final": "Es ist schön, dass Sie sich mit der Therapeutin verbunden fühlen. Die Therapeutin hört Ihnen mit ihren Körpersprache und ohne Worte zu. Diese kleinen Dinge sind wichtig für die Therapie. Sie helfen, dass Sie sich wohlfühlen. Sie helfen, dass die Therapie besser läuft.\n\nBeobachten Sie diese guten Momente. Sagen Sie, was Sie denken. Oder fragen Sie, wenn es noch etwas Unklares gibt. So können Sie die Therapie besser verstehen.",
+  "first_draft": "Es ist schön, dass Sie sich mit der Therapeutin verbunden fühlen. Die Therapeutin hört Ihnen mit ihren Körpersprache und ohne Worte zu. Diese kleinen Dinge sind wichtig für die Therapie. Sie helfen, dass Sie sich wohlfühlen. Sie helfen, dass die Therapie besser läuft.\n\nBeobachten Sie diese guten Momente. Sagen Sie, was Sie denken. Oder fragen Sie, wenn es noch etwas Unklares gibt. So können Sie die Therapie besser verstehen.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 5.2,
+   "completion_tokens": 103,
+   "prompt_tokens": 1406
+  }
+ },
+ "178999": {
+  "final": "Es ist klar, dass du dich ausgeschlossen fühlst. Du denkst, dass sie dich nicht mögen. Das kommt von deinen Erfahrungen: Du bist nicht eingeladen worden.\n\nAber: Jemand kann andere Gründe haben, jemanden nicht zu einer Treffen einzuladen. Das bedeutet nicht, dass du etwas falsch machst.\n\nWir können zusammen überlegen: Wie ist die Situation besser zu verstehen? Wir können auch andere Beweise anschauen. Diese Beweise könnten deine schlechten Gedanken verstärken. Und wir können andere Beweise gegen dich suchen.\n\nSo finden wir heraus, warum du so denkst. Und warum du dich nicht wohl fühlst.",
+  "first_draft": "Es ist klar, dass du dich ausgeschlossen fühlst. Du denkst, dass sie dich nicht mögen. Das kommt von deinen Erfahrungen: Du bist nicht eingeladen worden.\n\nAber: Jemand kann andere Gründe haben, jemanden nicht zu einer Treffen einzuladen. Das bedeutet nicht, dass du etwas falsch machst.\n\nWir können zusammen überlegen: Wie ist die Situation besser zu verstehen? Wir können auch andere Beweise anschauen. Diese Beweise könnten deine schlechten Gedanken verstärken. Und wir können andere Beweise gegen dich suchen.\n\nSo finden wir heraus, warum du so denkst. Und warum du dich nicht wohl fühlst.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 4.5,
+   "completion_tokens": 136,
+   "prompt_tokens": 1414
+  }
+ },
+ "190049": {
+  "final": "Es ist toll, dass du die Fähigkeiten, die du beim Sport gelernt hast, auch im Studium nutzen kannst.\n\nÜbe weiter, ruhig zu bleiben. Denke über Probleme nach. Versuche, Probleme zu lösen.\n\nÜberlege dir später: Wie kannst du diese Fähigkeiten besser behalten? Vielleicht kannst du üben: - Gedächtnis-Tipps. - Regelmäßig im Studium zu lernen. - Bei Tests nicht zu Blackouts zu kommen.",
+  "first_draft": "Es ist toll, dass du die Fähigkeiten, die du beim Sport gelernt hast, auch im Studium nutzen kannst.\n\nÜbe weiter, ruhig zu bleiben. Denke über Probleme nach. Versuche, Probleme zu lösen.\n\nÜberlege dir später: Wie kannst du diese Fähigkeiten besser behalten? Vielleicht kannst du üben: - Gedächtnis-Tipps. - Regelmäßig im Studium zu lernen. - Bei Tests nicht zu Blackouts zu kommen.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 3.4,
+   "completion_tokens": 98,
+   "prompt_tokens": 1418
+  }
+ },
+ "192991": {
+  "final": "Es ist wichtig: Sie merken, wie wenig Zuneigung in Ihrer Familie Ihr Leben beeinflusst. Das kann Ihre Fähigkeit, Beziehungen zu haben, und Ihre Gefühle beeinflussen.\n\nIch rate Ihnen: Sie sollen mehr über diese Erfahrungen wissen. Sie sollen mehr über die Folgen für Ihr Leben verstehen.\n\nEs kann auch helfen: Sie üben, Ihre Gefühle zu zeigen. Sie suchen Menschen, die Ihnen helfen. Diese Menschen sollen Ihnen Sicherheit geben. Sie sollen Ihnen helfen.",
+  "first_draft": "Es ist wichtig: Sie merken, wie wenig Zuneigung in Ihrer Familie Ihr Leben beeinflusst. Das kann Ihre Fähigkeit, Beziehungen zu haben, und Ihre Gefühle beeinflussen.\n\nIch rate Ihnen: Sie sollen mehr über diese Erfahrungen wissen. Sie sollen mehr über die Folgen für Ihr Leben verstehen.\n\nEs kann auch helfen: Sie üben, Ihre Gefühle zu zeigen. Sie suchen Menschen, die Ihnen helfen. Diese Menschen sollen Ihnen Sicherheit geben. Sie sollen Ihnen helfen.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 3.4,
+   "completion_tokens": 98,
+   "prompt_tokens": 1409
+  }
+ },
+ "14870": {
+  "final": "Deine jüngsten Teile zeigen sich bei euch wie Erwachsene. Aber eure Worte und Handlungen kommen von sehr frühen Teilen von euch beiden. Es ist, als ob zwei Babys versuchen, Worte zu sagen. Aber sie werden von sehr frühen Problemen motiviert. Diese Probleme kommen von Verletzungen, die es für euch beide gab. Diese Verletzungen sind vielleicht nicht für jeden gleich. Vielleicht passen sie zu den Erfahrungen von jemandem, der euch gut beaufsichtigt.\n\nIhr versucht beide immer noch, sehr frühe Wünsche zu erfüllen. Der beste Rat ist: Denkt früh daran, wenn etwas wütend wird. Dann redet weniger. Von dem, was ihr schon weiß, solltet ihr nicht mehr sagen.\n\nSuch einen Therapeuten auf. Er kann euch helfen, diese Probleme zu lösen. Er kann euch helfen, weiterzuwachsen. Er kann euch helfen, diese Probleme zu überwinden.\n\nAvraham Cohen, Ph.D., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C.,",
+  "first_draft": "Deine jüngsten Teile zeigen sich bei euch wie Erwachsene. Aber eure Worte und Handlungen kommen von sehr frühen Teilen von euch beiden. Es ist, als ob zwei Babys versuchen, Worte zu sagen. Aber sie werden von sehr frühen Problemen motiviert. Diese Probleme kommen von Verletzungen, die es für euch beide gab. Diese Verletzungen sind vielleicht nicht für jeden gleich. Vielleicht passen sie zu den Erfahrungen von jemandem, der euch gut beaufsichtigt.\n\nIhr versucht beide immer noch, sehr frühe Wünsche zu erfüllen. Der beste Rat ist: Denkt früh daran, wenn etwas wütend wird. Dann redet weniger. Von dem, was ihr schon weiß, solltet ihr nicht mehr sagen.\n\nSuch einen Therapeuten auf. Er kann euch helfen, diese Probleme zu lösen. Er kann euch helfen, weiterzuwachsen. Er kann euch helfen, diese Probleme zu überwinden.\n\nAvraham Cohen, Ph.D., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C., C.C.,",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 33.1,
+   "completion_tokens": 1024,
+   "prompt_tokens": 1586
+  }
+ },
+ "184365": {
+  "final": "Es klingt so: Ihr habt verschiedene Wege, um Konflikte zu lösen. Ihr habt verschiedene Erwartungen, was im Haushalt passiert.\n\nWichtig ist: Ihr redet offen und ehrlich. Ihr sagt, was ihr braucht und was euch Sorgen macht.\n\nVersucht: Ihr betont, wie es für euch besser wäre, wenn ihr zusammenarbeitet. Das kann eure Beziehung stärken.\n\nErinnert ihn daran: Wenn ihr zusammenarbeitet, ist es gesünder. Ihr könnt die Hausarbeit machen. Ihr könnt ein Kind versorgen. Das ist gut für eure Familie.\n\nSchaut euch dann einige Sendungen an. Dort könnt ihr verschiedene Meinungen besprechen.",
+  "first_draft": "Es klingt so: Ihr habt verschiedene Wege, um Konflikte zu lösen. Ihr habt verschiedene Erwartungen, was im Haushalt passiert.\n\nWichtig ist: Ihr redet offen und ehrlich. Ihr sagt, was ihr braucht und was euch Sorgen macht.\n\nVersucht: Ihr betont, wie es für euch besser wäre, wenn ihr zusammenarbeitet. Das kann eure Beziehung stärken.\n\nErinnert ihn daran: Wenn ihr zusammenarbeitet, ist es gesünder. Ihr könnt die Hausarbeit machen. Ihr könnt ein Kind versorgen. Das ist gut für eure Familie.\n\nSchaut euch dann einige Sendungen an. Dort könnt ihr verschiedene Meinungen besprechen.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 5.3,
+   "completion_tokens": 147,
+   "prompt_tokens": 1471
+  }
+ },
+ "185107": {
+  "final": "Es ist traurig, wenn Sie das Gefühl haben: Sie werden nicht so wie Ihre männlichen Kollegen behandelt. Das ist ein großes Problem. Es zeigt: Sie haben vielleicht Probleme mit Geschlechter-Gerechtigkeit.\n\nHaben Sie schon daran gedacht: Sie reden mit der Chefin in der Abteilung. Oder Sie reden mit Ihren weiblichen Kollegen. Dann wird das Problem vielleicht besser.\n\nDas Problem wird dann noch stärker. Vielleicht ändern Sie dann etwas.",
+  "first_draft": "Es ist traurig, wenn Sie das Gefühl haben: Sie werden nicht so wie Ihre männlichen Kollegen behandelt. Das ist ein großes Problem. Es zeigt: Sie haben vielleicht Probleme mit Geschlechter-Gerechtigkeit.\n\nHaben Sie schon daran gedacht: Sie reden mit der Chefin in der Abteilung. Oder Sie reden mit Ihren weiblichen Kollegen. Dann wird das Problem vielleicht besser.\n\nDas Problem wird dann noch stärker. Vielleicht ändern Sie dann etwas.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 3.3,
+   "completion_tokens": 94,
+   "prompt_tokens": 1415
+  }
+ },
+ "190695": {
+  "final": "Es ist spannend: Die Forschung zu missbräuchlichen Beziehungen zeigt oft: Nach einem Streit fühlt sich beide schlecht. Beide entschuldigen sich. Dann zeigen beide ihre beste Seite.\n\nDas kann in einer Beziehung gefährlich sein. Denn beide fühlen sich dann schlecht. Dann entschuldigen sie sich. Dann zeigen beide ihre beste Seite.\n\nDas ist ein Problem in einer Beziehung. Man muss die Ursache für die Probleme angehen. Man muss helfen. Man braucht dann Hilfe von Fachleuten.",
+  "first_draft": "Es ist spannend: Die Forschung zu missbräuchlichen Beziehungen zeigt oft: Nach einem Streit fühlt sich beide schlecht. Beide entschuldigen sich. Dann zeigen beide ihre beste Seite.\n\nDas kann in einer Beziehung gefährlich sein. Denn beide fühlen sich dann schlecht. Dann entschuldigen sie sich. Dann zeigen beide ihre beste Seite.\n\nDas ist ein Problem in einer Beziehung. Man muss die Ursache für die Probleme angehen. Man muss helfen. Man braucht dann Hilfe von Fachleuten.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 3.5,
+   "completion_tokens": 105,
+   "prompt_tokens": 1418
+  }
+ },
+ "191861": {
+  "final": "Du hast Scham und Schuldgefühle. Du suchst schnell nach Drogen, um dich besser zu fühlen. Das hilft dir kurz. Aber es ist nicht gut für dich.\n\nWichtig ist: Du sollst verstehen, was du getan hast. Du sollst akzeptieren, was du getan hast. Du sollst lernen, wie du mit deinen Gefühlen umgehst.\n\nHast du schon Hilfe gesucht? Oder eine Selbsthilfegruppe? Dort kannst du über deine Gefühle reden.",
+  "first_draft": "Du hast Scham und Schuldgefühle. Du suchst schnell nach Drogen, um dich besser zu fühlen. Das hilft dir kurz. Aber es ist nicht gut für dich.\n\nWichtig ist: Du sollst verstehen, was du getan hast. Du sollst akzeptieren, was du getan hast. Du sollst lernen, wie du mit deinen Gefühlen umgehst.\n\nHast du schon Hilfe gesucht? Oder eine Selbsthilfegruppe? Dort kannst du über deine Gefühle reden.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 3.8,
+   "completion_tokens": 106,
+   "prompt_tokens": 1431
+  }
+ },
+ "178159": {
+  "final": "Es ist normal, dass man Dinge fragt. Besonders, wenn man älter wird und eigene Meinungen hat.\n\nEs ist wichtig, Dinge zu fragen. Denn Fragen helfen uns, uns selbst besser zu verstehen. Wir lernen dann, was wir wichtig finden. Und wir verstehen die Welt besser.\n\nAber: Wenn Sie sich in Ihren Beziehungen unwohl fühlen, weil Sie viele Fragen stellen, dann können Sie versuchen, sich auf Gespräche ohne Vorurteile zu konzentrieren. Hören Sie genau zu, was andere sagen. So finden Sie vielleicht eine Lösung, die für Sie passt.",
+  "first_draft": "Es ist normal, dass man Dinge fragt. Besonders, wenn man älter wird und eigene Meinungen hat.\n\nEs ist wichtig, Dinge zu fragen. Denn Fragen helfen uns, uns selbst besser zu verstehen. Wir lernen dann, was wir wichtig finden. Und wir verstehen die Welt besser.\n\nAber: Wenn Sie sich in Ihren Beziehungen unwohl fühlen, weil Sie viele Fragen stellen, dann können Sie versuchen, sich auf Gespräche ohne Vorurteile zu konzentrieren. Hören Sie genau zu, was andere sagen. So finden Sie vielleicht eine Lösung, die für Sie passt.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 4.1,
+   "completion_tokens": 120,
+   "prompt_tokens": 1446
+  }
+ },
+ "180025": {
+  "final": "Es ist okay, wenn man sich überfordert fühlt. Man fühlt sich nicht vorbereitet. Das passiert, weil man bisher andere Dinge gemacht hat. Vielleicht brauchst du Hilfe von einer Person mit Fachwissen. Die Person kann dir helfen. Die Person kann dir Tipps geben. So bist du besser auf die neue Situation vorbereitet. Wachstum und Lernen kommen, wenn man Hindernisse überwindet. Und wenn man neue Dinge lernt.",
+  "first_draft": "Es ist okay, wenn man sich überfordert fühlt. Man fühlt sich nicht vorbereitet. Das passiert, weil man bisher andere Dinge gemacht hat. Vielleicht brauchst du Hilfe von einer Person mit Fachwissen. Die Person kann dir helfen. Die Person kann dir Tipps geben. So bist du besser auf die neue Situation vorbereitet. Wachstum und Lernen kommen, wenn man Hindernisse überwindet. Und wenn man neue Dinge lernt.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 3.2,
+   "completion_tokens": 95,
+   "prompt_tokens": 1410
+  }
+ },
+ "182149": {
+  "final": "Es ist schön, dass du Fortschritte gemacht hast. Du verstehst besser, wie Gedanken, Gefühle und Situationen zusammenhängen. Deine Arbeit mit Gedanken, die nicht gut sind, hilft dir. Du kannst deine Gedanken besser prüfen und ändern. Das führt zu besseren Gefühlen.\n\nMach weiter so. Denk an Situationen, in denen du Angst hast oder überfordert bist. Dann kannst du deine Gedanken besser prüfen. So kannst du deine Gedanken ändern. Das hilft dir, dich besser zu fühlen.",
+  "first_draft": "Es ist schön, dass du Fortschritte gemacht hast. Du verstehst besser, wie Gedanken, Gefühle und Situationen zusammenhängen. Deine Arbeit mit Gedanken, die nicht gut sind, hilft dir. Du kannst deine Gedanken besser prüfen und ändern. Das führt zu besseren Gefühlen.\n\nMach weiter so. Denk an Situationen, in denen du Angst hast oder überfordert bist. Dann kannst du deine Gedanken besser prüfen. So kannst du deine Gedanken ändern. Das hilft dir, dich besser zu fühlen.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 3.9,
+   "completion_tokens": 115,
+   "prompt_tokens": 1428
+  }
+ },
+ "193099": {
+  "final": "Es ist oft so: Jede Kultur hat eigene Vorstellungen davon, was eine gute Mutter ist. Bei Ihnen scheint es so: In Ihrer Familie haben die Frauen ihr Leben für ihre Kinder und ihren Mann gewidmet. Die Frauen, die das nicht taten, wurden oft schlecht bewertet. Das kann einschränken. Vielleicht wissen Sie nicht alle Möglichkeiten, wie eine Frau eine gute Mutter sein kann. Jede Frau kann auf ihre Art eine gute Mutter sein. Jede Frau hat ihre eigenen Erfahrungen. Jede Frau entscheidet selbst, wie sie lebt.",
+  "first_draft": "Es ist oft so: Jede Kultur hat eigene Vorstellungen davon, was eine gute Mutter ist. Bei Ihnen scheint es so: In Ihrer Familie haben die Frauen ihr Leben für ihre Kinder und ihren Mann gewidmet. Die Frauen, die das nicht taten, wurden oft schlecht bewertet. Das kann einschränken. Vielleicht wissen Sie nicht alle Möglichkeiten, wie eine Frau eine gute Mutter sein kann. Jede Frau kann auf ihre Art eine gute Mutter sein. Jede Frau hat ihre eigenen Erfahrungen. Jede Frau entscheidet selbst, wie sie lebt.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": true,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 3.4,
+   "completion_tokens": 114,
+   "prompt_tokens": 1452
+  }
+ },
+ "186291": {
+  "final": "Es ist schön, dass du deinen Eltern vertraust. Du kannst ihren Rat nutzen, wenn du etwas machen willst, das dir wichtig ist. Zum Beispiel, wenn du singen willst.\n\nEs ist wichtig, dass du an dich glaubst. Das hilft dir, dich weiterzuentwickeln. Deine Familie unterstützt dich. Das gibt dir noch mehr Selbstvertrauen.",
+  "first_draft": "Es ist schön, dass du deinen Eltern vertraust. Du kannst ihren Rat nutzen, wenn du etwas machen willst, das dir wichtig ist. Zum Beispiel, wenn du singen willst.\n\nEs ist wichtig, dass du an dich glaubst. Das hilft dir, dich weiterzuentwickeln. Deine Familie unterstützt dich. Das gibt dir noch mehr Selbstvertrauen.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 2.8,
+   "completion_tokens": 78,
+   "prompt_tokens": 1406
+  }
+ },
+ "184191": {
+  "final": "Ich verstehe, dass es für dich schwer ist. Du hast oft starke Gedanken. Aber du kannst nicht gut mit anderen reden.\n\nEs ist normal, dass dein Körper sich gegen etwas stellt. Er will nicht über bestimmte Dinge reden.\n\nWir können zusammen überlegen. Was hilft dir gegen diese Gedanken? Was kannst du tun? So geht es dir besser. Und deine Beziehungen zu anderen werden vielleicht besser.",
+  "first_draft": "Ich verstehe, dass es für dich schwer ist. Du hast oft starke Gedanken. Aber du kannst nicht gut mit anderen reden.\n\nEs ist normal, dass dein Körper sich gegen etwas stellt. Er will nicht über bestimmte Dinge reden.\n\nWir können zusammen überlegen. Was hilft dir gegen diese Gedanken? Was kannst du tun? So geht es dir besser. Und deine Beziehungen zu anderen werden vielleicht besser.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 2.7,
+   "completion_tokens": 81,
+   "prompt_tokens": 1399
+  }
+ },
+ "187273": {
+  "final": "Ich freue mich, dass Sie mir von Ihrem Unbehagen erzählt haben. Das hilft mir. Dann passe ich meine Arbeit an. Und Sie verstehen mich besser.\n\nSie haben gesagt: Ich möchte meine Probleme schnell loswerden. Dann können wir einen guten Plan für die Therapie machen. Der Plan soll zu Ihren Zielen passen. Und zu Ihren Wünschen.\n\nWir machen das zuerst: Wir setzen Ziele, die kurz erreichbar sind. Und wir beobachten, wie es Ihnen geht.",
+  "first_draft": "Ich freue mich, dass Sie mir von Ihrem Unbehagen erzählt haben. Das hilft mir. Dann passe ich meine Arbeit an. Und Sie verstehen mich besser.\n\nSie haben gesagt: Ich möchte meine Probleme schnell loswerden. Dann können wir einen guten Plan für die Therapie machen. Der Plan soll zu Ihren Zielen passen. Und zu Ihren Wünschen.\n\nWir machen das zuerst: Wir setzen Ziele, die kurz erreichbar sind. Und wir beobachten, wie es Ihnen geht.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 3.6,
+   "completion_tokens": 107,
+   "prompt_tokens": 1418
+  }
+ },
+ "184161": {
+  "final": "Es ist gut, dass du mit deiner Schulter reden willst. Du willst ihr helfen, sich zu entspannen.\n\nDeine Schulter redet nicht. Aber du kannst versuchen, sie zu beruhigen. Du kannst dir vorstellen, dass sie sich entspannt. Du redest ruhig mit ihr. Oder du übst Achtsamkeit. Dann merkst du, was deine Schulter tut.\n\nWenn du weißt, dass du verspannt bist, kannst du etwas Gutes sagen. Das hilft deiner Schulter.\n\nSo kann sie sich vielleicht entspannen.",
+  "first_draft": "Es ist gut, dass du mit deiner Schulter reden willst. Du willst ihr helfen, sich zu entspannen.\n\nDeine Schulter redet nicht. Aber du kannst versuchen, sie zu beruhigen. Du kannst dir vorstellen, dass sie sich entspannt. Du redest ruhig mit ihr. Oder du übst Achtsamkeit. Dann merkst du, was deine Schulter tut.\n\nWenn du weißt, dass du verspannt bist, kannst du etwas Gutes sagen. Das hilft deiner Schulter.\n\nSo kann sie sich vielleicht entspannen.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 3.8,
+   "completion_tokens": 116,
+   "prompt_tokens": 1418
+  }
+ },
+ "179923": {
+  "final": "Es ist gut, dass du deine Wut und deine Liebe nutzt. Du machst Märsche. Du machst Menschen, die keine Stimme haben. Du machst Menschen, die Angst haben. Du machst Menschen, die ihre Stimme nutzen.\n\nDeine Gefühle und Reaktionen sind verständlich. Deine Familie hat oft Probleme mit Einwanderungsgesetzen. Deine Familie hat oft Probleme mit Amnestiegesetzen.\n\nWir arbeiten zusammen. Wir suchen neue Möglichkeiten. So kannst du deine Gefühle besser nutzen. So kannst du weiterhin deine Familie unterstützen. So kannst du weiterhin anderen Menschen helfen.",
+  "first_draft": "Es ist gut, dass du deine Wut und deine Liebe nutzt. Du machst Märsche. Du machst Menschen, die keine Stimme haben. Du machst Menschen, die Angst haben. Du machst Menschen, die ihre Stimme nutzen.\n\nDeine Gefühle und Reaktionen sind verständlich. Deine Familie hat oft Probleme mit Einwanderungsgesetzen. Deine Familie hat oft Probleme mit Amnestiegesetzen.\n\nWir arbeiten zusammen. Wir suchen neue Möglichkeiten. So kannst du deine Gefühle besser nutzen. So kannst du weiterhin deine Familie unterstützen. So kannst du weiterhin anderen Menschen helfen.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 4.0,
+   "completion_tokens": 123,
+   "prompt_tokens": 1421
+  }
+ },
+ "190675": {
+  "final": "In jeder Beziehung gibt es beide Seiten. Jede Seite trägt etwas bei. Es ist nicht fair, wenn nur eine Seite die Schuld trägt.\n\nDenk an Situationen, in denen du dich beschuldigt gefühlt hast. Überlege: Gab es etwas Außerhalb von dir? Gab es Missverständnisse zwischen dir und Bryan?\n\nEs ist gut, offen mit Bryan über deine Gefühle und Gedanken zu reden. Du kannst auch gemeinsam etwas tun, um Konflikte fairer zu lösen.\n\nDenk daran: Ihr habt beide die gleiche Verantwortung. Ihr sollt die Beziehung gut funktionieren lassen.",
+  "first_draft": "In jeder Beziehung gibt es beide Seiten. Jede Seite trägt etwas bei. Es ist nicht fair, wenn nur eine Seite die Schuld trägt.\n\nDenk an Situationen, in denen du dich beschuldigt gefühlt hast. Überlege: Gab es etwas Außerhalb von dir? Gab es Missverständnisse zwischen dir und Bryan?\n\nEs ist gut, offen mit Bryan über deine Gefühle und Gedanken zu reden. Du kannst auch gemeinsam etwas tun, um Konflikte fairer zu lösen.\n\nDenk daran: Ihr habt beide die gleiche Verantwortung. Ihr sollt die Beziehung gut funktionieren lassen.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 4.2,
+   "completion_tokens": 123,
+   "prompt_tokens": 1435
+  }
+ },
+ "188145": {
+  "final": "Ich bin Berater. Ich glaube: Mein Weg ist ähnlich wie der von Allen Ivey. Aber wir arbeiten anders. Mein Weg ist: Wir sind flexibel. Wir passen uns an jeden Klienten an. Jeder Klient hat seine eigenen Wünsche und Bedürfnisse.\n\nBei mir geht es um Flexibilität. Jeder Klient ist anders. Wir passen uns an jeden Klienten an. Wir achten auf die Kultur von jedem Klienten. Aber wie wir Kultur in unseren Weg einbauen, ist anders. Bei uns ist es okay, wenn wir Kultur in unseren Weg einbauen.\n\nBei beiden Wegen geht es um Kultur. Kultur ist wichtig für uns. Wir achten auf die Kultur von jedem Klienten. Aber wie wir Kultur in unseren Weg einbauen, ist anders.",
+  "first_draft": "Ich bin Berater. Ich glaube: Mein Weg ist ähnlich wie der von Allen Ivey. Aber wir arbeiten anders. Mein Weg ist: Wir sind flexibel. Wir passen uns an jeden Klienten an. Jeder Klient hat seine eigenen Wünsche und Bedürfnisse.\n\nBei mir geht es um Flexibilität. Jeder Klient ist anders. Wir passen uns an jeden Klienten an. Wir achten auf die Kultur von jedem Klienten. Aber wie wir Kultur in unseren Weg einbauen, ist anders. Bei uns ist es okay, wenn wir Kultur in unseren Weg einbauen.\n\nBei beiden Wegen geht es um Kultur. Kultur ist wichtig für uns. Wir achten auf die Kultur von jedem Klienten. Aber wie wir Kultur in unseren Weg einbauen, ist anders.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 5.7,
+   "completion_tokens": 169,
+   "prompt_tokens": 1446
+  }
+ },
+ "188135": {
+  "final": "Es ist normal, dass man sich manchmal schlecht fühlt. Aber es ist wichtig: Sie müssen nicht alles ernst nehmen.\n\nIch rate Ihnen: Lachen Sie oft im Alltag. Das hilft gegen schlechte Gefühle.\n\nWir können auch üben: Siehst Sie Situationen, die nicht ernst sind? Dann können Sie sich darüber lachen. Das hilft gegen Depressionen. Und Sie fühlen sich dann besser.",
+  "first_draft": "Es ist normal, dass man sich manchmal schlecht fühlt. Aber es ist wichtig: Sie müssen nicht alles ernst nehmen.\n\nIch rate Ihnen: Lachen Sie oft im Alltag. Das hilft gegen schlechte Gefühle.\n\nWir können auch üben: Siehst Sie Situationen, die nicht ernst sind? Dann können Sie sich darüber lachen. Das hilft gegen Depressionen. Und Sie fühlen sich dann besser.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 3.1,
+   "completion_tokens": 87,
+   "prompt_tokens": 1418
+  }
+ },
+ "179013": {
+  "final": "Es ist schön, dass du deine Gedanken immer besser kennst. Du siehst, wann deine Gedanken stärker werden.\n\nEs ist gut, wenn du deine Kindheits-Erinnerungen überlegst. Das hilft dir, mehr zu verstehen. Und du lernst, dich selbst besser zu verstehen.\n\nWenn du weiter über dich nachdenkst, findest du vielleicht noch mehr Möglichkeiten. Dann kannst du deine Gedanken und Gefühle besser ausbalancieren. So wird dein Geist ruhiger. Und du fühlst dich dann besser.",
+  "first_draft": "Es ist schön, dass du deine Gedanken immer besser kennst. Du siehst, wann deine Gedanken stärker werden.\n\nEs ist gut, wenn du deine Kindheits-Erinnerungen überlegst. Das hilft dir, mehr zu verstehen. Und du lernst, dich selbst besser zu verstehen.\n\nWenn du weiter über dich nachdenkst, findest du vielleicht noch mehr Möglichkeiten. Dann kannst du deine Gedanken und Gefühle besser ausbalancieren. So wird dein Geist ruhiger. Und du fühlst dich dann besser.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 3.6,
+   "completion_tokens": 110,
+   "prompt_tokens": 1407
+  }
+ },
+ "190831": {
+  "final": "Ich mag gerne die Geschichte vom Kaninchenbau. Die Geschichte ist hoffnungsvoller.\n\nEs geht nicht nur darum, sich kaputt zu fühlen. Sondern darum, sich zu verändern.\n\nWir haben schon besprochen: Man kann sich kaputt fühlen. Aber es geht auch darum, sich zu verändern.\n\nManchmal passiert das am Arbeitsplatz. Man fühlt sich unterdrückt. Man fühlt sich traurig.\n\nAber man kann daraus lernen. Man kann daraus wachsen. Man kann sich verändern.\n\nWichtig ist: Man denkt an das Gute. Man denkt an das Wachstum. Man denkt an die Veränderung.",
+  "first_draft": "Ich mag gerne die Geschichte vom Kaninchenbau. Die Geschichte ist hoffnungsvoller.\n\nEs geht nicht nur darum, sich kaputt zu fühlen. Sondern darum, sich zu verändern.\n\nWir haben schon besprochen: Man kann sich kaputt fühlen. Aber es geht auch darum, sich zu verändern.\n\nManchmal passiert das am Arbeitsplatz. Man fühlt sich unterdrückt. Man fühlt sich traurig.\n\nAber man kann daraus lernen. Man kann daraus wachsen. Man kann sich verändern.\n\nWichtig ist: Man denkt an das Gute. Man denkt an das Wachstum. Man denkt an die Veränderung.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 4.4,
+   "completion_tokens": 139,
+   "prompt_tokens": 1404
+  }
+ },
+ "184615": {
+  "final": "Ja, das liegt daran: Jedes Mal, wenn du Achtsamkeit übst, neue Gedanken und Gefühle bekommst. Neue Gedanken und Gefühle entstehen, weil du dich neu orientierst.\n\nJe öfter du Achtsamkeit übst, desto stärker werden deine Gedanken und Gefühle. Das passiert, weil sich dein Gehirn anpasst. Dein Gehirn wird stärker, weil du oft Achtsamkeit übst.\n\nBei Menschen, die oft Achtsamkeit üben, wird dein Gehirn stärker. Dein Gehirn kann besser kontrollieren, was du denkt und fühlt. Dein Gehirn kann besser auf Gefühle reagieren.",
+  "first_draft": "Ja, das liegt daran: Jedes Mal, wenn du Achtsamkeit übst, neue Gedanken und Gefühle bekommst. Neue Gedanken und Gefühle entstehen, weil du dich neu orientierst.\n\nJe öfter du Achtsamkeit übst, desto stärker werden deine Gedanken und Gefühle. Das passiert, weil sich dein Gehirn anpasst. Dein Gehirn wird stärker, weil du oft Achtsamkeit übst.\n\nBei Menschen, die oft Achtsamkeit üben, wird dein Gehirn stärker. Dein Gehirn kann besser kontrollieren, was du denkt und fühlt. Dein Gehirn kann besser auf Gefühle reagieren.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 4.8,
+   "completion_tokens": 145,
+   "prompt_tokens": 1428
+  }
+ },
+ "187697": {
+  "final": "Ich bin Berater. Ich kann Ihnen sagen: Viele Lehrer sind gut für Schüler. Sie unterstützen Schüler mit verschiedenen Wünschen. Zum Beispiel: Schüler sollen sich im Unterricht bewegen. Oder sie sollen sich bewegen.\n\nAber: Sie müssen mit Ihren Lehrern reden. So wissen Sie, was Sie brauchen. So können Sie gemeinsam eine Lösung finden.\n\nSie können auch überlegen: - Sie können eine spezielle Sitzmöglichkeit nutzen. - Sie können Zappelwerkzeuge nutzen. Das hilft Ihnen, sich zu bewegen. Das hilft Ihnen, sich zu konzentrieren.",
+  "first_draft": "Ich bin Berater. Ich kann Ihnen sagen: Viele Lehrer sind gut für Schüler. Sie unterstützen Schüler mit verschiedenen Wünschen. Zum Beispiel: Schüler sollen sich im Unterricht bewegen. Oder sie sollen sich bewegen.\n\nAber: Sie müssen mit Ihren Lehrern reden. So wissen Sie, was Sie brauchen. So können Sie gemeinsam eine Lösung finden.\n\nSie können auch überlegen: - Sie können eine spezielle Sitzmöglichkeit nutzen. - Sie können Zappelwerkzeuge nutzen. Das hilft Ihnen, sich zu bewegen. Das hilft Ihnen, sich zu konzentrieren.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 3.8,
+   "completion_tokens": 118,
+   "prompt_tokens": 1419
+  }
+ },
+ "181513": {
+  "final": "Es klingt so: Du hast das gleiche Problem wie mit einem Elefanten. Du kannst deine Sorgen nicht einfach wegschieben. Du kannst sie nicht loswerden.\n\nVersuche, deine Gedanken nicht sofort zu lösen. Oder lass sie einfach da sein. Dann werden sie nicht so stark kommen. Und du musst dich nicht mehr so sehr Sorgen machen.\n\nSo geht es: Du schiebst die Gedanken erstmal auf. Dann werden sie nicht so stark kommen. Und du musst dich nicht mehr so sehr Sorgen machen.",
+  "first_draft": "Es klingt so: Du hast das gleiche Problem wie mit einem Elefanten. Du kannst deine Sorgen nicht einfach wegschieben. Du kannst sie nicht loswerden.\n\nVersuche, deine Gedanken nicht sofort zu lösen. Oder lass sie einfach da sein. Dann werden sie nicht so stark kommen. Und du musst dich nicht mehr so sehr Sorgen machen.\n\nSo geht es: Du schiebst die Gedanken erstmal auf. Dann werden sie nicht so stark kommen. Und du musst dich nicht mehr so sehr Sorgen machen.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 3.6,
+   "completion_tokens": 111,
+   "prompt_tokens": 1405
+  }
+ },
+ "182251": {
+  "final": "Es ist normal, dass man einfache Aufgaben als schwer empfindet. Man hat vielleicht intensive Erlebnisse gemacht. Man gewöhnt sich daran, schwierige Dinge zu schaffen. Das ist schwer für den Alltag. Aber Sie haben schon viel geschafft. Sie sind stark. Sie können schwierige Dinge schaffen. Sie können sich an neue Dinge gewöhnen. So werden die Dinge im Alltag leichter.\n\nWenn Sie möchten, können wir über Tipps reden. Die Tipps helfen Ihnen, sich an neue Dinge zu gewöhnen.",
+  "first_draft": "Es ist normal, dass man einfache Aufgaben als schwer empfindet. Man hat vielleicht intensive Erlebnisse gemacht. Man gewöhnt sich daran, schwierige Dinge zu schaffen. Das ist schwer für den Alltag. Aber Sie haben schon viel geschafft. Sie sind stark. Sie können schwierige Dinge schaffen. Sie können sich an neue Dinge gewöhnen. So werden die Dinge im Alltag leichter.\n\nWenn Sie möchten, können wir über Tipps reden. Die Tipps helfen Ihnen, sich an neue Dinge zu gewöhnen.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 3.7,
+   "completion_tokens": 111,
+   "prompt_tokens": 1425
+  }
+ },
+ "190327": {
+  "final": "Es sieht so aus: Du wütest, wenn jemand unglücklich ist. Und du bist verwirrt. Du fühlst dich dann: Es ist nicht fair.\n\nDas kann aus deiner Kindheit kommen. Vielleicht hast du das schon mal so erlebt.\n\nNimm dir Zeit. Denk darüber nach. Wie kannst du solche Situationen besser meistern? So vermeidest du dann Frustration.",
+  "first_draft": "Es sieht so aus: Du wütest, wenn jemand unglücklich ist. Und du bist verwirrt. Du fühlst dich dann: Es ist nicht fair.\n\nDas kann aus deiner Kindheit kommen. Vielleicht hast du das schon mal so erlebt.\n\nNimm dir Zeit. Denk darüber nach. Wie kannst du solche Situationen besser meistern? So vermeidest du dann Frustration.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 2.9,
+   "completion_tokens": 84,
+   "prompt_tokens": 1411
+  }
+ },
+ "14814": {
+  "final": "Essstörungen kommen oft, wenn man unsicher ist: Wer bin ich? Ist ich gut genug? Wie lebe ich? Wie ist das Leben von anderen? Wenn du schon einen Weg hast, wie du über diese Dinge denkst, dann folge diesem Weg. Denk weiter darüber nach. So kannst du dich langsam von Zweifeln befreien.\n\nDu kannst auch Hilfe suchen. Suche eine Person, die dir vertraut. Oder suche eine Online-Gruppe, in der du Hilfe bekommst. Dort kannst du von anderen Menschen Hilfe bekommen. Die Menschen dort haben ähnliche Probleme wie du.\n\nViel Glück beim Lernen!",
+  "first_draft": "Essstörungen kommen oft, wenn man unsicher ist: Wer bin ich? Ist ich gut genug? Wie lebe ich? Wie ist das Leben von anderen? Wenn du schon einen Weg hast, wie du über diese Dinge denkst, dann folge diesem Weg. Denk weiter darüber nach. So kannst du dich langsam von Zweifeln befreien.\n\nDu kannst auch Hilfe suchen. Suche eine Person, die dir vertraut. Oder suche eine Online-Gruppe, in der du Hilfe bekommst. Dort kannst du von anderen Menschen Hilfe bekommen. Die Menschen dort haben ähnliche Probleme wie du.\n\nViel Glück beim Lernen!",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 4.4,
+   "completion_tokens": 129,
+   "prompt_tokens": 1444
+  }
+ },
+ "14804": {
+  "final": "Es tut mir leid, dass Sie in Ihrer Beziehung Probleme mit Vertrauen haben.\n\nVertrauen ist wichtig für eine gute Beziehung. Manchmal gibt es alte Probleme oder Lügen. Das kann das Vertrauen kaputt machen. Dann ist es schwer, sich zu vertrauen.\n\nWir sind oft wütend, wenn jemand uns etwas tut. Oder wenn es Risiken gibt. Das kann die Beziehung kaputt machen.\n\nSie müssen Zeit brauchen, um wieder Vertrauen zu haben. Sie müssen von beiden Seiten mehr versprechen. Zum Beispiel: Sie geben ihm mehr Infos. Er weiß, wohin Sie gehen. Er weiß, mit wem Sie zusammen sein. Er weiß, ob er SMS oder E-Mails von Personen bekommt. Die Person kann ihn stören. Die Person kann ihm Angst machen. Die Person kann ihm Unsicherheit geben.\n\nSie müssen auch Geduld haben. Er muss lernen, mit seinen Ängsten und Unsicherheiten umzugehen. Er muss lernen, was Sie lieben und was Sie tun. Er muss lernen, dass Sie nicht kontrollieren wollen. Er muss lernen, dass Sie nicht Ihre Freiheit einschränken wollen.\n\nWenn Sie nicht eine Lösung finden, wie Sie seine Ängste wegmachen können. Ohne dass es Ihr Leben kaputt macht. Dann können Sie sich Hilfe von einem Eheberater holen. Oder von einem Paartherapeuten.",
+  "first_draft": "Es tut mir leid, dass Sie in Ihrer Beziehung Probleme mit Vertrauen haben.\n\nVertrauen ist wichtig für eine gute Beziehung. Manchmal gibt es alte Probleme oder Lügen. Das kann das Vertrauen kaputt machen. Dann ist es schwer, sich zu vertrauen.\n\nWir sind oft wütend, wenn jemand uns etwas tut. Oder wenn es Risiken gibt. Das kann die Beziehung kaputt machen.\n\nSie müssen Zeit brauchen, um wieder Vertrauen zu haben. Sie müssen von beiden Seiten mehr versprechen. Zum Beispiel: Sie geben ihm mehr Infos. Er weiß, wohin Sie gehen. Er weiß, mit wem Sie zusammen sein. Er weiß, ob er SMS oder E-Mails von Personen bekommt. Die Person kann ihn stören. Die Person kann ihm Angst machen. Die Person kann ihm Unsicherheit geben.\n\nSie müssen auch Geduld haben. Er muss lernen, mit seinen Ängsten und Unsicherheiten umzugehen. Er muss lernen, was Sie lieben und was Sie tun. Er muss lernen, dass Sie nicht kontrollieren wollen. Er muss lernen, dass Sie nicht Ihre Freiheit einschränken wollen.\n\nWenn Sie nicht eine Lösung finden, wie Sie seine Ängste wegmachen können. Ohne dass es Ihr Leben kaputt macht. Dann können Sie sich Hilfe von einem Eheberater holen. Oder von einem Paartherapeuten.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 10.4,
+   "completion_tokens": 287,
+   "prompt_tokens": 1643
+  }
+ },
+ "187765": {
+  "final": "Es sieht so aus: Ihr Partner hat vielleicht viel Stress. Oder er hat vielleicht viel emotionale Belastung.\n\nEs ist wichtig: Sie reden mit Ihrem Partner über Ihre Sorgen. Aber Sie sagen ihm nicht, was er fühlt.\n\nSo verstehen Sie besser, was er erlebt.\n\nWenn Ihr Partner lange bleibt oder sich nicht für eine Idee öffnet: Dann können Sie ihm helfen. Sie können ihm sagen: Ich gehe zu einer Beratung. Dort können wir schauen, was los ist. Und wir können üben, wie man damit umgeht.",
+  "first_draft": "Es sieht so aus: Ihr Partner hat vielleicht viel Stress. Oder er hat vielleicht viel emotionale Belastung.\n\nEs ist wichtig: Sie reden mit Ihrem Partner über Ihre Sorgen. Aber Sie sagen ihm nicht, was er fühlt.\n\nSo verstehen Sie besser, was er erlebt.\n\nWenn Ihr Partner lange bleibt oder sich nicht für eine Idee öffnet: Dann können Sie ihm helfen. Sie können ihm sagen: Ich gehe zu einer Beratung. Dort können wir schauen, was los ist. Und wir können üben, wie man damit umgeht.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 3.8,
+   "completion_tokens": 115,
+   "prompt_tokens": 1405
+  }
+ },
+ "183825": {
+  "final": "Es ist normal, dass Menschen ihre Gedanken und Gefühle vergessen. Eine Möglichkeit ist: Übe Achtsamkeit. Achtsamkeit hilft dir. Du wirst deine Gedanken und Gefühle besser spüren. Du musst dich nicht vermeiden.\n\nWenn du diese Fähigkeit hast, findest du es leichter. Du kannst deine Gefühle besser verarbeiten. Du musst dich nicht wütend oder überfordert fühlen.",
+  "first_draft": "Es ist normal, dass Menschen ihre Gedanken und Gefühle vergessen. Eine Möglichkeit ist: Übe Achtsamkeit. Achtsamkeit hilft dir. Du wirst deine Gedanken und Gefühle besser spüren. Du musst dich nicht vermeiden.\n\nWenn du diese Fähigkeit hast, findest du es leichter. Du kannst deine Gefühle besser verarbeiten. Du musst dich nicht wütend oder überfordert fühlen.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 3.1,
+   "completion_tokens": 89,
+   "prompt_tokens": 1403
+  }
+ },
+ "13570": {
+  "final": "Selbstverletzung kann sich wie eine Sucht anfühlen. Neue Forschungen zeigen: Wenn man sich selbst verletzt, hilft das Körper. Man fühlt sich dann besser.\n\nWenn man traurig ist oder Angst hat, kann das wie eine Sucht sein. Das Gehirn kann das Verhalten anders interpretieren. Dann kann ein neues Verhalten kommen. Das Verhalten kann helfen. Aber es kann auch andere Probleme langfristig machen.\n\nManchmal hilft es, mit jemandem zu arbeiten. Der Mensch hilft Ihnen. Er zeigt Ihnen, was Sie tun. Er hilft Ihnen, das Problem zu lösen. Er zeigt Ihnen, was Sie anders machen können. Zum Beispiel: Sie knallen sich selbst ein Gummiband am Handgelenk. Das ist eine andere Art von Verhalten. Das Verhalten hilft Ihnen. Aber es kann andere Probleme machen.\n\nManchmal hilft es, mit einer Therapie zu arbeiten. Die Therapie hilft Ihnen. Sie arbeiten an dem Problem. Sie arbeiten an der Ursache. Die Ursache kann sein: Traurigkeit oder Depression. Die Ursache kann sein: Sie fühlen sich nicht gut.\n\nDann suchen Sie jemanden, der Ihnen Alternativen zeigt. Der Mensch zeigt Ihnen, was Sie tun können. Er zeigt Ihnen, wie Sie das Problem lösen können. Zum Beispiel: Sie knallen sich selbst ein Gummiband am Handgelenk. Das ist eine andere Art von Verhalten. Das Verhalten hilft Ihnen. Aber es kann andere Probleme machen.\n\nJemand, der in Dialektischer Verhaltenstherapie ausgebildet ist, kann Ihnen helfen. Er kann mit Ihnen arbeiten. Er hilft Ihnen. Er zeigt Ihnen, was Sie tun können. Er hilft Ihnen, das Problem zu lösen. Er hilft Ihnen, die Ursache zu finden. Die Ursache kann sein: Traurigkeit oder Depression. Die Ursache kann sein: Sie fühlen sich nicht gut.",
+  "first_draft": "Selbstverletzung kann sich wie eine Sucht anfühlen. Neue Forschungen zeigen: Wenn man sich selbst verletzt, hilft das Körper. Man fühlt sich dann besser.\n\nWenn man traurig ist oder Angst hat, kann das wie eine Sucht sein. Das Gehirn kann das Verhalten anders interpretieren. Dann kann ein neues Verhalten kommen. Das Verhalten kann helfen. Aber es kann auch andere Probleme langfristig machen.\n\nManchmal hilft es, mit jemandem zu arbeiten. Der Mensch hilft Ihnen. Er zeigt Ihnen, was Sie tun. Er hilft Ihnen, das Problem zu lösen. Er zeigt Ihnen, was Sie anders machen können. Zum Beispiel: Sie knallen sich selbst ein Gummiband am Handgelenk. Das ist eine andere Art von Verhalten. Das Verhalten hilft Ihnen. Aber es kann andere Probleme machen.\n\nManchmal hilft es, mit einer Therapie zu arbeiten. Die Therapie hilft Ihnen. Sie arbeiten an dem Problem. Sie arbeiten an der Ursache. Die Ursache kann sein: Traurigkeit oder Depression. Die Ursache kann sein: Sie fühlen sich nicht gut.\n\nDann suchen Sie jemanden, der Ihnen Alternativen zeigt. Der Mensch zeigt Ihnen, was Sie tun können. Er zeigt Ihnen, wie Sie das Problem lösen können. Zum Beispiel: Sie knallen sich selbst ein Gummiband am Handgelenk. Das ist eine andere Art von Verhalten. Das Verhalten hilft Ihnen. Aber es kann andere Probleme machen.\n\nJemand, der in Dialektischer Verhaltenstherapie ausgebildet ist, kann Ihnen helfen. Er kann mit Ihnen arbeiten. Er hilft Ihnen. Er zeigt Ihnen, was Sie tun können. Er hilft Ihnen, das Problem zu lösen. Er hilft Ihnen, die Ursache zu finden. Die Ursache kann sein: Traurigkeit oder Depression. Die Ursache kann sein: Sie fühlen sich nicht gut.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 13.8,
+   "completion_tokens": 400,
+   "prompt_tokens": 1638
+  }
+ },
+ "193387": {
+  "final": "Jeder Mensch kann anders reden. Es braucht Zeit, bis man sich an eine neue Umgebung gewöhnt. Gibt es Situationen, in denen Sie das Gefühl hatten: Sie konnten nicht durchsetzen, was Sie wollten? Oder Sie waren zu offen? Wenn Sie diese Situationen verstehen, können Sie besser lernen, wie Sie sich fühlen. So finden Sie ein Gleichgewicht: Sie bleiben, wer Sie sind. Sie passen sich an die Menschen um Sie herum an.",
+  "first_draft": "Jeder Mensch kann anders reden. Es braucht Zeit, bis man sich an eine neue Umgebung gewöhnt. Gibt es Situationen, in denen Sie das Gefühl hatten: Sie konnten nicht durchsetzen, was Sie wollten? Oder Sie waren zu offen? Wenn Sie diese Situationen verstehen, können Sie besser lernen, wie Sie sich fühlen. So finden Sie ein Gleichgewicht: Sie bleiben, wer Sie sind. Sie passen sich an die Menschen um Sie herum an.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 3.2,
+   "completion_tokens": 98,
+   "prompt_tokens": 1407
+  }
+ },
+ "187861": {
+  "final": "Ich verstehe, dass Ihre Kindheit Ihre Selbstwahrnehmung verändert hat. Vielleicht haben Ihre Eltern bestimmte Erwartungen an Sie gehabt. Zum Beispiel, dass Sie nicht schön aussehen. Das hat Ihr Selbstwertgefühl vielleicht beeinträchtigt.\n\nDamit Sie sich besser fühlen, ist es wichtig: - Sie müssen mehr über sich selbst wissen. - Sie müssen herausfinden, was Sie an diesen Erfahrungen denken. - Sie müssen hinterfragen, was Sie an diesen Erfahrungen denken. Dann können Sie sich selbst besser wertschätzen.\n\nGibt es ein bestimmtes Ereignis aus Ihrer Vergangenheit, das Ihnen besonders in Erinnerung ist?",
+  "first_draft": "Ich verstehe, dass Ihre Kindheit Ihre Selbstwahrnehmung verändert hat. Vielleicht haben Ihre Eltern bestimmte Erwartungen an Sie gehabt. Zum Beispiel, dass Sie nicht schön aussehen. Das hat Ihr Selbstwertgefühl vielleicht beeinträchtigt.\n\nDamit Sie sich besser fühlen, ist es wichtig: - Sie müssen mehr über sich selbst wissen. - Sie müssen herausfinden, was Sie an diesen Erfahrungen denken. - Sie müssen hinterfragen, was Sie an diesen Erfahrungen denken. Dann können Sie sich selbst besser wertschätzen.\n\nGibt es ein bestimmtes Ereignis aus Ihrer Vergangenheit, das Ihnen besonders in Erinnerung ist?",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 4.4,
+   "completion_tokens": 131,
+   "prompt_tokens": 1437
+  }
+ },
+ "14264": {
+  "final": "Wenn einige Kollegen sich Sorgen machen: Sie sehen nicht, dass andere etwas tun. Aber Sie sagen nicht, dass es ihnen gefällt.\n\nArbeitsgeber können sagen: Sie können zu einem Programm für Mitarbeiter helfen. Das Programm ist für alle da. Manche Kollegen nutzen es. Aber Sie sagen nicht, dass es ihnen gefällt.\n\nArbeitsgeber können sagen: Wenn Sie das Programm nutzen, dann machen Sie es weiter. Wenn Sie das Programm nicht nutzen, dann machen Sie weiter. Wenn Sie das Problem nicht sehen, dann müssen Sie etwas tun.\n\nSie können auch sagen: Ich suche Hilfe bei meinem Arzt. Ich suche Hilfe bei einem Therapeuten. Wenn ich Stimmungsschwankungen habe.\n\nNiemand will in einem Umfeld arbeiten, das nicht gut ist.",
+  "first_draft": "Wenn einige Kollegen sich Sorgen machen: Sie sehen nicht, dass andere etwas tun. Aber Sie sagen nicht, dass es ihnen gefällt.\n\nArbeitsgeber können sagen: Sie können zu einem Programm für Mitarbeiter helfen. Das Programm ist für alle da. Manche Kollegen nutzen es. Aber Sie sagen nicht, dass es ihnen gefällt.\n\nArbeitsgeber können sagen: Wenn Sie das Programm nutzen, dann machen Sie es weiter. Wenn Sie das Programm nicht nutzen, dann machen Sie weiter. Wenn Sie das Problem nicht sehen, dann müssen Sie etwas tun.\n\nSie können auch sagen: Ich suche Hilfe bei meinem Arzt. Ich suche Hilfe bei einem Therapeuten. Wenn ich Stimmungsschwankungen habe.\n\nNiemand will in einem Umfeld arbeiten, das nicht gut ist.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 5.7,
+   "completion_tokens": 161,
+   "prompt_tokens": 1495
+  }
+ },
+ "178391": {
+  "final": "Ich verstehe deine Wut und Frustration. Du sagst: Ich bin süchtig. Aber das heißt nicht, dass du einen einfachen Weg suchst. Oder dass du auf andere wartest, die dich verziehen.\n\nEs kann dir helfen, wenn du das Problem siehst. Das ist ein wichtiger Schritt.\n\nDu sollst dich nicht selbst Vorwürfe machen. Konzentriere dich darauf: Du bist schuld. So kannst du deine Sucht überwinden. Und du kannst Hilfe von anderen suchen.",
+  "first_draft": "Ich verstehe deine Wut und Frustration. Du sagst: Ich bin süchtig. Aber das heißt nicht, dass du einen einfachen Weg suchst. Oder dass du auf andere wartest, die dich verziehen.\n\nEs kann dir helfen, wenn du das Problem siehst. Das ist ein wichtiger Schritt.\n\nDu sollst dich nicht selbst Vorwürfe machen. Konzentriere dich darauf: Du bist schuld. So kannst du deine Sucht überwinden. Und du kannst Hilfe von anderen suchen.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 3.4,
+   "completion_tokens": 105,
+   "prompt_tokens": 1411
+  }
+ },
+ "188359": {
+  "final": "Du beobachtest, wie jemand reagiert. Du schaust, wie sie auf dich reagiert. Und du redest später. Das ist gut.\n\nIch rate dir: Redet offen. So versteht ihr euch besser. Ihr hört euch beide an. Ihr fühlt euch beide wichtig.\n\nSag eure Gedanken offen und ehrlich. Hör auch ihre Meinung.\n\nSo wird die Situation einfacher.",
+  "first_draft": "Du beobachtest, wie jemand reagiert. Du schaust, wie sie auf dich reagiert. Und du redest später. Das ist gut.\n\nIch rate dir: Redet offen. So versteht ihr euch besser. Ihr hört euch beide an. Ihr fühlt euch beide wichtig.\n\nSag eure Gedanken offen und ehrlich. Hör auch ihre Meinung.\n\nSo wird die Situation einfacher.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 2.9,
+   "completion_tokens": 86,
+   "prompt_tokens": 1417
+  }
+ },
+ "193629": {
+  "final": "Es ist okay, dass du dir Sorgen machst. Du machst dir Sorgen, wie andere dich sehen. Besonders, wenn sie konservative Meinungen haben.\n\nDenk daran: Die anderen Menschen haben oft ihre eigenen Meinungen. Das ist nicht deine Meinung.\n\nDu kannst mit ihnen reden. Such Gemeinsamkeiten. Bau eine Beziehung auf. Das hilft gegen Streit. Und du verstehst alle besser.\n\nSei du selbst. Konzentriere dich darauf, gute Beziehungen zu Menschen zu haben. Die Menschen sind offen und unterstützen dich.",
+  "first_draft": "Es ist okay, dass du dir Sorgen machst. Du machst dir Sorgen, wie andere dich sehen. Besonders, wenn sie konservative Meinungen haben.\n\nDenk daran: Die anderen Menschen haben oft ihre eigenen Meinungen. Das ist nicht deine Meinung.\n\nDu kannst mit ihnen reden. Such Gemeinsamkeiten. Bau eine Beziehung auf. Das hilft gegen Streit. Und du verstehst alle besser.\n\nSei du selbst. Konzentriere dich darauf, gute Beziehungen zu Menschen zu haben. Die Menschen sind offen und unterstützen dich.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 3.8,
+   "completion_tokens": 109,
+   "prompt_tokens": 1437
+  }
+ },
+ "187541": {
+  "final": "Es klingt so: Du hast in letzter Zeit viel Stress. Das macht dir schlecht.\n\nDu kannst gegen Stress helfen: Nimm dir Zeit für Dinge, die dir Spaß machen. Mach Entspannungsübungen. Atme tief ein. Oder meditiere.\n\nEs ist auch wichtig: Mach eine feste Routine. Setze Grenzen zwischen Arbeit und Freizeit. So findest du wieder Ruhe.\n\nWenn die Dinge nicht gut sind: Hol dir Hilfe von einem Psychologen. Hast du schon etwas gegen deinen Stress gemacht?",
+  "first_draft": "Es klingt so: Du hast in letzter Zeit viel Stress. Das macht dir schlecht.\n\nDu kannst gegen Stress helfen: Nimm dir Zeit für Dinge, die dir Spaß machen. Mach Entspannungsübungen. Atme tief ein. Oder meditiere.\n\nEs ist auch wichtig: Mach eine feste Routine. Setze Grenzen zwischen Arbeit und Freizeit. So findest du wieder Ruhe.\n\nWenn die Dinge nicht gut sind: Hol dir Hilfe von einem Psychologen. Hast du schon etwas gegen deinen Stress gemacht?",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 4.1,
+   "completion_tokens": 109,
+   "prompt_tokens": 1476
+  }
+ },
+ "193207": {
+  "final": "Es ist gut, dass du siehst, was passiert, wenn man seine Gefühle unterdrückt. Und dass du weißt, dass es wichtig ist, über deine Gefühle nachzudenken.\n\nEs ist normal, dass man sich Sorgen macht. Es ist normal, dass man sich schlecht fühlt. Aber es ist wichtig, dass man seine Gefühle zeigt. Und dass man sie nicht nur in sich hineinbringt.\n\nWir können über gute Methoden reden. Damit du deine Gefühle besser verarbeitest. Und damit du nicht überfordert bist. Und dass du nicht in einem schlechten Kreislauf feststehst.",
+  "first_draft": "Es ist gut, dass du siehst, was passiert, wenn man seine Gefühle unterdrückt. Und dass du weißt, dass es wichtig ist, über deine Gefühle nachzudenken.\n\nEs ist normal, dass man sich Sorgen macht. Es ist normal, dass man sich schlecht fühlt. Aber es ist wichtig, dass man seine Gefühle zeigt. Und dass man sie nicht nur in sich hineinbringt.\n\nWir können über gute Methoden reden. Damit du deine Gefühle besser verarbeitest. Und damit du nicht überfordert bist. Und dass du nicht in einem schlechten Kreislauf feststehst.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 4.4,
+   "completion_tokens": 129,
+   "prompt_tokens": 1430
+  }
+ },
+ "185323": {
+  "final": "Es ist klar, dass du dich in einer neuen Umgebung unsicher fühlst. Das kann dich verletzen. Oder du fühlst dich empfindlich.\n\nVeränderungen sind schwer. Aber sie können dir helfen. Du kannst lernen, neue Hilfe zu finden. Du kannst in Gruppen gehen. Oder in eine Gruppe mit Menschen, die ähnliche Interessen haben. Oder Achtsamkeit üben. Das hilft dir, dich an die neue Umgebung zu gewöhnen. Und dich wieder zu begeistern.",
+  "first_draft": "Es ist klar, dass du dich in einer neuen Umgebung unsicher fühlst. Das kann dich verletzen. Oder du fühlst dich empfindlich.\n\nVeränderungen sind schwer. Aber sie können dir helfen. Du kannst lernen, neue Hilfe zu finden. Du kannst in Gruppen gehen. Oder in eine Gruppe mit Menschen, die ähnliche Interessen haben. Oder Achtsamkeit üben. Das hilft dir, dich an die neue Umgebung zu gewöhnen. Und dich wieder zu begeistern.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 3.5,
+   "completion_tokens": 104,
+   "prompt_tokens": 1410
+  }
+ },
+ "13732": {
+  "final": "Es wurde gesagt: Depression kommt oft, wenn man ein Ziel nicht schafft.\n\nViele Menschen haben Angst und Depression. Aber sie wissen nicht, was das Hauptproblem ist.\n\nManchmal ist Depression nur eine Folge von vielen Zielen. Manche Menschen machen sich Sorgen über viele Dinge. Aber sie finden keine Lösung.\n\nWenn es keine Lösung gibt und man viele Dinge versucht, dann kommt Depression oft.\n\nIn diesem Fall ist Depression nicht das wichtigste Problem. Die Angst ist das Problem.\n\nViel im Kopf zu haben klingt wie Angst. Wenn die Angst nicht gelöst wird, kann Depression kommen. Dann fühlt man sich leer. Das kommt oft, weil man sich allein fühlt.\n\nManchmal fühlt man sich allein, auch wenn man mit anderen Menschen zusammen ist. Das hat nichts mit dem Gefühl zu tun, ob man mit Menschen zusammen sein will.\n\nManchmal gibt es Dinge, die man nicht schafft. Das kann Angst machen. Aber die Angst macht keine Lösung.\n\nIch möchte prüfen: Was denkt man über sich selbst? Welche schlechten Gedanken gibt es? Gibt es Dinge, die man oft nicht schafft? Das kann Angst machen.\n\nManchmal hilft es, diese Probleme zu prüfen. Dann sieht man, woher die Probleme kommen. Man kann dann besser verstehen, was los ist.\n\nManchmal ist die Angst das Hauptproblem. Dann kann man nicht mit anderen zusammen sein. Aber man fühlt sich allein. Das kommt, weil man sich selbst nicht mag. Das kommt, weil andere Menschen dich nicht mögen. Das kommt, weil du dich nicht magst. Das kommt, weil es Dinge gibt, die du nicht schaffst.",
+  "first_draft": "Es wurde gesagt: Depression kommt oft, wenn man ein Ziel nicht schafft.\n\nViele Menschen haben Angst und Depression. Aber sie wissen nicht, was das Hauptproblem ist.\n\nManchmal ist Depression nur eine Folge von vielen Zielen. Manche Menschen machen sich Sorgen über viele Dinge. Aber sie finden keine Lösung.\n\nWenn es keine Lösung gibt und man viele Dinge versucht, dann kommt Depression oft.\n\nIn diesem Fall ist Depression nicht das wichtigste Problem. Die Angst ist das Problem.\n\nViel im Kopf zu haben klingt wie Angst. Wenn die Angst nicht gelöst wird, kann Depression kommen. Dann fühlt man sich leer. Das kommt oft, weil man sich allein fühlt.\n\nManchmal fühlt man sich allein, auch wenn man mit anderen Menschen zusammen ist. Das hat nichts mit dem Gefühl zu tun, ob man mit Menschen zusammen sein will.\n\nManchmal gibt es Dinge, die man nicht schafft. Das kann Angst machen. Aber die Angst macht keine Lösung.\n\nIch möchte prüfen: Was denkt man über sich selbst? Welche schlechten Gedanken gibt es? Gibt es Dinge, die man oft nicht schafft? Das kann Angst machen.\n\nManchmal hilft es, diese Probleme zu prüfen. Dann sieht man, woher die Probleme kommen. Man kann dann besser verstehen, was los ist.\n\nManchmal ist die Angst das Hauptproblem. Dann kann man nicht mit anderen zusammen sein. Aber man fühlt sich allein. Das kommt, weil man sich selbst nicht mag. Das kommt, weil andere Menschen dich nicht mögen. Das kommt, weil du dich nicht magst. Das kommt, weil es Dinge gibt, die du nicht schaffst.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": true,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 11.4,
+   "completion_tokens": 343,
+   "prompt_tokens": 1909
+  }
+ },
+ "189679": {
+  "final": "Es ist wichtig: Du musst alle Teile von dir akzeptieren. Auch die Teile, die du vielleicht nicht magst.\n\nWenn du diese Teile annimmst, kannst du dein Bestes geben. Dann wird dein Leben leichter und voller.\n\nVerstecke nicht deine \"schlechte Seite\". Versuche, sie auszudrücken. Versuche, sie zu schätzen.\n\nJeder Teil von dir ist wichtig. Jeder Teil von dir macht dich zu einer bestimmten Person.",
+  "first_draft": "Es ist wichtig: Du musst alle Teile von dir akzeptieren. Auch die Teile, die du vielleicht nicht magst.\n\nWenn du diese Teile annimmst, kannst du dein Bestes geben. Dann wird dein Leben leichter und voller.\n\nVerstecke nicht deine \"schlechte Seite\". Versuche, sie auszudrücken. Versuche, sie zu schätzen.\n\nJeder Teil von dir ist wichtig. Jeder Teil von dir macht dich zu einer bestimmten Person.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 3.4,
+   "completion_tokens": 98,
+   "prompt_tokens": 1434
+  }
+ },
+ "191305": {
+  "final": "Es ist normal, dass man Zweifel hat. Das ist besonders so, wenn man eine schwere Arbeit macht. Zum Beispiel, wenn man Lehrer werden will.\n\nEs ist wichtig, dass du diese Gefühle siehst. Und dass du sie akzeptierst. Aber denk auch an das Gute, das du gehört hast.\n\nZweifel sind normal beim Lernen. Die Zweifel helfen dir. Und sie machen dich besser als Therapeut.\n\nGibt es eine Situation, die diese Zweifel in dir auslöst?",
+  "first_draft": "Es ist normal, dass man Zweifel hat. Das ist besonders so, wenn man eine schwere Arbeit macht. Zum Beispiel, wenn man Lehrer werden will.\n\nEs ist wichtig, dass du diese Gefühle siehst. Und dass du sie akzeptierst. Aber denk auch an das Gute, das du gehört hast.\n\nZweifel sind normal beim Lernen. Die Zweifel helfen dir. Und sie machen dich besser als Therapeut.\n\nGibt es eine Situation, die diese Zweifel in dir auslöst?",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 3.6,
+   "completion_tokens": 105,
+   "prompt_tokens": 1420
+  }
+ },
+ "181551": {
+  "final": "Es ist gut, dass Sie wissen: Sie können sich an Ihr gutes Urteil erinnern. Sie können sich an die Zeit erinnern, als Sie gut entschieden haben. Sie können sich an die Zeit erinnern, als Sie gut um Ihre Eltern gekümmert haben.\n\nWenn Sie sich besser fühlen, können Sie mit Ihren Eltern reden. Sie können mit Ihren Eltern freundlich sein. Sie können mit Ihren Eltern über Ihre Sorgen reden.\n\nWenn Sie immer noch nicht gut schlafen, können Sie überlegen: Was stört Sie im Schlaf? Sie können eine ruhige Zeit für sich einrichten. Sie können Hilfe suchen. Sie können mit Fachleuten reden.",
+  "first_draft": "Es ist gut, dass Sie wissen: Sie können sich an Ihr gutes Urteil erinnern. Sie können sich an die Zeit erinnern, als Sie gut entschieden haben. Sie können sich an die Zeit erinnern, als Sie gut um Ihre Eltern gekümmert haben.\n\nWenn Sie sich besser fühlen, können Sie mit Ihren Eltern reden. Sie können mit Ihren Eltern freundlich sein. Sie können mit Ihren Eltern über Ihre Sorgen reden.\n\nWenn Sie immer noch nicht gut schlafen, können Sie überlegen: Was stört Sie im Schlaf? Sie können eine ruhige Zeit für sich einrichten. Sie können Hilfe suchen. Sie können mit Fachleuten reden.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 5.5,
+   "completion_tokens": 135,
+   "prompt_tokens": 1426
+  }
+ },
+ "15118": {
+  "final": "Die Regel gegen medizinische Unterlassung ist: Wenn ein Arzt Ihre Behandlung aufhört, obwohl Sie noch Hilfe brauchen, dann müssen Sie sicherstellen: Sie bekommen Hilfe von einem anderen Arzt. Der Arzt muss genauso gut wie Sie sein.\n\nWenn Ihr Arzt sagt: Sie brauchen Hilfe, weil Sie wahnsinnig sind, dann müssen Sie trotzdem eine Überweisung geben. Die Überweisung muss an einen Arzt gehen. Der Arzt muss Ihnen helfen.\n\nWenn Sie noch keine Überweisung bekommen haben, dann fragen Sie bitte: Gibt es eine Überweisung?",
+  "first_draft": "Die Regel gegen medizinische Unterlassung ist: Wenn ein Arzt Ihre Behandlung aufhört, obwohl Sie noch Hilfe brauchen, dann müssen Sie sicherstellen: Sie bekommen Hilfe von einem anderen Arzt. Der Arzt muss genauso gut wie Sie sein.\n\nWenn Ihr Arzt sagt: Sie brauchen Hilfe, weil Sie wahnsinnig sind, dann müssen Sie trotzdem eine Überweisung geben. Die Überweisung muss an einen Arzt gehen. Der Arzt muss Ihnen helfen.\n\nWenn Sie noch keine Überweisung bekommen haben, dann fragen Sie bitte: Gibt es eine Überweisung?",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 4.0,
+   "completion_tokens": 118,
+   "prompt_tokens": 1434
+  }
+ },
+ "186007": {
+  "final": "Es ist wichtig: Sie müssen verschiedene Meinungen hören. Bevor Sie eine Entscheidung treffen, besonders bei einem wichtigen Thema wie der Gabe von Medikamenten an Kinder.\n\nSie sollten weiter recherchieren. Sie können andere Fachleute fragen. Am Ende müssen Sie selbst entscheiden: Ist der Vorschlag gut für die Kinder?\n\nFalls nötig: Fragen Sie die Erwachsenen nach Gründen. Warum glauben sie, dass Medikamente der Situation helfen?",
+  "first_draft": "Es ist wichtig: Sie müssen verschiedene Meinungen hören. Bevor Sie eine Entscheidung treffen, besonders bei einem wichtigen Thema wie der Gabe von Medikamenten an Kinder.\n\nSie sollten weiter recherchieren. Sie können andere Fachleute fragen. Am Ende müssen Sie selbst entscheiden: Ist der Vorschlag gut für die Kinder?\n\nFalls nötig: Fragen Sie die Erwachsenen nach Gründen. Warum glauben sie, dass Medikamente der Situation helfen?",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 3.2,
+   "completion_tokens": 91,
+   "prompt_tokens": 1412
+  }
+ },
+ "14360": {
+  "final": "Ein Mensch stirbt. Wir hatten eine schöne Beziehung. Es ist traurig. Es ist schwer, wenn man den Tod nicht annimmt. Es ist auch schwer, wenn man nicht weiß, was man tun soll. Man muss sich anpassen. Man muss sich anpassen, um ein Leben ohne diese Person zu führen.\n\nDu hast keine Kontakt zu dieser Person. Das bedeutet nicht, dass du keine Gefühle für diese Person hast. Du hast keine Gefühle für diese Person. Du hast keine Gefühle für das Leben ohne diese Person.\n\nEs ist normal, traurig zu sein. Sei nicht streng zu dir selbst. Wenn du diese Person vermisst.\n\nEs ist okay, traurig zu sein.",
+  "first_draft": "Ein Mensch stirbt. Wir hatten eine schöne Beziehung. Es ist traurig. Es ist schwer, wenn man den Tod nicht annimmt. Es ist auch schwer, wenn man nicht weiß, was man tun soll. Man muss sich anpassen. Man muss sich anpassen, um ein Leben ohne diese Person zu führen.\n\nDu hast keine Kontakt zu dieser Person. Das bedeutet nicht, dass du keine Gefühle für diese Person hast. Du hast keine Gefühle für diese Person. Du hast keine Gefühle für das Leben ohne diese Person.\n\nEs ist normal, traurig zu sein. Sei nicht streng zu dir selbst. Wenn du diese Person vermisst.\n\nEs ist okay, traurig zu sein.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 5.0,
+   "completion_tokens": 147,
+   "prompt_tokens": 1447
+  }
+ },
+ "181871": {
+  "final": "Es hilft, wenn du über deine Mutter redest. Dann erinnert sie dich an sie. Sie ehrt die Werte, die du ihr beigebracht hast.\n\nEs ist normal, dass du traurig bist, wenn man über einen geliebten Menschen redet. Aber wenn die Traurigkeit nicht zu viel ist, kann es dir helfen.\n\nDu kannst deine Erinnerungen an sie erzählen. Das kann dir helfen.\n\nPass auf dich selbst auf in solchen Momenten.",
+  "first_draft": "Es hilft, wenn du über deine Mutter redest. Dann erinnert sie dich an sie. Sie ehrt die Werte, die du ihr beigebracht hast.\n\nEs ist normal, dass du traurig bist, wenn man über einen geliebten Menschen redet. Aber wenn die Traurigkeit nicht zu viel ist, kann es dir helfen.\n\nDu kannst deine Erinnerungen an sie erzählen. Das kann dir helfen.\n\nPass auf dich selbst auf in solchen Momenten.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 3.6,
+   "completion_tokens": 98,
+   "prompt_tokens": 1420
+  }
+ },
+ "14426": {
+  "final": "Ich bin Berater. Ich vereinfache Beratungstexte nach 16 Regeln.\n\nIhre Erfahrung ist sehr häufig. Es ist normal, dass Sie oft so sind.\n\nAlkohol macht es leichter, sich zu entspannen. Bei Dreiern oder anderen sexuellen Aktivitäten neigen wir oft dazu, etwas mehr Energie zu haben. Das kann passieren, wenn wir uns neu freuen.\n\nAber: Sie können auch nicht gut überlegen. Das liegt an der Belohnung des Gehirns. Neue Liebe, neue Erfahrung mit Ihrem Partner – das gibt Ihnen ein Gefühl von Glück. Vielleicht auch ein bisschen mehr Energie.\n\nAber: Manchmal gibt es auch andere Gefühle. Zum Beispiel: Angst, dass Sie nicht gut genug sind. Angst, dass Sie nicht gut genug für Ihren Partner sind. Angst, dass Sie nicht gut genug sind. Vielleicht auch, dass Sie sich nicht wohl fühlen. Vielleicht auch, dass Sie sich nicht mehr mögen.\n\nIch rate Ihnen: Denken Sie jetzt nicht zu viel darüber nach. Wenn Sie wieder mit Ihrer Freundin oder Ihrem Partner Sex haben: Fragen Sie sich, warum das so ist. Was ist los? Vielleicht gibt es eine andere Erklärung für das leere Gefühl.\n\nIch empfehle Ihnen: Machen Sie weiter so. Wenn Sie wieder mit Ihrer Freundin oder Ihrem Partner Sex haben: Sprechen Sie darüber. Finden Sie heraus, was los ist. Sie können auch mit einem Berater darüber reden. Ein Berater kann Ihnen helfen, die Gespräche zu führen.\n\nIch wünsche Ihnen alles Gute! Tamara Powell, LMHC",
+  "first_draft": "Ich bin Berater. Ich vereinfache Beratungstexte nach 16 Regeln.\n\nIhre Erfahrung ist sehr häufig. Es ist normal, dass Sie oft so sind.\n\nAlkohol macht es leichter, sich zu entspannen. Bei Dreiern oder anderen sexuellen Aktivitäten neigen wir oft dazu, etwas mehr Energie zu haben. Das kann passieren, wenn wir uns neu freuen.\n\nAber: Sie können auch nicht gut überlegen. Das liegt an der Belohnung des Gehirns. Neue Liebe, neue Erfahrung mit Ihrem Partner – das gibt Ihnen ein Gefühl von Glück. Vielleicht auch ein bisschen mehr Energie.\n\nAber: Manchmal gibt es auch andere Gefühle. Zum Beispiel: Angst, dass Sie nicht gut genug sind. Angst, dass Sie nicht gut genug für Ihren Partner sind. Angst, dass Sie nicht gut genug sind. Vielleicht auch, dass Sie sich nicht wohl fühlen. Vielleicht auch, dass Sie sich nicht mehr mögen.\n\nIch rate Ihnen: Denken Sie jetzt nicht zu viel darüber nach. Wenn Sie wieder mit Ihrer Freundin oder Ihrem Partner Sex haben: Fragen Sie sich, warum das so ist. Was ist los? Vielleicht gibt es eine andere Erklärung für das leere Gefühl.\n\nIch empfehle Ihnen: Machen Sie weiter so. Wenn Sie wieder mit Ihrer Freundin oder Ihrem Partner Sex haben: Sprechen Sie darüber. Finden Sie heraus, was los ist. Sie können auch mit einem Berater darüber reden. Ein Berater kann Ihnen helfen, die Gespräche zu führen.\n\nIch wünsche Ihnen alles Gute! Tamara Powell, LMHC",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 14.6,
+   "completion_tokens": 329,
+   "prompt_tokens": 2133
+  }
+ },
+ "177477": {
+  "final": "Vielen Dank, dass Sie mir von Ihren Sorgen erzählt haben. Es ist normal, dass man sich gestresst und überfordert fühlt. Stress kann unseres Urteilsvermogens abhalten. Und manchmal sehen wir die Dinge anders, wenn wir gestresst sind.\n\nBei den Gedanken an Paranoia und den unorganisierten Gedanken sind sie vielleicht nur kurz da. Aber sie sind nicht stark. Sie halten sich nicht lange.\n\nDamit ich Ihre Situation besser verstehe und Ihnen helfen kann, ist es wichtig, dass Sie mir mehr erzählen. Gibt es bestimmte Dinge, die diese Gedanken und Gefühle auslösen?\n\nEs ist auch wichtig, dass Sie auf sich achten. Wenn Sie viel Stress haben, brauchen Sie Ruhe. Essen Sie gut. Machen Sie Sport. Machen Sie Dinge, die Ihnen helfen, sich zu entspannen.\n\nWir können zusammen überlegen, was Ihnen hilft. Dann können Sie sich besser an Ihren neuen Job gewöhnen. Und Sie können besser mit Stress umgehen.\n\nWir können auch zusammen üben, wie Sie besser mit Stress umgehen können.",
+  "first_draft": "Vielen Dank, dass Sie mir von Ihren Sorgen erzählt haben. Es ist normal, dass man sich gestresst und überfordert fühlt. Stress kann unseres Urteilsvermogens abhalten. Und manchmal sehen wir die Dinge anders, wenn wir gestresst sind.\n\nBei den Gedanken an Paranoia und den unorganisierten Gedanken sind sie vielleicht nur kurz da. Aber sie sind nicht stark. Sie halten sich nicht lange.\n\nDamit ich Ihre Situation besser verstehe und Ihnen helfen kann, ist es wichtig, dass Sie mir mehr erzählen. Gibt es bestimmte Dinge, die diese Gedanken und Gefühle auslösen?\n\nEs ist auch wichtig, dass Sie auf sich achten. Wenn Sie viel Stress haben, brauchen Sie Ruhe. Essen Sie gut. Machen Sie Sport. Machen Sie Dinge, die Ihnen helfen, sich zu entspannen.\n\nWir können zusammen überlegen, was Ihnen hilft. Dann können Sie sich besser an Ihren neuen Job gewöhnen. Und Sie können besser mit Stress umgehen.\n\nWir können auch zusammen üben, wie Sie besser mit Stress umgehen können.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 8.3,
+   "completion_tokens": 229,
+   "prompt_tokens": 1590
+  }
+ },
+ "15182": {
+  "final": "Selbstverletzung kann sich wie eine Sucht anfühlen. Neue Forschungen zeigen: Wenn sich jemand schneidet, hilft das Körper. Dann fühlt sich die Person besser.\n\nWenn jemand traurig ist oder Angst hat, kann das wie eine Sucht sein. Das Gehirn denkt vielleicht: Ich muss mich selbst verletzen. Aber das ist nicht gut für die Gesundheit.\n\nManchmal hilft es, etwas anderes zu tun. Zum Beispiel: Man schnippt einen Gummiband am Handgelenk. Das fühlt sich gut an. Aber es schadet langfristig.\n\nManchmal ist es besser, etwas anderes zu machen. Zum Beispiel: Man macht etwas anderes, das gut ist. Zum Beispiel: Man schnippt ein Gummiband. Das fühlt sich auch gut an. Aber es macht langfristig Probleme.\n\nManchmal ist es auch besser, etwas anderes zu versuchen. Zum Beispiel: Man sucht nach einer anderen Lösung. Zum Beispiel: Man macht etwas anderes. Das ist auch gut. Aber es kann Probleme machen.\n\nManchmal ist es sogar besser, etwas anderes zu lernen. Zum Beispiel: Man lernt etwas Neues. Zum Beispiel: Man lernt, wie man sich besser fühlt.\n\nManchmal ist es wichtig, dass man etwas anderes tut. Zum Beispiel: Man sucht eine andere Lösung. Zum Beispiel: Man macht etwas anderes. Zum Beispiel: Man lernt etwas anderes. Zum Beispiel: Man macht etwas anderes.\n\nManchmal ist es gut, mit einer Person zu arbeiten. Die Person kann Ihnen helfen. Die Person kann mit Ihnen über das Verhalten reden. Die Person kann Ihnen zeigen, wie Sie das Verhalten ändern können. Zum Beispiel: Man kann etwas anderes tun. Zum Beispiel: Man macht etwas anderes. Man kann das Verhalten stoppen. Zum Beispiel: Man macht etwas anderes.\n\nManchmal ist es noch besser, mit einer Person zu arbeiten, die in Dialektischer Verhaltenstherapie ausgebildet ist. Oder eine Person, die in Interpersoneller Neurowissenschaft ausgebildet ist. Diese Personen können Ihnen helfen. Sie können Ihnen zeigen, wie Sie Ihr Verhalten ändern können.\n\nManchmal ist es auch gut, mit einer Person zusammenzuarbeiten. Die Person kann Ihnen helfen, das Verhalten zu ändern. Zum Beispiel: Man macht etwas anderes. Die Person hilft Ihnen. Die Person redet mit Ihnen. Die Person zeigt Ihnen, wie Sie das Verhalten stoppen können. Zum Beispiel: Man macht etwas anderes.",
+  "first_draft": "Selbstverletzung kann sich wie eine Sucht anfühlen. Neue Forschungen zeigen: Wenn sich jemand schneidet, hilft das Körper. Dann fühlt sich die Person besser.\n\nWenn jemand traurig ist oder Angst hat, kann das wie eine Sucht sein. Das Gehirn denkt vielleicht: Ich muss mich selbst verletzen. Aber das ist nicht gut für die Gesundheit.\n\nManchmal hilft es, etwas anderes zu tun. Zum Beispiel: Man schnippt einen Gummiband am Handgelenk. Das fühlt sich gut an. Aber es schadet langfristig.\n\nManchmal ist es besser, etwas anderes zu machen. Zum Beispiel: Man macht etwas anderes, das gut ist. Zum Beispiel: Man schnippt ein Gummiband. Das fühlt sich auch gut an. Aber es macht langfristig Probleme.\n\nManchmal ist es auch besser, etwas anderes zu versuchen. Zum Beispiel: Man sucht nach einer anderen Lösung. Zum Beispiel: Man macht etwas anderes. Das ist auch gut. Aber es kann Probleme machen.\n\nManchmal ist es sogar besser, etwas anderes zu lernen. Zum Beispiel: Man lernt etwas Neues. Zum Beispiel: Man lernt, wie man sich besser fühlt.\n\nManchmal ist es wichtig, dass man etwas anderes tut. Zum Beispiel: Man sucht eine andere Lösung. Zum Beispiel: Man macht etwas anderes. Zum Beispiel: Man lernt etwas anderes. Zum Beispiel: Man macht etwas anderes.\n\nManchmal ist es gut, mit einer Person zu arbeiten. Die Person kann Ihnen helfen. Die Person kann mit Ihnen über das Verhalten reden. Die Person kann Ihnen zeigen, wie Sie das Verhalten ändern können. Zum Beispiel: Man kann etwas anderes tun. Zum Beispiel: Man macht etwas anderes. Man kann das Verhalten stoppen. Zum Beispiel: Man macht etwas anderes.\n\nManchmal ist es noch besser, mit einer Person zu arbeiten, die in Dialektischer Verhaltenstherapie ausgebildet ist. Oder eine Person, die in Interpersoneller Neurowissenschaft ausgebildet ist. Diese Personen können Ihnen helfen. Sie können Ihnen zeigen, wie Sie Ihr Verhalten ändern können.\n\nManchmal ist es auch gut, mit einer Person zusammenzuarbeiten. Die Person kann Ihnen helfen, das Verhalten zu ändern. Zum Beispiel: Man macht etwas anderes. Die Person hilft Ihnen. Die Person redet mit Ihnen. Die Person zeigt Ihnen, wie Sie das Verhalten stoppen können. Zum Beispiel: Man macht etwas anderes.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": true,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 15.8,
+   "completion_tokens": 516,
+   "prompt_tokens": 1638
+  }
+ },
+ "190103": {
+  "final": "Du kannst die Kiste im Waschraum nutzen. Dann wird es für dich schwerer, die Kiste zu öffnen. Dann wird es für dich noch schwerer, die Kiste zu öffnen. So wird es für dich schwerer, die schlechten Ergebnisse zu sehen.\n\nDu kannst neue Wege finden, um dich zu beruhigen. Zum Beispiel: - Du beruhigst dich selbst. - Du lenkst dich ab.\n\nSo kannst du die schlechten Ergebnisse weniger schlimm machen.\n\nProbier das aus. Sieh, ob es hilft.",
+  "first_draft": "Du kannst die Kiste im Waschraum nutzen. Dann wird es für dich schwerer, die Kiste zu öffnen. Dann wird es für dich noch schwerer, die Kiste zu öffnen. So wird es für dich schwerer, die schlechten Ergebnisse zu sehen.\n\nDu kannst neue Wege finden, um dich zu beruhigen. Zum Beispiel: - Du beruhigst dich selbst. - Du lenkst dich ab.\n\nSo kannst du die schlechten Ergebnisse weniger schlimm machen.\n\nProbier das aus. Sieh, ob es hilft.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 3.9,
+   "completion_tokens": 114,
+   "prompt_tokens": 1431
+  }
+ },
+ "185381": {
+  "final": "Es ist oft, dass man Zweifel an sich hat. Das ist besonders, wenn man traurig ist. Aber: Wenn man sich traut, neue Dinge auszuprobieren, kann das helfen. Man wächst dann weiter.\n\nMan kann kleine Ziele setzen. Dann wird es leichter. Man kann sich schrittweise anspruchsvolle Aufgaben stellen. Das hilft.\n\nEs ist auch gut, sich mit Menschen zu umgeben, die dir helfen. Die Menschen sollen dich bestärken und unterstützen.\n\nGibt es eine bestimmte Situation oder ein Ereignis, das diese Gefühle ausgelöst hat?",
+  "first_draft": "Es ist oft, dass man Zweifel an sich hat. Das ist besonders, wenn man traurig ist. Aber: Wenn man sich traut, neue Dinge auszuprobieren, kann das helfen. Man wächst dann weiter.\n\nMan kann kleine Ziele setzen. Dann wird es leichter. Man kann sich schrittweise anspruchsvolle Aufgaben stellen. Das hilft.\n\nEs ist auch gut, sich mit Menschen zu umgeben, die dir helfen. Die Menschen sollen dich bestärken und unterstützen.\n\nGibt es eine bestimmte Situation oder ein Ereignis, das diese Gefühle ausgelöst hat?",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 4.2,
+   "completion_tokens": 122,
+   "prompt_tokens": 1440
+  }
+ },
+ "15030": {
+  "final": "Kannst du dir eine Pause gönnen? Nimmst du dir Zeit, um über deine Sexualität nachzudenken? Über das, ob du schwul bist oder nicht.\n\nWie eine Person ihre Sexualität akzeptiert, hängt von vielen Dingen ab. Zum Beispiel von der Kultur deiner Familie. Deinen Überzeugungen, ob schwule Menschen akzeptiert werden. Und von deiner eigenen Einstellung dazu.\n\nDu kannst das allein machen. Oder du schaust dir in Online-Blogs und -Websites nach Infos. Oder du redest mit anderen Menschen live.\n\nJe mehr du dich selbst findest, desto besser findest du deine eigene Wahrheit. Dann hast du mehr Chancen, sie zu finden.",
+  "first_draft": "Kannst du dir eine Pause gönnen? Nimmst du dir Zeit, um über deine Sexualität nachzudenken? Über das, ob du schwul bist oder nicht.\n\nWie eine Person ihre Sexualität akzeptiert, hängt von vielen Dingen ab. Zum Beispiel von der Kultur deiner Familie. Deinen Überzeugungen, ob schwule Menschen akzeptiert werden. Und von deiner eigenen Einstellung dazu.\n\nDu kannst das allein machen. Oder du schaust dir in Online-Blogs und -Websites nach Infos. Oder du redest mit anderen Menschen live.\n\nJe mehr du dich selbst findest, desto besser findest du deine eigene Wahrheit. Dann hast du mehr Chancen, sie zu finden.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 5.2,
+   "completion_tokens": 150,
+   "prompt_tokens": 1466
+  }
+ },
+ "15166": {
+  "final": "Es klingt so: Du möchtest andere Menschen gerne nah halten. Aber du kannst dich nicht trauen, anderen zu vertrauen.\n\nManchmal haben wir Angst: Was passiert, wenn wir uns öffnen? Oder wenn wir unsere Grenzen aufgeben?\n\nDiese Ängste kommen vielleicht von Erfahrungen in früheren Beziehungen. Dort haben wir uns verletzt. Oder wir waren enttäuscht.\n\nEin Therapeut kann dir helfen: Du findest heraus, warum du dich so fühlst. Du lernst, wie du Menschen nah bekommst. Und wie du ehrliche Beziehungen baust.",
+  "first_draft": "Es klingt so: Du möchtest andere Menschen gerne nah halten. Aber du kannst dich nicht trauen, anderen zu vertrauen.\n\nManchmal haben wir Angst: Was passiert, wenn wir uns öffnen? Oder wenn wir unsere Grenzen aufgeben?\n\nDiese Ängste kommen vielleicht von Erfahrungen in früheren Beziehungen. Dort haben wir uns verletzt. Oder wir waren enttäuscht.\n\nEin Therapeut kann dir helfen: Du findest heraus, warum du dich so fühlst. Du lernst, wie du Menschen nah bekommst. Und wie du ehrliche Beziehungen baust.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 4.3,
+   "completion_tokens": 120,
+   "prompt_tokens": 1464
+  }
+ },
+ "190365": {
+  "final": "Es ist wichtig, dass du diese Gefühle siehst. Und dass du an der Vergebung arbeitest. So kannst du nicht mehr nur Opfer sein.\n\nVergeben bedeutet: Du denkst nicht mehr an das, was passiert ist. Du denkst nicht mehr an die körperliche Reaktion.\n\nWas passiert ist, ist wirklich passiert. Jetzt geht es darum: Du denkst nicht mehr an die Erinnerung. Du willst dich nicht mehr ärgern. Du willst dich nicht mehr auf die Erinnerung konzentrieren.\n\nIch verstehe, dass das schwer ist. Es braucht Zeit. Aber denk an die Sichtweise von deinem Vater. Warum er eine Affäre hatte? Warum er dir von einer Affäre erzählt hat?\n\nDas kann dir helfen. Du kannst an der Vergebung arbeiten. Du kannst langsam die Spannung und Erregung loswerden.",
+  "first_draft": "Es ist wichtig, dass du diese Gefühle siehst. Und dass du an der Vergebung arbeitest. So kannst du nicht mehr nur Opfer sein.\n\nVergeben bedeutet: Du denkst nicht mehr an das, was passiert ist. Du denkst nicht mehr an die körperliche Reaktion.\n\nWas passiert ist, ist wirklich passiert. Jetzt geht es darum: Du denkst nicht mehr an die Erinnerung. Du willst dich nicht mehr ärgern. Du willst dich nicht mehr auf die Erinnerung konzentrieren.\n\nIch verstehe, dass das schwer ist. Es braucht Zeit. Aber denk an die Sichtweise von deinem Vater. Warum er eine Affäre hatte? Warum er dir von einer Affäre erzählt hat?\n\nDas kann dir helfen. Du kannst an der Vergebung arbeiten. Du kannst langsam die Spannung und Erregung loswerden.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 5.9,
+   "completion_tokens": 170,
+   "prompt_tokens": 1495
+  }
+ },
+ "179091": {
+  "final": "Es ist klar, dass Sie sich Sorgen um Ihre Tochter machen. Besonders, weil sie in der Schule etwas gesagt hat, das sehr ernst war.\n\nManche Teenager sagen manchmal Dinge, die sie wütend machen. Aber das ist nicht immer so. Manche Teenager sagen einfach Dinge, die sie traurig machen.\n\nIch rate Ihnen: Holen Sie sich Hilfe von Fachleuten. Die Fachleute können prüfen, wie es bei Ihrer Tochter ist. Dann können Sie überlegen, was Sie tun können. So können Sie sicherstellen, dass Ihre Tochter sicher ist.",
+  "first_draft": "Es ist klar, dass Sie sich Sorgen um Ihre Tochter machen. Besonders, weil sie in der Schule etwas gesagt hat, das sehr ernst war.\n\nManche Teenager sagen manchmal Dinge, die sie wütend machen. Aber das ist nicht immer so. Manche Teenager sagen einfach Dinge, die sie traurig machen.\n\nIch rate Ihnen: Holen Sie sich Hilfe von Fachleuten. Die Fachleute können prüfen, wie es bei Ihrer Tochter ist. Dann können Sie überlegen, was Sie tun können. So können Sie sicherstellen, dass Ihre Tochter sicher ist.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 4.0,
+   "completion_tokens": 120,
+   "prompt_tokens": 1412
+  }
+ },
+ "185847": {
+  "final": "Es ist normal: Man will alles perfekt machen. Aber beim Schwimmen ist es der Körper, der es schafft.\n\nDu kannst das Schwimmen als eine Fähigkeit sehen. Du kannst deinem Körper vertrauen. Du musst nicht perfekt sein.\n\nDas gilt auch für andere Dinge im Leben. Zum Beispiel für Gespräche mit anderen Menschen. Wenn du dich festgefährst oder ängstlich fühlst.\n\nSei freundlich zu dir selbst. Denk nicht nur an Perfektion. Denk an den Weg. Nicht an das Ergebnis.",
+  "first_draft": "Es ist normal: Man will alles perfekt machen. Aber beim Schwimmen ist es der Körper, der es schafft.\n\nDu kannst das Schwimmen als eine Fähigkeit sehen. Du kannst deinem Körper vertrauen. Du musst nicht perfekt sein.\n\nDas gilt auch für andere Dinge im Leben. Zum Beispiel für Gespräche mit anderen Menschen. Wenn du dich festgefährst oder ängstlich fühlst.\n\nSei freundlich zu dir selbst. Denk nicht nur an Perfektion. Denk an den Weg. Nicht an das Ergebnis.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 4.0,
+   "completion_tokens": 113,
+   "prompt_tokens": 1448
+  }
+ },
+ "14308": {
+  "final": "Das Beenden einer missbräuchlichen Beziehung ist oft schwer. Besonders, wenn Sie anfangs sehr eng verbunden waren. Und ohne dass es Missbrauch gab.\n\nWenn der Missbrauch Worte oder Gedanken gesagt hat, dann haben Sie vielleicht ein schlechtes Selbstbild. Sie wissen vielleicht nicht, ob es wahr ist. Aber Sie fühlen sich oft wahr.\n\nDieses schlechte Selbstbild und die Angst, wieder missbraucht zu werden, können Schutzmechanismen in Ihnen auslösen. Diese Schutzmechanismen waren früher nötig. Jetzt sind sie vielleicht wieder nötig.\n\nSie wissen vielleicht nicht, was passiert ist. Aber Sie fühlen sich oft so, als wäre es passiert. Aber es ist nicht passiert.\n\nSie haben vielleicht das Gefühl, keine Kontrolle zu haben. Das ist nicht Ihre Absicht. Aber das passiert, weil etwas Schlimmes passiert ist.\n\nSie können Ihre Beziehung schützen. Sie können über Fehler in Ihren Gedanken und Gefühlen nachdenken. Sie können mit den Erinnerungen an den Missbrauch anfangen.\n\nOft hilft mir EMDR. Damit können Sie die starken Gefühle von den Erinnerungen verringern. Sie können Trigger finden. Sie können die Erinnerungen loswerden. So können Sie wieder gesund werden.\n\nIch rate Ihnen: Reden Sie mit Ihrem jetzigen Partner über Ihre schlechten Erlebnisse in der Vergangenheit. Sagen Sie ihm, dass Sie eine Beratung machen wollen. Sagen Sie ihm, dass Sie einen starken Wunsch haben, dass Ihre Beziehung gesund ist.\n\nMit einem guten Netzwerk ist Heilung gut möglich.",
+  "first_draft": "Das Beenden einer missbräuchlichen Beziehung ist oft schwer. Besonders, wenn Sie anfangs sehr eng verbunden waren. Und ohne dass es Missbrauch gab.\n\nWenn der Missbrauch Worte oder Gedanken gesagt hat, dann haben Sie vielleicht ein schlechtes Selbstbild. Sie wissen vielleicht nicht, ob es wahr ist. Aber Sie fühlen sich oft wahr.\n\nDieses schlechte Selbstbild und die Angst, wieder missbraucht zu werden, können Schutzmechanismen in Ihnen auslösen. Diese Schutzmechanismen waren früher nötig. Jetzt sind sie vielleicht wieder nötig.\n\nSie wissen vielleicht nicht, was passiert ist. Aber Sie fühlen sich oft so, als wäre es passiert. Aber es ist nicht passiert.\n\nSie haben vielleicht das Gefühl, keine Kontrolle zu haben. Das ist nicht Ihre Absicht. Aber das passiert, weil etwas Schlimmes passiert ist.\n\nSie können Ihre Beziehung schützen. Sie können über Fehler in Ihren Gedanken und Gefühlen nachdenken. Sie können mit den Erinnerungen an den Missbrauch anfangen.\n\nOft hilft mir EMDR. Damit können Sie die starken Gefühle von den Erinnerungen verringern. Sie können Trigger finden. Sie können die Erinnerungen loswerden. So können Sie wieder gesund werden.\n\nIch rate Ihnen: Reden Sie mit Ihrem jetzigen Partner über Ihre schlechten Erlebnisse in der Vergangenheit. Sagen Sie ihm, dass Sie eine Beratung machen wollen. Sagen Sie ihm, dass Sie einen starken Wunsch haben, dass Ihre Beziehung gesund ist.\n\nMit einem guten Netzwerk ist Heilung gut möglich.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 12.4,
+   "completion_tokens": 322,
+   "prompt_tokens": 1821
+  }
+ },
+ "190145": {
+  "final": "Ich verstehe: Es ist schwer, Stress und Angst zu haben.\n\nEs ist wichtig: Sie lernen, Stress und Angst zu bewältigen. Das können Sie tun: - Sie üben Entspannung. - Sie machen Meditation. - Sie üben progressive Muskelentspannung. - Sie teilen Aufgaben in kleine Schritte. - Sie machen Pausen regelmäßig.\n\nSie können auch: - Sie bewegen sich regelmäßig. - Sie essen gesund. - Sie schlafen gut. - Sie haben feste Zeiten für Schlaf.\n\nWenn es immer noch schwer ist: Sie können zu einer Beratung gehen. Dort kann Ihnen ein Fachmann helfen.\n\nGibt es Situationen, die Ihnen Angst machen?",
+  "first_draft": "Ich verstehe: Es ist schwer, Stress und Angst zu haben.\n\nEs ist wichtig: Sie lernen, Stress und Angst zu bewältigen. Das können Sie tun: - Sie üben Entspannung. - Sie machen Meditation. - Sie üben progressive Muskelentspannung. - Sie teilen Aufgaben in kleine Schritte. - Sie machen Pausen regelmäßig.\n\nSie können auch: - Sie bewegen sich regelmäßig. - Sie essen gesund. - Sie schlafen gut. - Sie haben feste Zeiten für Schlaf.\n\nWenn es immer noch schwer ist: Sie können zu einer Beratung gehen. Dort kann Ihnen ein Fachmann helfen.\n\nGibt es Situationen, die Ihnen Angst machen?",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [],
+  "degen_fallback": false,
+  "cot_leak": false,
+  "quant": "Q4_K_M",
+  "gen_stats": {
+   "wall_s": 4.9,
+   "completion_tokens": 145,
+   "prompt_tokens": 1455
+  }
+ }
+}

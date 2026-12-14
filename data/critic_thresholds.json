@@ -1,0 +1,19 @@
+{
+ "max_complexity": 0.97,
+ "max_wiener_sachtextformel": 5.04,
+ "max_avg_sentence_length": 8.62,
+ "_stats": {
+  "n_gut_features": 97,
+  "complexity": {
+   "median": 0.94,
+   "p75": 0.96
+  },
+  "ws": {
+   "median": 2.53
+  },
+  "sent_len": {
+   "median": 6.4
+  }
+ },
+ "min_faithfulness": 0.43
+}

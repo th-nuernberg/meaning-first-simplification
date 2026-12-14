@@ -1,0 +1,1502 @@
+{
+ "13734": {
+  "final": "Wenn die Beschwerden sehr stark sind, können Sie vielleicht eine Behandlung machen. PTBS, Angst und Depressionen werden oft besser, wenn ein ausgebildeter Therapeut die Behandlung macht.\n\nOft helfen diese Behandlungen bei PTBS: - kognitive Verarbeitungstherapie - EMDR\n\nDie kognitive Verarbeitungstherapie hat einen Vorteil: Sie dauert nicht lange. Meistens sind es nur 17 Termine.",
+  "final_round": 0,
+  "first_draft": "Wenn die Beschwerden sehr stark sind,\nkönnen Sie vielleicht eine Behandlung machen.\nPTBS, Angst und Depressionen werden oft besser,\nwenn ein ausgebildeter Therapeut die Behandlung macht.\n\nOft helfen diese Behandlungen bei PTBS:\n- kognitive Verarbeitungstherapie\n- EMDR\n\nDie kognitive Verarbeitungstherapie hat einen Vorteil:\nSie dauert nicht lange.\nMeistens sind es nur 17 Termine.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Wenn die Beschwerden sehr stark sind,\nkönnen Sie vielleicht eine Behandlung machen.\nPTBS, Angst und Depressionen werden oft besser,\nwenn ein ausgebildeter Therapeut die Behandlung macht.\n\nOft helfen diese Behandlungen bei PTBS:\n- kognitive Verarbeitungstherapie\n- EMDR\n\nDie kognitive Verarbeitungstherapie hat einen Vorteil:\nSie dauert nicht lange.\nMeistens sind es nur 17 Termine.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "13562": {
+  "final": "Rückenschmerzen kommen oft von wenigen Stellen: - unterer Rücken - Knochensporne - versteifte Bandscheiben - Bandscheibenvorfälle\n\nDiese Probleme entstehen durch schwaches Bindegewebe. Oder durch Kalzium-Ablagerungen. Kalzium lagert sich ab, wenn der Körper zu sauer ist.\n\nDie Traurigkeit geht weg, wenn die Schmerzen weniger werden. Medikamente aus der Apotheke helfen nur kurz. Sie machen die Schmerzen auf Dauer schlimmer. Sie lösen das Problem nicht.\n\nÄrzte aus der Schulmedizin unterdrücken die Schmerzen. Naturheilkundler wollen die Schmerzen heilen.",
+  "final_round": 0,
+  "first_draft": "Rückenschmerzen kommen oft von wenigen Stellen:\n- unterer Rücken\n- Knochensporne\n- versteifte Bandscheiben\n- Bandscheibenvorfälle\n\nDiese Probleme entstehen durch schwaches Bindegewebe.\nOder durch Kalzium-Ablagerungen.\nKalzium lagert sich ab, wenn der Körper zu sauer ist.\n\nDie Traurigkeit geht weg, wenn die Schmerzen weniger werden.\nMedikamente aus der Apotheke helfen nur kurz.\nSie machen die Schmerzen auf Dauer schlimmer.\nSie lösen das Problem nicht.\n\nÄrzte aus der Schulmedizin unterdrücken die Schmerzen.\nNaturheilkundler wollen die Schmerzen heilen.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Rückenschmerzen kommen oft von wenigen Stellen:\n- unterer Rücken\n- Knochensporne\n- versteifte Bandscheiben\n- Bandscheibenvorfälle\n\nDiese Probleme entstehen durch schwaches Bindegewebe.\nOder durch Kalzium-Ablagerungen.\nKalzium lagert sich ab, wenn der Körper zu sauer ist.\n\nDie Traurigkeit geht weg, wenn die Schmerzen weniger werden.\nMedikamente aus der Apotheke helfen nur kurz.\nSie machen die Schmerzen auf Dauer schlimmer.\nSie lösen das Problem nicht.\n\nÄrzte aus der Schulmedizin unterdrücken die Schmerzen.\nNaturheilkundler wollen die Schmerzen heilen.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "14004": {
+  "final": "Ihre Tochter könnte ein Lernproblem haben. Das kommt auf ihr Alter an.\n\nIch rate Ihnen: Gehen Sie zum Schulberater. Beantragen Sie eine Beurteilung.\n\nNach der Beurteilung gibt es vielleicht Empfehlungen. Zum Beispiel: - Ergotherapie - eine Lesebrille - Hilfe im Unterricht\n\nDiese Hilfen werden nach Abschnitt 504 umgesetzt.\n\nFragen Sie sich: Betrifft das Problem nur die Schule? Oder auch andere Bereiche?\n\nBeobachten Sie Ihre Tochter: - Wie verhält sie sich? - Wie fühlt sie sich? Erzählen Sie dem Schulberater davon.\n\nMeine Tochter ist in der Grundschule. Sie kann nicht in der Linie malen. Beim Schreiben vermischt sie Wörter. Außer, wenn große Abstände da sind. Oder sie überspringt Zeilen.\n\nHat meine Tochter eine psychische Störung?",
+  "final_round": 0,
+  "first_draft": "Ihre Tochter könnte ein Lernproblem haben.\nDas kommt auf ihr Alter an.\n\nIch rate Ihnen:\nGehen Sie zum Schulberater.\nBeantragen Sie eine Beurteilung.\n\nNach der Beurteilung gibt es vielleicht Empfehlungen.\nZum Beispiel:\n- Ergotherapie\n- eine Lesebrille\n- Hilfe im Unterricht\n\nDiese Hilfen werden nach Abschnitt 504 umgesetzt.\n\nFragen Sie sich:\nBetrifft das Problem nur die Schule?\nOder auch andere Bereiche?\n\nBeobachten Sie Ihre Tochter:\n- Wie verhält sie sich?\n- Wie fühlt sie sich?\nErzählen Sie dem Schulberater davon.\n\nMeine Tochter ist in der Grundschule.\nSie kann nicht in der Linie malen.\nBeim Schreiben vermischt sie Wörter.\nAußer, wenn große Abstände da sind.\nOder sie überspringt Zeilen.\n\nHat meine Tochter eine psychische Störung?",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Ihre Tochter könnte ein Lernproblem haben.\nDas kommt auf ihr Alter an.\n\nIch rate Ihnen:\nGehen Sie zum Schulberater.\nBeantragen Sie eine Beurteilung.\n\nNach der Beurteilung gibt es vielleicht Empfehlungen.\nZum Beispiel:\n- Ergotherapie\n- eine Lesebrille\n- Hilfe im Unterricht\n\nDiese Hilfen werden nach Abschnitt 504 umgesetzt.\n\nFragen Sie sich:\nBetrifft das Problem nur die Schule?\nOder auch andere Bereiche?\n\nBeobachten Sie Ihre Tochter:\n- Wie verhält sie sich?\n- Wie fühlt sie sich?\nErzählen Sie dem Schulberater davon.\n\nMeine Tochter ist in der Grundschule.\nSie kann nicht in der Linie malen.\nBeim Schreiben vermischt sie Wörter.\nAußer, wenn große Abstände da sind.\nOder sie überspringt Zeilen.\n\nHat meine Tochter eine psychische Störung?",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "14006": {
+  "final": "Das ist ein wichtiges Problem. Man sollte das genau anschauen.\n\nEs ist gut, wenn Sie mit dem Kinderarzt von Ihrem Kind reden. Der Kinderarzt kennt die Entwicklung von Ihrem Kind am besten.\n\nKinder verhalten sich manchmal wie jüngere Kinder, wenn Dinge passieren, die sie nicht kontrollieren können. Das können einfache Dinge sein: - Ein Haustier stirbt. - Die Familie zieht um. - Jemand aus der Familie stirbt.\n\nDas können aber auch schwere Dinge sein: - Jemand tut dem Kind weh. - Andere schlimme Dinge.\n\nHaben Sie noch nicht mit der Schule geredet? Dann können Sie dort anfangen.",
+  "final_round": 0,
+  "first_draft": "Das ist ein wichtiges Problem.\nMan sollte das genau anschauen.\n\nEs ist gut,\nwenn Sie mit dem Kinderarzt von Ihrem Kind reden.\nDer Kinderarzt kennt die Entwicklung von Ihrem Kind am besten.\n\nKinder verhalten sich manchmal wie jüngere Kinder,\nwenn Dinge passieren,\ndie sie nicht kontrollieren können.\nDas können einfache Dinge sein:\n- Ein Haustier stirbt.\n- Die Familie zieht um.\n- Jemand aus der Familie stirbt.\n\nDas können aber auch schwere Dinge sein:\n- Jemand tut dem Kind weh.\n- Andere schlimme Dinge.\n\nHaben Sie noch nicht mit der Schule geredet?\nDann können Sie dort anfangen.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Das ist ein wichtiges Problem.\nMan sollte das genau anschauen.\n\nEs ist gut,\nwenn Sie mit dem Kinderarzt von Ihrem Kind reden.\nDer Kinderarzt kennt die Entwicklung von Ihrem Kind am besten.\n\nKinder verhalten sich manchmal wie jüngere Kinder,\nwenn Dinge passieren,\ndie sie nicht kontrollieren können.\nDas können einfache Dinge sein:\n- Ein Haustier stirbt.\n- Die Familie zieht um.\n- Jemand aus der Familie stirbt.\n\nDas können aber auch schwere Dinge sein:\n- Jemand tut dem Kind weh.\n- Andere schlimme Dinge.\n\nHaben Sie noch nicht mit der Schule geredet?\nDann können Sie dort anfangen.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "14120": {
+  "final": "Du kannst an einem Bewegungskurs teilnehmen. Zum Beispiel an Pilates, Yoga, Aerobic, Gewichtheben oder Tanz. In dem Kurs trägst du oft enge Kleidung. Die Kleidung zeigt mehr von deinem Körper als normale Kleidung.\n\nIm Kurs bist du eine Schülerin wie alle anderen. Die Lehrkraft schaut nicht auf dein Gewicht. Sie behandelt dich wie alle anderen auch.\n\nDas kann dir helfen. Du lernst, dich selbst so zu mögen, wie die Lehrkraft dich mag.",
+  "final_round": 0,
+  "first_draft": "Du kannst an einem Bewegungskurs teilnehmen.\nZum Beispiel an Pilates, Yoga, Aerobic, Gewichtheben oder Tanz.\nIn dem Kurs trägst du oft enge Kleidung.\nDie Kleidung zeigt mehr von deinem Körper als normale Kleidung.\n\nIm Kurs bist du eine Schülerin wie alle anderen.\nDie Lehrkraft schaut nicht auf dein Gewicht.\nSie behandelt dich wie alle anderen auch.\n\nDas kann dir helfen.\nDu lernst, dich selbst so zu mögen, wie die Lehrkraft dich mag.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Du kannst an einem Bewegungskurs teilnehmen.\nZum Beispiel an Pilates, Yoga, Aerobic, Gewichtheben oder Tanz.\nIn dem Kurs trägst du oft enge Kleidung.\nDie Kleidung zeigt mehr von deinem Körper als normale Kleidung.\n\nIm Kurs bist du eine Schülerin wie alle anderen.\nDie Lehrkraft schaut nicht auf dein Gewicht.\nSie behandelt dich wie alle anderen auch.\n\nDas kann dir helfen.\nDu lernst, dich selbst so zu mögen, wie die Lehrkraft dich mag.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "13868": {
+  "final": "Ihre Situation ist schwierig. Ich schaue mir zwei Dinge an. Diese Dinge können dazu führen, dass Sie sich bei anderen Menschen unwohl fühlen.\n\nDas erste ist: Ihr Sohn hat Autismus. Viele Eltern sind traurig und überfordert, wenn sie das hören. Es gibt viele verschiedene Behandlungen. Das ist oft schwer zu verstehen.\n\nEs kann helfen, wenn Sie in Ruhe nachdenken. Oder Sie gehen zu einer Therapie. Dort können Sie verarbeiten, wie die Diagnose Ihr Leben verändert hat.\n\nManche Eltern haben das Gefühl: Sie selbst gehen in der Diagnose verloren. Weil sie alles für ihr Kind tun. Andere Eltern haben Schuldgefühle. Wenn Sie solche Gefühle haben, können Sie mit einem Therapeuten darüber reden.\n\nEs gibt eine Liste von Selbsthilfegruppen. Die finden Sie auf der Internetseite: www.autismspeaks.org. Dort können Sie andere Eltern kennenlernen, die auch ein Kind mit Autismus haben.\n\nDas zweite ist: Sie waren in einer Beziehung, in der Sie misshandelt wurden. Das war ein schlimmes Erlebnis. Es kann sein, dass Sie deshalb anderen Menschen nicht vertrauen. Und dass Sie Angst vor Nähe haben.\n\nEin Therapeut kann Ihnen helfen. Dann wird es leichter, das Schlimme zu verarbeiten. Und Sie können wieder bessere Beziehungen haben.",
+  "final_round": 0,
+  "first_draft": "Ihre Situation ist schwierig.\nIch schaue mir zwei Dinge an.\nDiese Dinge können dazu führen,\ndass Sie sich bei anderen Menschen unwohl fühlen.\n\nDas erste ist:\nIhr Sohn hat Autismus.\nViele Eltern sind traurig und überfordert,\nwenn sie das hören.\nEs gibt viele verschiedene Behandlungen.\nDas ist oft schwer zu verstehen.\n\nEs kann helfen,\nwenn Sie in Ruhe nachdenken.\nOder Sie gehen zu einer Therapie.\nDort können Sie verarbeiten,\nwie die Diagnose Ihr Leben verändert hat.\n\nManche Eltern haben das Gefühl:\nSie selbst gehen in der Diagnose verloren.\nWeil sie alles für ihr Kind tun.\nAndere Eltern haben Schuldgefühle.\nWenn Sie solche Gefühle haben,\nkönnen Sie mit einem Therapeuten darüber reden.\n\nEs gibt eine Liste von Selbsthilfegruppen.\nDie finden Sie auf der Internetseite: www.autismspeaks.org.\nDort können Sie andere Eltern kennenlernen,\ndie auch ein Kind mit Autismus haben.\n\nDas zweite ist:\nSie waren in einer Beziehung,\nin der Sie misshandelt wurden.\nDas war ein schlimmes Erlebnis.\nEs kann sein,\ndass Sie deshalb anderen Menschen nicht vertrauen.\nUnd dass Sie Angst vor Nähe haben.\n\nEin Therapeut kann Ihnen helfen.\nDann wird es leichter,\ndas Schlimme zu verarbeiten.\nUnd Sie können wieder bessere Beziehungen haben.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Ihre Situation ist schwierig.\nIch schaue mir zwei Dinge an.\nDiese Dinge können dazu führen,\ndass Sie sich bei anderen Menschen unwohl fühlen.\n\nDas erste ist:\nIhr Sohn hat Autismus.\nViele Eltern sind traurig und überfordert,\nwenn sie das hören.\nEs gibt viele verschiedene Behandlungen.\nDas ist oft schwer zu verstehen.\n\nEs kann helfen,\nwenn Sie in Ruhe nachdenken.\nOder Sie gehen zu einer Therapie.\nDort können Sie verarbeiten,\nwie die Diagnose Ihr Leben verändert hat.\n\nManche Eltern haben das Gefühl:\nSie selbst gehen in der Diagnose verloren.\nWeil sie alles für ihr Kind tun.\nAndere Eltern haben Schuldgefühle.\nWenn Sie solche Gefühle haben,\nkönnen Sie mit einem Therapeuten darüber reden.\n\nEs gibt eine Liste von Selbsthilfegruppen.\nDie finden Sie auf der Internetseite: www.autismspeaks.org.\nDort können Sie andere Eltern kennenlernen,\ndie auch ein Kind mit Autismus haben.\n\nDas zweite ist:\nSie waren in einer Beziehung,\nin der Sie misshandelt wurden.\nDas war ein schlimmes Erlebnis.\nEs kann sein,\ndass Sie deshalb anderen Menschen nicht vertrauen.\nUnd dass Sie Angst vor Nähe haben.\n\nEin Therapeut kann Ihnen helfen.\nDann wird es leichter,\ndas Schlimme zu verarbeiten.\nUnd Sie können wieder bessere Beziehungen haben.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "14500": {
+  "final": "Wenn Sie in Ihrer Ehe oft Drohungen hören. Zum Beispiel: \"Ich schmeiße dich raus\" oder \"Ich will Scheidung\". Dann kann das Ihre Beziehung kaputt machen. Und es kann für Sie beide schlecht sein.\n\nWenn Sie Angst haben, dass ein anderer Mann Ihre Beziehung stört. Und wenn Sie Ihrer Frau nicht sagen können, was Sie stört oder was Sie fürchten. Dann ist es sehr schwer, eine gute und sichere Beziehung aufzubauen.\n\nAus Ihrer Frage sehe ich: In Ihrer Beziehung reden Sie nicht offen über Ihre Probleme. Sie vermeiden es, Ihre Gefühle zu zeigen.\n\nWenn Ihre Frau mitmacht, können Sie zu einer Eheberatung gehen. Dort hilft Ihnen jemand, dass es Ihnen beiden besser geht.\n\nWenn eine Eheberatung nicht geht, können Sie auch allein zu einem Therapeuten gehen.",
+  "final_round": 0,
+  "first_draft": "Wenn Sie in Ihrer Ehe oft Drohungen hören.\nZum Beispiel: \"Ich schmeiße dich raus\" oder \"Ich will Scheidung\".\nDann kann das Ihre Beziehung kaputt machen.\nUnd es kann für Sie beide schlecht sein.\n\nWenn Sie Angst haben,\ndass ein anderer Mann Ihre Beziehung stört.\nUnd wenn Sie Ihrer Frau nicht sagen können,\nwas Sie stört oder was Sie fürchten.\nDann ist es sehr schwer,\neine gute und sichere Beziehung aufzubauen.\n\nAus Ihrer Frage sehe ich:\nIn Ihrer Beziehung reden Sie nicht offen über Ihre Probleme.\nSie vermeiden es, Ihre Gefühle zu zeigen.\n\nWenn Ihre Frau mitmacht,\nkönnen Sie zu einer Eheberatung gehen.\nDort hilft Ihnen jemand,\ndass es Ihnen beiden besser geht.\n\nWenn eine Eheberatung nicht geht,\nkönnen Sie auch allein zu einem Therapeuten gehen.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Wenn Sie in Ihrer Ehe oft Drohungen hören.\nZum Beispiel: \"Ich schmeiße dich raus\" oder \"Ich will Scheidung\".\nDann kann das Ihre Beziehung kaputt machen.\nUnd es kann für Sie beide schlecht sein.\n\nWenn Sie Angst haben,\ndass ein anderer Mann Ihre Beziehung stört.\nUnd wenn Sie Ihrer Frau nicht sagen können,\nwas Sie stört oder was Sie fürchten.\nDann ist es sehr schwer,\neine gute und sichere Beziehung aufzubauen.\n\nAus Ihrer Frage sehe ich:\nIn Ihrer Beziehung reden Sie nicht offen über Ihre Probleme.\nSie vermeiden es, Ihre Gefühle zu zeigen.\n\nWenn Ihre Frau mitmacht,\nkönnen Sie zu einer Eheberatung gehen.\nDort hilft Ihnen jemand,\ndass es Ihnen beiden besser geht.\n\nWenn eine Eheberatung nicht geht,\nkönnen Sie auch allein zu einem Therapeuten gehen.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "14740": {
+  "final": "Wenn jemand einem anderen vergibt, fühlt er sich mit sich selbst gut. Er versteht, was schiefgegangen ist. Er weiß, wer was falsch gemacht hat. Er kennt seine eigenen Gefühle: Schmerz, Bedauern, Wut, Trauer.\n\nDiese Schritte helfen. Dann geht vielleicht eine neue Tür auf. Man findet neue Wege in der Beziehung. Oder man sieht: Es geht nicht weiter, weil einer von beiden sich falsch verhält.\n\nSie sind mit dem Prozess noch nicht fertig. Aber ich finde gut, dass Sie ehrlich zu sich selbst sind. Sie sind auf dem richtigen Weg. Sie werden sich erst befreit fühlen, wenn Sie eine Lösung haben. Nicht vorher.\n\nManchmal ist es frustrierend, dass man Zeit braucht. Man muss alle Details genau anschauen. Aber bleiben Sie dran. Es ist gut, wenn Sie Ihr eigenes Leben verstehen. Es lohnt sich!",
+  "final_round": 0,
+  "first_draft": "Wenn jemand einem anderen vergibt,\nfühlt er sich mit sich selbst gut.\nEr versteht,\nwas schiefgegangen ist.\nEr weiß,\nwer was falsch gemacht hat.\nEr kennt seine eigenen Gefühle:\nSchmerz,\nBedauern,\nWut,\nTrauer.\n\nDiese Schritte helfen.\nDann geht vielleicht eine neue Tür auf.\nMan findet neue Wege in der Beziehung.\nOder man sieht:\nEs geht nicht weiter,\nweil einer von beiden sich falsch verhält.\n\nSie sind mit dem Prozess noch nicht fertig.\nAber ich finde gut,\ndass Sie ehrlich zu sich selbst sind.\nSie sind auf dem richtigen Weg.\nSie werden sich erst befreit fühlen,\nwenn Sie eine Lösung haben.\nNicht vorher.\n\nManchmal ist es frustrierend,\ndass man Zeit braucht.\nMan muss alle Details genau anschauen.\nAber bleiben Sie dran.\nEs ist gut,\nwenn Sie Ihr eigenes Leben verstehen.\nEs lohnt sich!",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Wenn jemand einem anderen vergibt,\nfühlt er sich mit sich selbst gut.\nEr versteht,\nwas schiefgegangen ist.\nEr weiß,\nwer was falsch gemacht hat.\nEr kennt seine eigenen Gefühle:\nSchmerz,\nBedauern,\nWut,\nTrauer.\n\nDiese Schritte helfen.\nDann geht vielleicht eine neue Tür auf.\nMan findet neue Wege in der Beziehung.\nOder man sieht:\nEs geht nicht weiter,\nweil einer von beiden sich falsch verhält.\n\nSie sind mit dem Prozess noch nicht fertig.\nAber ich finde gut,\ndass Sie ehrlich zu sich selbst sind.\nSie sind auf dem richtigen Weg.\nSie werden sich erst befreit fühlen,\nwenn Sie eine Lösung haben.\nNicht vorher.\n\nManchmal ist es frustrierend,\ndass man Zeit braucht.\nMan muss alle Details genau anschauen.\nAber bleiben Sie dran.\nEs ist gut,\nwenn Sie Ihr eigenes Leben verstehen.\nEs lohnt sich!",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "14468": {
+  "final": "Es gibt einen Unterschied zwischen dem, was du willst, dem, was du brauchst und dem, was du hast.\n\nEs ist gut, wenn du deine Wünsche und Bedürfnisse kennst. Und wenn du sie deinem Freund sagst. Das hilft, wenn ihr euch nicht einig seid.\n\nOft reden Paare nur über Probleme und schlechte Dinge. Dann ist es schwer, eine gute Lösung zu finden.\n\nIhr könnt zu einer Paarberatung gehen. Dort lernt ihr, wie man gut redet. Und ihr bekommt Hilfe, um eine Lösung zu finden.\n\nMein Freund will keine Kompromisse mit mir machen. In letzter Zeit hatten wir oft Streit. Wir wollen verschiedene Dinge.\n\nIch tue viel für ihn. Ich kümmere mich um ihn und beschütze ihn. Aber am Ende vertraut er mir nicht.\n\nWir haben gemerkt: Wenn ich etwas will und er es nicht will, suchen wir keinen Mittelweg. Er will nicht verhandeln.\n\nIch weiß nicht, was ich tun soll. Er vertraut mir nicht so sehr, wie ich es mir wünsche. Manchmal spüre ich, dass er wütend auf mich ist. Das macht mich traurig.\n\nEs gibt einen großen Unterschied zwischen dem, was man will, dem, was man braucht und dem, was man hat. Es ist gut, wenn man seine Wünsche und Bedürfnisse in der Beziehung kennt und sagt. Dann hilft das, wenn man verhandeln muss.\n\nOft reden Paare nur über Probleme und schlechte Dinge, wenn sie verhandeln. Dann können sie nicht klar über das aktuelle Problem reden. Und sie finden keine gute Lösung.\n\nIhr könnt eine Paarberatung nutzen. Dort lernt ihr, wie man gut redet. Und ihr bekommt Hilfe. So findet ihr eine Lösung für euer Problem.",
+  "final_round": 0,
+  "first_draft": "Es gibt einen Unterschied zwischen dem, was du willst, dem, was du brauchst und dem, was du hast.\n\nEs ist gut, wenn du deine Wünsche und Bedürfnisse kennst.\nUnd wenn du sie deinem Freund sagst.\nDas hilft, wenn ihr euch nicht einig seid.\n\nOft reden Paare nur über Probleme und schlechte Dinge.\nDann ist es schwer, eine gute Lösung zu finden.\n\nIhr könnt zu einer Paarberatung gehen.\nDort lernt ihr, wie man gut redet.\nUnd ihr bekommt Hilfe, um eine Lösung zu finden.\n\nMein Freund will keine Kompromisse mit mir machen.\nIn letzter Zeit hatten wir oft Streit.\nWir wollen verschiedene Dinge.\n\nIch tue viel für ihn.\nIch kümmere mich um ihn und beschütze ihn.\nAber am Ende vertraut er mir nicht.\n\nWir haben gemerkt:\nWenn ich etwas will und er es nicht will,\nsuchen wir keinen Mittelweg.\nEr will nicht verhandeln.\n\nIch weiß nicht, was ich tun soll.\nEr vertraut mir nicht so sehr, wie ich es mir wünsche.\nManchmal spüre ich, dass er wütend auf mich ist.\nDas macht mich traurig.\n\nEs gibt einen großen Unterschied zwischen dem, was man will, dem, was man braucht und dem, was man hat.\nEs ist gut, wenn man seine Wünsche und Bedürfnisse in der Beziehung kennt und sagt.\nDann hilft das, wenn man verhandeln muss.\n\nOft reden Paare nur über Probleme und schlechte Dinge, wenn sie verhandeln.\nDann können sie nicht klar über das aktuelle Problem reden.\nUnd sie finden keine gute Lösung.\n\nIhr könnt eine Paarberatung nutzen.\nDort lernt ihr, wie man gut redet.\nUnd ihr bekommt Hilfe.\nSo findet ihr eine Lösung für euer Problem.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es gibt einen Unterschied zwischen dem, was du willst, dem, was du brauchst und dem, was du hast.\n\nEs ist gut, wenn du deine Wünsche und Bedürfnisse kennst.\nUnd wenn du sie deinem Freund sagst.\nDas hilft, wenn ihr euch nicht einig seid.\n\nOft reden Paare nur über Probleme und schlechte Dinge.\nDann ist es schwer, eine gute Lösung zu finden.\n\nIhr könnt zu einer Paarberatung gehen.\nDort lernt ihr, wie man gut redet.\nUnd ihr bekommt Hilfe, um eine Lösung zu finden.\n\nMein Freund will keine Kompromisse mit mir machen.\nIn letzter Zeit hatten wir oft Streit.\nWir wollen verschiedene Dinge.\n\nIch tue viel für ihn.\nIch kümmere mich um ihn und beschütze ihn.\nAber am Ende vertraut er mir nicht.\n\nWir haben gemerkt:\nWenn ich etwas will und er es nicht will,\nsuchen wir keinen Mittelweg.\nEr will nicht verhandeln.\n\nIch weiß nicht, was ich tun soll.\nEr vertraut mir nicht so sehr, wie ich es mir wünsche.\nManchmal spüre ich, dass er wütend auf mich ist.\nDas macht mich traurig.\n\nEs gibt einen großen Unterschied zwischen dem, was man will, dem, was man braucht und dem, was man hat.\nEs ist gut, wenn man seine Wünsche und Bedürfnisse in der Beziehung kennt und sagt.\nDann hilft das, wenn man verhandeln muss.\n\nOft reden Paare nur über Probleme und schlechte Dinge, wenn sie verhandeln.\nDann können sie nicht klar über das aktuelle Problem reden.\nUnd sie finden keine gute Lösung.\n\nIhr könnt eine Paarberatung nutzen.\nDort lernt ihr, wie man gut redet.\nUnd ihr bekommt Hilfe.\nSo findet ihr eine Lösung für euer Problem.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "14834": {
+  "final": "Beide Möglichkeiten sind gut.\n\nEine Einzeltherapie hilft Ihnen: - Sie lernen, mit Stimmungsschwankungen umzugehen. - Sie können über Ihre negativen Gedanken reden. - Sie finden Wege, um Probleme im Alltag und in Beziehungen zu lösen.\n\nWenn Ihr Freund mitmachen will: - Sie können eine Paartherapie machen. - Dort finden Sie heraus, warum er gehen wollte. - Sie lernen, besser zu reden und Streit zu klären.\n\nIch bin Beraterin. Ich arbeite in Texas und Puerto Rico. Ich biete Therapie für Einzelne, Paare und Familien an. Sie können mich in Ost-Houston besuchen. Oder Sie machen eine Therapie am Telefon.\n\nRufen Sie mich an: 787-466-5478. Dann machen wir einen Termin.\n\n---\n\nSoll ich allein Hilfe suchen? Oder zusammen mit meinem Freund?\n\nMein Freund hat mich gerade verlassen. Er sagt, ich bin gemein. Er nennt mich schlimme Wörter. Ich weiß, ich bin bipolar. Manchmal bin ich egoistisch. Ich kann nicht anders.\n\nHeute hat er angerufen. Er sagt, er will nicht mehr getrennt sein. Ich war am Boden zerstört. Ich wollte die Trennung nie. Aber ich weiß, dass ich manchmal schrecklich bin. Ich kann es nicht ändern. Es fühlt sich an, als würde ich gegen mich selbst kämpfen. Was denken Sie?",
+  "final_round": 0,
+  "first_draft": "Beide Möglichkeiten sind gut.\n\nEine Einzeltherapie hilft Ihnen:\n- Sie lernen, mit Stimmungsschwankungen umzugehen.\n- Sie können über Ihre negativen Gedanken reden.\n- Sie finden Wege, um Probleme im Alltag und in Beziehungen zu lösen.\n\nWenn Ihr Freund mitmachen will:\n- Sie können eine Paartherapie machen.\n- Dort finden Sie heraus, warum er gehen wollte.\n- Sie lernen, besser zu reden und Streit zu klären.\n\nIch bin Beraterin.\nIch arbeite in Texas und Puerto Rico.\nIch biete Therapie für Einzelne, Paare und Familien an.\nSie können mich in Ost-Houston besuchen.\nOder Sie machen eine Therapie am Telefon.\n\nRufen Sie mich an: 787-466-5478.\nDann machen wir einen Termin.\n\n---\n\nSoll ich allein Hilfe suchen?\nOder zusammen mit meinem Freund?\n\nMein Freund hat mich gerade verlassen.\nEr sagt, ich bin gemein.\nEr nennt mich schlimme Wörter.\nIch weiß, ich bin bipolar.\nManchmal bin ich egoistisch.\nIch kann nicht anders.\n\nHeute hat er angerufen.\nEr sagt, er will nicht mehr getrennt sein.\nIch war am Boden zerstört.\nIch wollte die Trennung nie.\nAber ich weiß, dass ich manchmal schrecklich bin.\nIch kann es nicht ändern.\nEs fühlt sich an, als würde ich gegen mich selbst kämpfen.\nWas denken Sie?",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Beide Möglichkeiten sind gut.\n\nEine Einzeltherapie hilft Ihnen:\n- Sie lernen, mit Stimmungsschwankungen umzugehen.\n- Sie können über Ihre negativen Gedanken reden.\n- Sie finden Wege, um Probleme im Alltag und in Beziehungen zu lösen.\n\nWenn Ihr Freund mitmachen will:\n- Sie können eine Paartherapie machen.\n- Dort finden Sie heraus, warum er gehen wollte.\n- Sie lernen, besser zu reden und Streit zu klären.\n\nIch bin Beraterin.\nIch arbeite in Texas und Puerto Rico.\nIch biete Therapie für Einzelne, Paare und Familien an.\nSie können mich in Ost-Houston besuchen.\nOder Sie machen eine Therapie am Telefon.\n\nRufen Sie mich an: 787-466-5478.\nDann machen wir einen Termin.\n\n---\n\nSoll ich allein Hilfe suchen?\nOder zusammen mit meinem Freund?\n\nMein Freund hat mich gerade verlassen.\nEr sagt, ich bin gemein.\nEr nennt mich schlimme Wörter.\nIch weiß, ich bin bipolar.\nManchmal bin ich egoistisch.\nIch kann nicht anders.\n\nHeute hat er angerufen.\nEr sagt, er will nicht mehr getrennt sein.\nIch war am Boden zerstört.\nIch wollte die Trennung nie.\nAber ich weiß, dass ich manchmal schrecklich bin.\nIch kann es nicht ändern.\nEs fühlt sich an, als würde ich gegen mich selbst kämpfen.\nWas denken Sie?",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "14984": {
+  "final": "Wenn Sie Kritik haben: Sprechen Sie darüber, wenn Sie beide ruhig sind. Sprechen Sie darüber, wenn Sie keine Sorgen haben. Sprechen Sie darüber, wenn Sie gute Laune haben.\n\nErzählen Sie von etwas, das kürzlich passiert ist. Erzählen Sie davon, als wäre es gerade passiert. Erzählen Sie nicht von etwas, das schon lange her ist.\n\nSagen Sie, wie Sie sich gefühlt haben. Zum Beispiel: Ich war verletzt. Ich war schockiert.\n\nHören Sie dann auf. Warten Sie, was er sagt.\n\nBleiben Sie bei dem, was Sie gesagt haben. Ändern Sie es nicht. Erklären Sie es nicht. Sonst gibt es vielleicht Streit.\n\nSie können auch sagen: Ich habe das vielleicht falsch verstanden. Aber ich habe mich unwohl gefühlt.\n\nSo kann er nicht viel dazu sagen.\n\nViel Glück! Erzählen Sie mir später, wie es war.",
+  "final_round": 0,
+  "first_draft": "Wenn Sie Kritik haben:\nSprechen Sie darüber, wenn Sie beide ruhig sind.\nSprechen Sie darüber, wenn Sie keine Sorgen haben.\nSprechen Sie darüber, wenn Sie gute Laune haben.\n\nErzählen Sie von etwas, das kürzlich passiert ist.\nErzählen Sie davon, als wäre es gerade passiert.\nErzählen Sie nicht von etwas, das schon lange her ist.\n\nSagen Sie, wie Sie sich gefühlt haben.\nZum Beispiel:\nIch war verletzt.\nIch war schockiert.\n\nHören Sie dann auf.\nWarten Sie, was er sagt.\n\nBleiben Sie bei dem, was Sie gesagt haben.\nÄndern Sie es nicht.\nErklären Sie es nicht.\nSonst gibt es vielleicht Streit.\n\nSie können auch sagen:\nIch habe das vielleicht falsch verstanden.\nAber ich habe mich unwohl gefühlt.\n\nSo kann er nicht viel dazu sagen.\n\nViel Glück!\nErzählen Sie mir später, wie es war.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Wenn Sie Kritik haben:\nSprechen Sie darüber, wenn Sie beide ruhig sind.\nSprechen Sie darüber, wenn Sie keine Sorgen haben.\nSprechen Sie darüber, wenn Sie gute Laune haben.\n\nErzählen Sie von etwas, das kürzlich passiert ist.\nErzählen Sie davon, als wäre es gerade passiert.\nErzählen Sie nicht von etwas, das schon lange her ist.\n\nSagen Sie, wie Sie sich gefühlt haben.\nZum Beispiel:\nIch war verletzt.\nIch war schockiert.\n\nHören Sie dann auf.\nWarten Sie, was er sagt.\n\nBleiben Sie bei dem, was Sie gesagt haben.\nÄndern Sie es nicht.\nErklären Sie es nicht.\nSonst gibt es vielleicht Streit.\n\nSie können auch sagen:\nIch habe das vielleicht falsch verstanden.\nAber ich habe mich unwohl gefühlt.\n\nSo kann er nicht viel dazu sagen.\n\nViel Glück!\nErzählen Sie mir später, wie es war.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "14888": {
+  "final": "Ich freue mich, dass du merkst, was du selbst willst. Dein Leben wird besser, wenn niemand dich beschimpft oder dir wehtut.\n\nIn einer Beziehung soll es liebevoll sein. Man soll sich sicher fühlen. Man soll sich unterstützen.\n\nWenn jemand in der Beziehung gemein ist, fängt der andere oft an, an sich selbst zu zweifeln. Er denkt: „Bin ich schuld? Darf ich das nicht? Habe ich kein Recht darauf?“\n\nDas passiert, weil der Partner sehr wichtig ist. Egal, wie unfair, wie falsch, wie egoistisch oder wie gemein er ist. Der andere denkt trotzdem: „Vielleicht habe ich Unrecht.“\n\nVertraue auf dein Bauchgefühl. In dir weißt du, was stimmt.\n\nEs ist schwer, eine Beziehung zu beenden. Man hat Gewohnheiten. Man will nicht allein sein. Man will nicht erklären müssen, warum man geht. Man will nicht, dass andere fragen: „Warum machst du das?“ Man will nicht, dass andere schlecht über einen reden.\n\nAber das sind Nebensachen. Wichtig ist, was dein Herz dir sagt.\n\nHör auf dich selbst. Wenn du denkst: „Ich will diesen Mann verlassen“, dann ist das richtig. Dein Gefühl lügt nicht.",
+  "final_round": 0,
+  "first_draft": "Ich freue mich,\ndass du merkst,\nwas du selbst willst.\nDein Leben wird besser,\nwenn niemand dich beschimpft\noder dir wehtut.\n\nIn einer Beziehung soll es liebevoll sein.\nMan soll sich sicher fühlen.\nMan soll sich unterstützen.\n\nWenn jemand in der Beziehung gemein ist,\nfängt der andere oft an,\nan sich selbst zu zweifeln.\nEr denkt:\n„Bin ich schuld?\nDarf ich das nicht?\nHabe ich kein Recht darauf?“\n\nDas passiert,\nweil der Partner sehr wichtig ist.\nEgal,\nwie unfair,\nwie falsch,\nwie egoistisch\noder wie gemein er ist.\nDer andere denkt trotzdem:\n„Vielleicht habe ich Unrecht.“\n\nVertraue auf dein Bauchgefühl.\nIn dir weißt du,\nwas stimmt.\n\nEs ist schwer,\neine Beziehung zu beenden.\nMan hat Gewohnheiten.\nMan will nicht allein sein.\nMan will nicht erklären müssen,\nwarum man geht.\nMan will nicht,\ndass andere fragen:\n„Warum machst du das?“\nMan will nicht,\ndass andere schlecht über einen reden.\n\nAber das sind Nebensachen.\nWichtig ist,\nwas dein Herz dir sagt.\n\nHör auf dich selbst.\nWenn du denkst:\n„Ich will diesen Mann verlassen“,\ndann ist das richtig.\nDein Gefühl lügt nicht.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Ich freue mich,\ndass du merkst,\nwas du selbst willst.\nDein Leben wird besser,\nwenn niemand dich beschimpft\noder dir wehtut.\n\nIn einer Beziehung soll es liebevoll sein.\nMan soll sich sicher fühlen.\nMan soll sich unterstützen.\n\nWenn jemand in der Beziehung gemein ist,\nfängt der andere oft an,\nan sich selbst zu zweifeln.\nEr denkt:\n„Bin ich schuld?\nDarf ich das nicht?\nHabe ich kein Recht darauf?“\n\nDas passiert,\nweil der Partner sehr wichtig ist.\nEgal,\nwie unfair,\nwie falsch,\nwie egoistisch\noder wie gemein er ist.\nDer andere denkt trotzdem:\n„Vielleicht habe ich Unrecht.“\n\nVertraue auf dein Bauchgefühl.\nIn dir weißt du,\nwas stimmt.\n\nEs ist schwer,\neine Beziehung zu beenden.\nMan hat Gewohnheiten.\nMan will nicht allein sein.\nMan will nicht erklären müssen,\nwarum man geht.\nMan will nicht,\ndass andere fragen:\n„Warum machst du das?“\nMan will nicht,\ndass andere schlecht über einen reden.\n\nAber das sind Nebensachen.\nWichtig ist,\nwas dein Herz dir sagt.\n\nHör auf dich selbst.\nWenn du denkst:\n„Ich will diesen Mann verlassen“,\ndann ist das richtig.\nDein Gefühl lügt nicht.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "177769": {
+  "final": "Achte auf Veränderungen in deiner Stimmung. Oder auf Veränderungen in deinen Gefühlen. Besonders, wenn sie länger als ein paar Tage bleiben.\n\nDu hattest schon mal schlechte Phasen. Aber wie lange sie dauern und wie stark sie sind, und die Zeiten, in denen es dir gut ging, zeigen vielleicht keine bestimmte Krankheit.\n\nErzähl mir mehr über deine Gefühle in diesen Zeiten. Und erzähl mir mehr über deine Erfahrungen. Und erzähl mir mehr über wichtige Dinge aus deinem Leben. Dann können wir deine Situation besser verstehen. Dann können wir dir die richtige Hilfe anbieten.",
+  "final_round": 0,
+  "first_draft": "Achte auf Veränderungen in deiner Stimmung.\nOder auf Veränderungen in deinen Gefühlen.\nBesonders, wenn sie länger als ein paar Tage bleiben.\n\nDu hattest schon mal schlechte Phasen.\nAber wie lange sie dauern und wie stark sie sind,\nund die Zeiten, in denen es dir gut ging,\nzeigen vielleicht keine bestimmte Krankheit.\n\nErzähl mir mehr über deine Gefühle in diesen Zeiten.\nUnd erzähl mir mehr über deine Erfahrungen.\nUnd erzähl mir mehr über wichtige Dinge aus deinem Leben.\nDann können wir deine Situation besser verstehen.\nDann können wir dir die richtige Hilfe anbieten.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Achte auf Veränderungen in deiner Stimmung.\nOder auf Veränderungen in deinen Gefühlen.\nBesonders, wenn sie länger als ein paar Tage bleiben.\n\nDu hattest schon mal schlechte Phasen.\nAber wie lange sie dauern und wie stark sie sind,\nund die Zeiten, in denen es dir gut ging,\nzeigen vielleicht keine bestimmte Krankheit.\n\nErzähl mir mehr über deine Gefühle in diesen Zeiten.\nUnd erzähl mir mehr über deine Erfahrungen.\nUnd erzähl mir mehr über wichtige Dinge aus deinem Leben.\nDann können wir deine Situation besser verstehen.\nDann können wir dir die richtige Hilfe anbieten.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "15086": {
+  "final": "Die bipolare Störung hat viele verschiedene Teile.\n\nWenn das nur einmal passiert ist: Vielleicht war Ihre Tochter sehr wütend. Sie haben gesagt: \"Beruhige dich.\" Dann hat sie vielleicht gedacht: Sie verstehen sie nicht.\n\nBei einer bipolaren Störung gibt es auch Traurigkeit. Wenn Ihre Tochter oft sehr wütend ist, und dann schnell handelt oder spricht ohne nachzudenken, kann das ein Teil von einer bipolaren Störung sein. Aber das ist nicht alles, was zu einer bipolaren Störung gehört.\n\nEs hilft, wenn Sie aufpassen: Wann ist die Stimmung von Ihrer Tochter anders? Gibt es ein Muster? Passiert es zu bestimmten Zeiten am Tag? Oder wenn etwas Bestimmtes sie aufregt?\n\nMuster helfen uns. Dann verstehen wir besser, was los ist.",
+  "final_round": 0,
+  "first_draft": "Die bipolare Störung hat viele verschiedene Teile.\n\nWenn das nur einmal passiert ist:\nVielleicht war Ihre Tochter sehr wütend.\nSie haben gesagt: \"Beruhige dich.\"\nDann hat sie vielleicht gedacht: Sie verstehen sie nicht.\n\nBei einer bipolaren Störung gibt es auch Traurigkeit.\nWenn Ihre Tochter oft sehr wütend ist,\nund dann schnell handelt oder spricht ohne nachzudenken,\nkann das ein Teil von einer bipolaren Störung sein.\nAber das ist nicht alles, was zu einer bipolaren Störung gehört.\n\nEs hilft, wenn Sie aufpassen:\nWann ist die Stimmung von Ihrer Tochter anders?\nGibt es ein Muster?\nPassiert es zu bestimmten Zeiten am Tag?\nOder wenn etwas Bestimmtes sie aufregt?\n\nMuster helfen uns.\nDann verstehen wir besser, was los ist.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Die bipolare Störung hat viele verschiedene Teile.\n\nWenn das nur einmal passiert ist:\nVielleicht war Ihre Tochter sehr wütend.\nSie haben gesagt: \"Beruhige dich.\"\nDann hat sie vielleicht gedacht: Sie verstehen sie nicht.\n\nBei einer bipolaren Störung gibt es auch Traurigkeit.\nWenn Ihre Tochter oft sehr wütend ist,\nund dann schnell handelt oder spricht ohne nachzudenken,\nkann das ein Teil von einer bipolaren Störung sein.\nAber das ist nicht alles, was zu einer bipolaren Störung gehört.\n\nEs hilft, wenn Sie aufpassen:\nWann ist die Stimmung von Ihrer Tochter anders?\nGibt es ein Muster?\nPassiert es zu bestimmten Zeiten am Tag?\nOder wenn etwas Bestimmtes sie aufregt?\n\nMuster helfen uns.\nDann verstehen wir besser, was los ist.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "178089": {
+  "final": "Es ist okay, wenn bestimmte Themen starke Gefühle machen. Es ist gut, dass du deine Gefühle spürst. Und dass du versuchst, einfühlsam zu sein.\n\nDu kannst deine Gefühle auf gesunde Weise zeigen. Zum Beispiel: Schreibe in ein Tagebuch. Rede mit jemandem, dem du vertraust. Mache beruhigende Dinge wie Meditation oder Sport.\n\nWenn die Gefühle aber zu stark sind oder lange bleiben, solltest du überlegen, ob du Hilfe von einem Profi brauchst. Ein Profi kann dir helfen, mit den Gefühlen umzugehen.",
+  "final_round": 0,
+  "first_draft": "Es ist okay, wenn bestimmte Themen starke Gefühle machen.\nEs ist gut, dass du deine Gefühle spürst.\nUnd dass du versuchst, einfühlsam zu sein.\n\nDu kannst deine Gefühle auf gesunde Weise zeigen.\nZum Beispiel:\nSchreibe in ein Tagebuch.\nRede mit jemandem, dem du vertraust.\nMache beruhigende Dinge wie Meditation oder Sport.\n\nWenn die Gefühle aber zu stark sind oder lange bleiben,\nsolltest du überlegen, ob du Hilfe von einem Profi brauchst.\nEin Profi kann dir helfen, mit den Gefühlen umzugehen.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es ist okay, wenn bestimmte Themen starke Gefühle machen.\nEs ist gut, dass du deine Gefühle spürst.\nUnd dass du versuchst, einfühlsam zu sein.\n\nDu kannst deine Gefühle auf gesunde Weise zeigen.\nZum Beispiel:\nSchreibe in ein Tagebuch.\nRede mit jemandem, dem du vertraust.\nMache beruhigende Dinge wie Meditation oder Sport.\n\nWenn die Gefühle aber zu stark sind oder lange bleiben,\nsolltest du überlegen, ob du Hilfe von einem Profi brauchst.\nEin Profi kann dir helfen, mit den Gefühlen umzugehen.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "178107": {
+  "final": "Es klingt so: Im Irak hatten Sie viel Stress. Sie hatten oft Angst. Denn es gab viele Angriffe mit Mörsern. Die Angriffe kamen plötzlich. Man konnte sie nicht vorhersehen.\n\nAm Anfang waren Sie sehr aufmerksam. Aber das ging nicht lange. Sie haben gemerkt: So können Sie nicht weiter leben. Sie mussten einen Weg finden. Sie mussten weiter funktionieren. Trotz der Gefahr.\n\nAm Ende haben Sie versucht: Die Situation zu überleben. Sie haben nicht versucht: Alles zu kontrollieren.\n\nKönnen Sie erzählen: Wie hat diese Erfahrung Sie verändert? Seit Sie aus dem Irak weg sind?",
+  "final_round": 0,
+  "first_draft": "Es klingt so:\nIm Irak hatten Sie viel Stress.\nSie hatten oft Angst.\nDenn es gab viele Angriffe mit Mörsern.\nDie Angriffe kamen plötzlich.\nMan konnte sie nicht vorhersehen.\n\nAm Anfang waren Sie sehr aufmerksam.\nAber das ging nicht lange.\nSie haben gemerkt:\nSo können Sie nicht weiter leben.\nSie mussten einen Weg finden.\nSie mussten weiter funktionieren.\nTrotz der Gefahr.\n\nAm Ende haben Sie versucht:\nDie Situation zu überleben.\nSie haben nicht versucht:\nAlles zu kontrollieren.\n\nKönnen Sie erzählen:\nWie hat diese Erfahrung Sie verändert?\nSeit Sie aus dem Irak weg sind?",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es klingt so:\nIm Irak hatten Sie viel Stress.\nSie hatten oft Angst.\nDenn es gab viele Angriffe mit Mörsern.\nDie Angriffe kamen plötzlich.\nMan konnte sie nicht vorhersehen.\n\nAm Anfang waren Sie sehr aufmerksam.\nAber das ging nicht lange.\nSie haben gemerkt:\nSo können Sie nicht weiter leben.\nSie mussten einen Weg finden.\nSie mussten weiter funktionieren.\nTrotz der Gefahr.\n\nAm Ende haben Sie versucht:\nDie Situation zu überleben.\nSie haben nicht versucht:\nAlles zu kontrollieren.\n\nKönnen Sie erzählen:\nWie hat diese Erfahrung Sie verändert?\nSeit Sie aus dem Irak weg sind?",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "178361": {
+  "final": "Man fühlt sich oft müde und kann sich schlecht konzentrieren, wenn man am Abend vorher Alkohol getrunken hat. Alkohol kann den Schlaf stören. Alkohol kann auch das Denken erschweren.\n\nEs ist gut, wenn Sie weniger Alkohol trinken. Oder Sie trinken gar keinen Alkohol. Besonders dann, wenn Sie am nächsten Tag wichtige Dinge tun müssen.\n\nFalls Sie trotzdem Probleme mit der Konzentration haben: Überlegen Sie, wie Sie besser schlafen können. Und wie Sie sich besser fühlen können.\n\nGibt es bestimmte Dinge, die dazu führen, dass Sie vor wichtigen Aufgaben Alkohol trinken?",
+  "final_round": 0,
+  "first_draft": "Man fühlt sich oft müde und kann sich schlecht konzentrieren,\nwenn man am Abend vorher Alkohol getrunken hat.\nAlkohol kann den Schlaf stören.\nAlkohol kann auch das Denken erschweren.\n\nEs ist gut,\nwenn Sie weniger Alkohol trinken.\nOder Sie trinken gar keinen Alkohol.\nBesonders dann,\nwenn Sie am nächsten Tag wichtige Dinge tun müssen.\n\nFalls Sie trotzdem Probleme mit der Konzentration haben:\nÜberlegen Sie,\nwie Sie besser schlafen können.\nUnd wie Sie sich besser fühlen können.\n\nGibt es bestimmte Dinge,\ndie dazu führen,\ndass Sie vor wichtigen Aufgaben Alkohol trinken?",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Man fühlt sich oft müde und kann sich schlecht konzentrieren,\nwenn man am Abend vorher Alkohol getrunken hat.\nAlkohol kann den Schlaf stören.\nAlkohol kann auch das Denken erschweren.\n\nEs ist gut,\nwenn Sie weniger Alkohol trinken.\nOder Sie trinken gar keinen Alkohol.\nBesonders dann,\nwenn Sie am nächsten Tag wichtige Dinge tun müssen.\n\nFalls Sie trotzdem Probleme mit der Konzentration haben:\nÜberlegen Sie,\nwie Sie besser schlafen können.\nUnd wie Sie sich besser fühlen können.\n\nGibt es bestimmte Dinge,\ndie dazu führen,\ndass Sie vor wichtigen Aufgaben Alkohol trinken?",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "178371": {
+  "final": "Manche Menschen schaffen es nicht, bestimmte Sachen nicht zu nehmen. Das passiert oft, wenn sie stark mit den Sachen verbunden sind.\n\nBei Ihnen ist es so: Wenn Sie Alkohol trinken, nehmen Sie danach oft Kokain. Obwohl Sie eigentlich aufhören wollten.\n\nEs ist gut, wenn Sie wissen: Wann und warum das passiert. Dann können Sie daran arbeiten. So können Sie besser entscheiden, was Sie tun.\n\nGibt es bestimmte Dinge oder Situationen, in denen Sie Alkohol oder Kokain nehmen? Obwohl Sie es nicht wollen?",
+  "final_round": 0,
+  "first_draft": "Manche Menschen schaffen es nicht,\nbestimmte Sachen nicht zu nehmen.\nDas passiert oft,\nwenn sie stark mit den Sachen verbunden sind.\n\nBei Ihnen ist es so:\nWenn Sie Alkohol trinken,\nnehmen Sie danach oft Kokain.\nObwohl Sie eigentlich aufhören wollten.\n\nEs ist gut,\nwenn Sie wissen:\nWann und warum das passiert.\nDann können Sie daran arbeiten.\nSo können Sie besser entscheiden,\nwas Sie tun.\n\nGibt es bestimmte Dinge oder Situationen,\nin denen Sie Alkohol oder Kokain nehmen?\nObwohl Sie es nicht wollen?",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Manche Menschen schaffen es nicht,\nbestimmte Sachen nicht zu nehmen.\nDas passiert oft,\nwenn sie stark mit den Sachen verbunden sind.\n\nBei Ihnen ist es so:\nWenn Sie Alkohol trinken,\nnehmen Sie danach oft Kokain.\nObwohl Sie eigentlich aufhören wollten.\n\nEs ist gut,\nwenn Sie wissen:\nWann und warum das passiert.\nDann können Sie daran arbeiten.\nSo können Sie besser entscheiden,\nwas Sie tun.\n\nGibt es bestimmte Dinge oder Situationen,\nin denen Sie Alkohol oder Kokain nehmen?\nObwohl Sie es nicht wollen?",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "178411": {
+  "final": "Es ist okay, wenn Sie in dieser Zeit wütend oder frustriert sind. Wichtig ist: Das Wohl von Ihren Kindern steht an erster Stelle.\n\nErstens: Erkennen Sie Ihre Gefühle an. Zweitens: Überlegen Sie, ob Sie Hilfe von einer neutralen Person brauchen. Zum Beispiel von einem Berater oder Mediator. Diese Person kann Ihnen helfen, besser zu reden. Und sie kann Ihnen helfen, Vereinbarungen zu treffen. Zum Beispiel bei der Erziehung von den Kindern. Oder bei Geld-Fragen.\n\nSo können Sie die Bedürfnisse von Ihren Kindern in den Mittelpunkt stellen. Gleichzeitig können Sie Ihre Gefühle besprechen. Und Sie können als Team zusammenarbeiten.",
+  "final_round": 0,
+  "first_draft": "Es ist okay, wenn Sie in dieser Zeit wütend oder frustriert sind.\nWichtig ist: Das Wohl von Ihren Kindern steht an erster Stelle.\n\nErstens: Erkennen Sie Ihre Gefühle an.\nZweitens: Überlegen Sie, ob Sie Hilfe von einer neutralen Person brauchen.\nZum Beispiel von einem Berater oder Mediator.\nDiese Person kann Ihnen helfen, besser zu reden.\nUnd sie kann Ihnen helfen, Vereinbarungen zu treffen.\nZum Beispiel bei der Erziehung von den Kindern.\nOder bei Geld-Fragen.\n\nSo können Sie die Bedürfnisse von Ihren Kindern in den Mittelpunkt stellen.\nGleichzeitig können Sie Ihre Gefühle besprechen.\nUnd Sie können als Team zusammenarbeiten.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es ist okay, wenn Sie in dieser Zeit wütend oder frustriert sind.\nWichtig ist: Das Wohl von Ihren Kindern steht an erster Stelle.\n\nErstens: Erkennen Sie Ihre Gefühle an.\nZweitens: Überlegen Sie, ob Sie Hilfe von einer neutralen Person brauchen.\nZum Beispiel von einem Berater oder Mediator.\nDiese Person kann Ihnen helfen, besser zu reden.\nUnd sie kann Ihnen helfen, Vereinbarungen zu treffen.\nZum Beispiel bei der Erziehung von den Kindern.\nOder bei Geld-Fragen.\n\nSo können Sie die Bedürfnisse von Ihren Kindern in den Mittelpunkt stellen.\nGleichzeitig können Sie Ihre Gefühle besprechen.\nUnd Sie können als Team zusammenarbeiten.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "179097": {
+  "final": "Sie legen Wert auf Familie und Ihre Religion. Ihre Tochter hat vielleicht andere Wünsche oder andere Gedanken. Es ist wichtig: Redet mit ihr. Fragt sie, warum sie nicht in die Moschee gehen will. Hört ihre Meinung an. Denkt dabei auch an die Familie.\n\nIhr könnt auch andere Dinge zusammen machen. Dinge, die ihr mehr Spaß machen. So bleibt die Familie eng zusammen.",
+  "final_round": 0,
+  "first_draft": "Sie legen Wert auf Familie und Ihre Religion.\nIhre Tochter hat vielleicht andere Wünsche oder andere Gedanken.\nEs ist wichtig:\nRedet mit ihr.\nFragt sie, warum sie nicht in die Moschee gehen will.\nHört ihre Meinung an.\nDenkt dabei auch an die Familie.\n\nIhr könnt auch andere Dinge zusammen machen.\nDinge, die ihr mehr Spaß machen.\nSo bleibt die Familie eng zusammen.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Sie legen Wert auf Familie und Ihre Religion.\nIhre Tochter hat vielleicht andere Wünsche oder andere Gedanken.\nEs ist wichtig:\nRedet mit ihr.\nFragt sie, warum sie nicht in die Moschee gehen will.\nHört ihre Meinung an.\nDenkt dabei auch an die Familie.\n\nIhr könnt auch andere Dinge zusammen machen.\nDinge, die ihr mehr Spaß machen.\nSo bleibt die Familie eng zusammen.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "179005": {
+  "final": "Es ist normal: Man fühlt sich komisch, wenn man an alte Erlebnisse denkt. Damals hat man sich vielleicht schwach gefühlt. Oder man war von anderen abhängig.\n\nAn einem neuen Ort anzukommen ist nicht einfach. Man braucht Zeit, um sich wohl zu fühlen. Und um Freunde zu finden.\n\nManchmal ist die neue Situation schwer. Manchmal macht sie stark. Beides ist möglich.\n\nDu hast dich verändert. Du bist gewachsen. Die Erlebnisse haben dir geholfen. Jetzt bist du stärker. Jetzt bist du unabhängiger.",
+  "final_round": 0,
+  "first_draft": "Es ist normal:\nMan fühlt sich komisch,\nwenn man an alte Erlebnisse denkt.\nDamals hat man sich vielleicht schwach gefühlt.\nOder man war von anderen abhängig.\n\nAn einem neuen Ort anzukommen ist nicht einfach.\nMan braucht Zeit,\num sich wohl zu fühlen.\nUnd um Freunde zu finden.\n\nManchmal ist die neue Situation schwer.\nManchmal macht sie stark.\nBeides ist möglich.\n\nDu hast dich verändert.\nDu bist gewachsen.\nDie Erlebnisse haben dir geholfen.\nJetzt bist du stärker.\nJetzt bist du unabhängiger.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es ist normal:\nMan fühlt sich komisch,\nwenn man an alte Erlebnisse denkt.\nDamals hat man sich vielleicht schwach gefühlt.\nOder man war von anderen abhängig.\n\nAn einem neuen Ort anzukommen ist nicht einfach.\nMan braucht Zeit,\num sich wohl zu fühlen.\nUnd um Freunde zu finden.\n\nManchmal ist die neue Situation schwer.\nManchmal macht sie stark.\nBeides ist möglich.\n\nDu hast dich verändert.\nDu bist gewachsen.\nDie Erlebnisse haben dir geholfen.\nJetzt bist du stärker.\nJetzt bist du unabhängiger.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "179099": {
+  "final": "Es ist wichtig: Sie müssen die Bräuche und den Glauben von der Gruppe respektieren. Wenn Sie zu einer Versammlung gehen.\n\nWenn Sie die Bräuche beachten, zeigen Sie: Ich verstehe den Glauben von der Gruppe. Ich akzeptiere den Glauben von der Gruppe.\n\nFühlen Sie sich mal unwohl? Oder verstehen Sie eine Sache nicht? Dann fragen Sie. Fragen Sie die religiösen Führer. Oder fragen Sie andere Menschen in der Moschee. Die helfen Ihnen.",
+  "final_round": 0,
+  "first_draft": "Es ist wichtig:\nSie müssen die Bräuche und den Glauben von der Gruppe respektieren.\nWenn Sie zu einer Versammlung gehen.\n\nWenn Sie die Bräuche beachten,\nzeigen Sie:\nIch verstehe den Glauben von der Gruppe.\nIch akzeptiere den Glauben von der Gruppe.\n\nFühlen Sie sich mal unwohl?\nOder verstehen Sie eine Sache nicht?\nDann fragen Sie.\nFragen Sie die religiösen Führer.\nOder fragen Sie andere Menschen in der Moschee.\nDie helfen Ihnen.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es ist wichtig:\nSie müssen die Bräuche und den Glauben von der Gruppe respektieren.\nWenn Sie zu einer Versammlung gehen.\n\nWenn Sie die Bräuche beachten,\nzeigen Sie:\nIch verstehe den Glauben von der Gruppe.\nIch akzeptiere den Glauben von der Gruppe.\n\nFühlen Sie sich mal unwohl?\nOder verstehen Sie eine Sache nicht?\nDann fragen Sie.\nFragen Sie die religiösen Führer.\nOder fragen Sie andere Menschen in der Moschee.\nDie helfen Ihnen.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "179643": {
+  "final": "Ich verstehe Ihre Sorgen. Sie und Ihr Partner denken anders. Das kann Probleme in Ihrer Beziehung machen.\n\nEs ist wichtig: Redet offen über die Probleme. Finden Sie Wege, wie Sie Ihre Gedanken und Gefühle besser zusammenbringen.\n\nVersuchen Sie: Denken Sie sich in Ihren Partner hinein. Lernen Sie von den Gedanken des anderen. So können Sie zusammen wachsen. So kann Ihre Beziehung schöner werden.",
+  "final_round": 0,
+  "first_draft": "Ich verstehe Ihre Sorgen.\nSie und Ihr Partner denken anders.\nDas kann Probleme in Ihrer Beziehung machen.\n\nEs ist wichtig:\nRedet offen über die Probleme.\nFinden Sie Wege,\nwie Sie Ihre Gedanken und Gefühle besser zusammenbringen.\n\nVersuchen Sie:\nDenken Sie sich in Ihren Partner hinein.\nLernen Sie von den Gedanken des anderen.\nSo können Sie zusammen wachsen.\nSo kann Ihre Beziehung schöner werden.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Ich verstehe Ihre Sorgen.\nSie und Ihr Partner denken anders.\nDas kann Probleme in Ihrer Beziehung machen.\n\nEs ist wichtig:\nRedet offen über die Probleme.\nFinden Sie Wege,\nwie Sie Ihre Gedanken und Gefühle besser zusammenbringen.\n\nVersuchen Sie:\nDenken Sie sich in Ihren Partner hinein.\nLernen Sie von den Gedanken des anderen.\nSo können Sie zusammen wachsen.\nSo kann Ihre Beziehung schöner werden.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "179825": {
+  "final": "Es ist gut, dass du einen Weg gefunden hast, damit klarzukommen. Aber du hast Recht: Es ist wichtig, dass die Lösung auch lange Zeit funktioniert.\n\nDamit du dein Ziel erreichst, musst du wissen, woher deine Probleme kommen. Dann kannst du etwas dagegen tun.\n\nManchmal hilft es, verschiedene Möglichkeiten auszuprobieren. Manchmal brauchst du auch Hilfe von Fachleuten. Die können dich dabei begleiten.",
+  "final_round": 0,
+  "first_draft": "Es ist gut, dass du einen Weg gefunden hast, damit klarzukommen.\nAber du hast Recht:\nEs ist wichtig, dass die Lösung auch lange Zeit funktioniert.\n\nDamit du dein Ziel erreichst, musst du wissen, woher deine Probleme kommen.\nDann kannst du etwas dagegen tun.\n\nManchmal hilft es, verschiedene Möglichkeiten auszuprobieren.\nManchmal brauchst du auch Hilfe von Fachleuten.\nDie können dich dabei begleiten.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es ist gut, dass du einen Weg gefunden hast, damit klarzukommen.\nAber du hast Recht:\nEs ist wichtig, dass die Lösung auch lange Zeit funktioniert.\n\nDamit du dein Ziel erreichst, musst du wissen, woher deine Probleme kommen.\nDann kannst du etwas dagegen tun.\n\nManchmal hilft es, verschiedene Möglichkeiten auszuprobieren.\nManchmal brauchst du auch Hilfe von Fachleuten.\nDie können dich dabei begleiten.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "180241": {
+  "final": "Es ist gut, dass du dich während und nach einer Aufgabe gut fühlst. Das Beispiel mit dem Zähneputzen zeigt das.\n\nEs ist okay, wenn du heute keine Aufgaben machst. Wichtig ist: Du spürst deine Gefühle. Du achtest auf deine Reaktionen. Du versuchst, dein Leben im Gleichgewicht zu halten.\n\nNimm diese Momente weiter wahr, in denen du zufrieden bist. Diese Momente können dich später ermutigen. Dann machst du vielleicht mehr Aufgaben.",
+  "final_round": 0,
+  "first_draft": "Es ist gut, dass du dich während und nach einer Aufgabe gut fühlst.\nDas Beispiel mit dem Zähneputzen zeigt das.\n\nEs ist okay, wenn du heute keine Aufgaben machst.\nWichtig ist:\nDu spürst deine Gefühle.\nDu achtest auf deine Reaktionen.\nDu versuchst, dein Leben im Gleichgewicht zu halten.\n\nNimm diese Momente weiter wahr, in denen du zufrieden bist.\nDiese Momente können dich später ermutigen.\nDann machst du vielleicht mehr Aufgaben.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es ist gut, dass du dich während und nach einer Aufgabe gut fühlst.\nDas Beispiel mit dem Zähneputzen zeigt das.\n\nEs ist okay, wenn du heute keine Aufgaben machst.\nWichtig ist:\nDu spürst deine Gefühle.\nDu achtest auf deine Reaktionen.\nDu versuchst, dein Leben im Gleichgewicht zu halten.\n\nNimm diese Momente weiter wahr, in denen du zufrieden bist.\nDiese Momente können dich später ermutigen.\nDann machst du vielleicht mehr Aufgaben.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "180263": {
+  "final": "Du fühlst dich mit deinem Zeitplan überfordert. Das ist normal. In der High School gibt es mehr Aufgaben als in der Grundschule.\n\nEs ist okay, dass es jetzt schwieriger ist. Das gehört zum Wechsel in eine neue Schulstufe dazu.\n\nWichtig ist: Du musst Schule, Hobbys und dein Wohlbefinden unter einen Hut bringen.\n\nDu kannst deine Aufgaben in eine Reihenfolge bringen. So kannst du deine Zeit gut einteilen.\n\nDu kannst auch Hilfe holen. Ein Lehrer, Trainer oder Schulberater kann dir helfen. Die können dir in dieser Zeit zur Seite stehen.",
+  "final_round": 0,
+  "first_draft": "Du fühlst dich mit deinem Zeitplan überfordert.\nDas ist normal.\nIn der High School gibt es mehr Aufgaben als in der Grundschule.\n\nEs ist okay, dass es jetzt schwieriger ist.\nDas gehört zum Wechsel in eine neue Schulstufe dazu.\n\nWichtig ist:\nDu musst Schule, Hobbys und dein Wohlbefinden unter einen Hut bringen.\n\nDu kannst deine Aufgaben in eine Reihenfolge bringen.\nSo kannst du deine Zeit gut einteilen.\n\nDu kannst auch Hilfe holen.\nEin Lehrer, Trainer oder Schulberater kann dir helfen.\nDie können dir in dieser Zeit zur Seite stehen.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Du fühlst dich mit deinem Zeitplan überfordert.\nDas ist normal.\nIn der High School gibt es mehr Aufgaben als in der Grundschule.\n\nEs ist okay, dass es jetzt schwieriger ist.\nDas gehört zum Wechsel in eine neue Schulstufe dazu.\n\nWichtig ist:\nDu musst Schule, Hobbys und dein Wohlbefinden unter einen Hut bringen.\n\nDu kannst deine Aufgaben in eine Reihenfolge bringen.\nSo kannst du deine Zeit gut einteilen.\n\nDu kannst auch Hilfe holen.\nEin Lehrer, Trainer oder Schulberater kann dir helfen.\nDie können dir in dieser Zeit zur Seite stehen.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "181067": {
+  "final": "Es klingt so: Du siehst, dass du anders denken musst. Nicht mehr: Ich muss das schaffen. Sondern: Ich will das schaffen.\n\nEs ist wichtig: Du siehst den Unterschied. Willst du gut sein? Oder fühlst du dich gezwungen?\n\nFrage dich: Was kannst du tun? So dass du weniger Druck hast? So dass du motivierter bist?",
+  "final_round": 0,
+  "first_draft": "Es klingt so:\nDu siehst, dass du anders denken musst.\nNicht mehr: Ich muss das schaffen.\nSondern: Ich will das schaffen.\n\nEs ist wichtig:\nDu siehst den Unterschied.\nWillst du gut sein?\nOder fühlst du dich gezwungen?\n\nFrage dich:\nWas kannst du tun?\nSo dass du weniger Druck hast?\nSo dass du motivierter bist?",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es klingt so:\nDu siehst, dass du anders denken musst.\nNicht mehr: Ich muss das schaffen.\nSondern: Ich will das schaffen.\n\nEs ist wichtig:\nDu siehst den Unterschied.\nWillst du gut sein?\nOder fühlst du dich gezwungen?\n\nFrage dich:\nWas kannst du tun?\nSo dass du weniger Druck hast?\nSo dass du motivierter bist?",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "180619": {
+  "final": "Es sieht so aus: Das Spiel ist ein wichtiger Teil von deinem Tag. Du spielst vielleicht, um dem Alltag zu entkommen. Oder um Stress loszuwerden.\n\nEs ist normal, Dinge zu machen, die Spaß machen. Aber das Spiel soll deine Arbeit nicht stören. Es soll auch die Schule nicht stören. Und es soll dein Leben nicht stören.\n\nDamit es besser wird, kannst du Folgendes machen: Lege feste Zeiten für das Spiel fest. Begrenze die Zeit, wie lange du spielst. Probiere andere Dinge aus, um dich zu entspannen.\n\nGibt es andere Dinge, die dir helfen? Zum Beispiel gegen Stress? Oder für Pausen am Tag?",
+  "final_round": 0,
+  "first_draft": "Es sieht so aus:\nDas Spiel ist ein wichtiger Teil von deinem Tag.\nDu spielst vielleicht, um dem Alltag zu entkommen.\nOder um Stress loszuwerden.\n\nEs ist normal, Dinge zu machen, die Spaß machen.\nAber das Spiel soll deine Arbeit nicht stören.\nEs soll auch die Schule nicht stören.\nUnd es soll dein Leben nicht stören.\n\nDamit es besser wird, kannst du Folgendes machen:\nLege feste Zeiten für das Spiel fest.\nBegrenze die Zeit, wie lange du spielst.\nProbiere andere Dinge aus, um dich zu entspannen.\n\nGibt es andere Dinge, die dir helfen?\nZum Beispiel gegen Stress?\nOder für Pausen am Tag?",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es sieht so aus:\nDas Spiel ist ein wichtiger Teil von deinem Tag.\nDu spielst vielleicht, um dem Alltag zu entkommen.\nOder um Stress loszuwerden.\n\nEs ist normal, Dinge zu machen, die Spaß machen.\nAber das Spiel soll deine Arbeit nicht stören.\nEs soll auch die Schule nicht stören.\nUnd es soll dein Leben nicht stören.\n\nDamit es besser wird, kannst du Folgendes machen:\nLege feste Zeiten für das Spiel fest.\nBegrenze die Zeit, wie lange du spielst.\nProbiere andere Dinge aus, um dich zu entspannen.\n\nGibt es andere Dinge, die dir helfen?\nZum Beispiel gegen Stress?\nOder für Pausen am Tag?",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "181449": {
+  "final": "Die Lebenseinstellung von einer Person ist ihre Sicht auf das Leben. Manche Menschen sind Optimisten. Manche Menschen sind Pessimisten. Das beschreibt die Lebenseinstellung.\n\nOptimistisch sein heißt nicht: So tun, als ob alles gut ist, wenn es nicht gut ist. Optimistisch sein heißt: Ein Gleichgewicht finden. Sich auf das Gute konzentrieren.\n\nWenn Sie Ihre Lebenseinstellung verstehen, können Sie besser mit Problemen umgehen. Das macht das Leben besser.\n\nHaben Sie schon mal gemerkt, wie Sie auf bestimmte Situationen reagieren?",
+  "final_round": 0,
+  "first_draft": "Die Lebenseinstellung von einer Person ist ihre Sicht auf das Leben.\nManche Menschen sind Optimisten.\nManche Menschen sind Pessimisten.\nDas beschreibt die Lebenseinstellung.\n\nOptimistisch sein heißt nicht:\nSo tun, als ob alles gut ist, wenn es nicht gut ist.\nOptimistisch sein heißt:\nEin Gleichgewicht finden.\nSich auf das Gute konzentrieren.\n\nWenn Sie Ihre Lebenseinstellung verstehen,\nkönnen Sie besser mit Problemen umgehen.\nDas macht das Leben besser.\n\nHaben Sie schon mal gemerkt,\nwie Sie auf bestimmte Situationen reagieren?",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Die Lebenseinstellung von einer Person ist ihre Sicht auf das Leben.\nManche Menschen sind Optimisten.\nManche Menschen sind Pessimisten.\nDas beschreibt die Lebenseinstellung.\n\nOptimistisch sein heißt nicht:\nSo tun, als ob alles gut ist, wenn es nicht gut ist.\nOptimistisch sein heißt:\nEin Gleichgewicht finden.\nSich auf das Gute konzentrieren.\n\nWenn Sie Ihre Lebenseinstellung verstehen,\nkönnen Sie besser mit Problemen umgehen.\nDas macht das Leben besser.\n\nHaben Sie schon mal gemerkt,\nwie Sie auf bestimmte Situationen reagieren?",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "181645": {
+  "final": "Es ist gut, dass du auf dein Wohlbefinden achtest. Du sollst erst auf dich selbst aufpassen. Dann kannst du deiner Familie besser helfen.\n\nEs ist wichtig, mit deiner Familie zu reden. Erzähl ihr von deinen Fortschritten. Frag sie, ob sie Sorgen haben.\n\nWenn ihr offen redet, wird eure Beziehung stärker. Ihr versteht euch dann besser.\n\nHast du etwas in deinem Leben verändert? Machst du dir Sorgen, wie sich das auf deine Familie auswirkt?",
+  "final_round": 0,
+  "first_draft": "Es ist gut, dass du auf dein Wohlbefinden achtest.\nDu sollst erst auf dich selbst aufpassen.\nDann kannst du deiner Familie besser helfen.\n\nEs ist wichtig, mit deiner Familie zu reden.\nErzähl ihr von deinen Fortschritten.\nFrag sie, ob sie Sorgen haben.\n\nWenn ihr offen redet, wird eure Beziehung stärker.\nIhr versteht euch dann besser.\n\nHast du etwas in deinem Leben verändert?\nMachst du dir Sorgen, wie sich das auf deine Familie auswirkt?",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es ist gut, dass du auf dein Wohlbefinden achtest.\nDu sollst erst auf dich selbst aufpassen.\nDann kannst du deiner Familie besser helfen.\n\nEs ist wichtig, mit deiner Familie zu reden.\nErzähl ihr von deinen Fortschritten.\nFrag sie, ob sie Sorgen haben.\n\nWenn ihr offen redet, wird eure Beziehung stärker.\nIhr versteht euch dann besser.\n\nHast du etwas in deinem Leben verändert?\nMachst du dir Sorgen, wie sich das auf deine Familie auswirkt?",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "181981": {
+  "final": "Es sieht so aus: Du fühlst dich schuldig. Und du kannst deiner Mutter nicht sagen, was dich stört.\n\nHast du schon daran gedacht: Anders mit deiner Mutter zu reden? Oder ihr deine Gefühle zu zeigen? Vielleicht mit einem Beispiel? So versteht sie dich besser.\n\nKlare Worte helfen. Dann wird das Problem kleiner. Und dein Stress wird weniger.",
+  "final_round": 0,
+  "first_draft": "Es sieht so aus:\nDu fühlst dich schuldig.\nUnd du kannst deiner Mutter nicht sagen, was dich stört.\n\nHast du schon daran gedacht:\nAnders mit deiner Mutter zu reden?\nOder ihr deine Gefühle zu zeigen?\nVielleicht mit einem Beispiel?\nSo versteht sie dich besser.\n\nKlare Worte helfen.\nDann wird das Problem kleiner.\nUnd dein Stress wird weniger.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es sieht so aus:\nDu fühlst dich schuldig.\nUnd du kannst deiner Mutter nicht sagen, was dich stört.\n\nHast du schon daran gedacht:\nAnders mit deiner Mutter zu reden?\nOder ihr deine Gefühle zu zeigen?\nVielleicht mit einem Beispiel?\nSo versteht sie dich besser.\n\nKlare Worte helfen.\nDann wird das Problem kleiner.\nUnd dein Stress wird weniger.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "182043": {
+  "final": "Es klingt so: Du hast starke Gefühle. Die Gefühle kommen, wenn du an Alleinsein denkst.\n\nEs ist wichtig: Wir schauen uns an, warum du so fühlst. Wir schauen uns an, wie das deine Tage verändert.\n\nDu hast gesagt: Wut ist das stärkste Gefühl bei dir.\n\nLass uns reden: Was löst die Wut aus? Warum bist du wütend?\n\nWir können auch reden: Wie kannst du besser mit den starken Gefühlen umgehen? Was hilft dir, wenn du wütend bist?",
+  "final_round": 0,
+  "first_draft": "Es klingt so:\nDu hast starke Gefühle.\nDie Gefühle kommen, wenn du an Alleinsein denkst.\n\nEs ist wichtig:\nWir schauen uns an, warum du so fühlst.\nWir schauen uns an, wie das deine Tage verändert.\n\nDu hast gesagt:\nWut ist das stärkste Gefühl bei dir.\n\nLass uns reden:\nWas löst die Wut aus?\nWarum bist du wütend?\n\nWir können auch reden:\nWie kannst du besser mit den starken Gefühlen umgehen?\nWas hilft dir, wenn du wütend bist?",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es klingt so:\nDu hast starke Gefühle.\nDie Gefühle kommen, wenn du an Alleinsein denkst.\n\nEs ist wichtig:\nWir schauen uns an, warum du so fühlst.\nWir schauen uns an, wie das deine Tage verändert.\n\nDu hast gesagt:\nWut ist das stärkste Gefühl bei dir.\n\nLass uns reden:\nWas löst die Wut aus?\nWarum bist du wütend?\n\nWir können auch reden:\nWie kannst du besser mit den starken Gefühlen umgehen?\nWas hilft dir, wenn du wütend bist?",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "182601": {
+  "final": "Ich sehe: Sie glauben vielleicht: Ohne meine Mutter bin ich hilflos. Ohne meine Mutter schaffe ich nichts.\n\nIch will Ihnen helfen. Dafür brauche ich Ihre Gedanken. Welche Gedanken hatten Sie in der Situation? Welche Gedanken haben Ihnen Angst gemacht? Welche Gedanken haben Sie unsicher gemacht?\n\nWir finden diese Gedanken zusammen. Wir arbeiten an den wichtigsten Gedanken. So geht es Ihnen besser.",
+  "final_round": 0,
+  "first_draft": "Ich sehe:\nSie glauben vielleicht:\nOhne meine Mutter bin ich hilflos.\nOhne meine Mutter schaffe ich nichts.\n\nIch will Ihnen helfen.\nDafür brauche ich Ihre Gedanken.\nWelche Gedanken hatten Sie in der Situation?\nWelche Gedanken haben Ihnen Angst gemacht?\nWelche Gedanken haben Sie unsicher gemacht?\n\nWir finden diese Gedanken zusammen.\nWir arbeiten an den wichtigsten Gedanken.\nSo geht es Ihnen besser.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Ich sehe:\nSie glauben vielleicht:\nOhne meine Mutter bin ich hilflos.\nOhne meine Mutter schaffe ich nichts.\n\nIch will Ihnen helfen.\nDafür brauche ich Ihre Gedanken.\nWelche Gedanken hatten Sie in der Situation?\nWelche Gedanken haben Ihnen Angst gemacht?\nWelche Gedanken haben Sie unsicher gemacht?\n\nWir finden diese Gedanken zusammen.\nWir arbeiten an den wichtigsten Gedanken.\nSo geht es Ihnen besser.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "182805": {
+  "final": "Es ist normal: Menschen sehen uns anders.\n\nEs kann helfen: Man redet mit den Menschen. Man hört zu, was sie über einen denken. So versteht man sich selbst besser.\n\nMan kann neue Dinge über sich lernen. Man kann überlegen: Was kann ich ändern?\n\nEs ist gut: Man redet mit den Menschen. Man fragt: Was haben sie mit mir erlebt? So versteht man seine Situation besser.",
+  "final_round": 0,
+  "first_draft": "Es ist normal:\nMenschen sehen uns anders.\n\nEs kann helfen:\nMan redet mit den Menschen.\nMan hört zu, was sie über einen denken.\nSo versteht man sich selbst besser.\n\nMan kann neue Dinge über sich lernen.\nMan kann überlegen:\nWas kann ich ändern?\n\nEs ist gut:\nMan redet mit den Menschen.\nMan fragt:\nWas haben sie mit mir erlebt?\nSo versteht man seine Situation besser.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es ist normal:\nMenschen sehen uns anders.\n\nEs kann helfen:\nMan redet mit den Menschen.\nMan hört zu, was sie über einen denken.\nSo versteht man sich selbst besser.\n\nMan kann neue Dinge über sich lernen.\nMan kann überlegen:\nWas kann ich ändern?\n\nEs ist gut:\nMan redet mit den Menschen.\nMan fragt:\nWas haben sie mit mir erlebt?\nSo versteht man seine Situation besser.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "182443": {
+  "final": "Es klingt so: Du bist wütend. Die Wut kommt von schlechten Erlebnissen in der Vergangenheit.\n\nWenn eine ähnliche Situation kommt, erinnerst du dich an die alten Erlebnisse. Dann wird deine Wut noch größer.\n\nSo kannst du damit umgehen: Konzentriere dich auf die Situation jetzt. Gehe das Problem ruhig an. Übe, die alte Wut loszulassen. Die alte Wut hilft dir jetzt nicht.\n\nGibt es noch etwas, was in solchen Situationen deine Wut größer macht?",
+  "final_round": 0,
+  "first_draft": "Es klingt so:\nDu bist wütend.\nDie Wut kommt von schlechten Erlebnissen in der Vergangenheit.\n\nWenn eine ähnliche Situation kommt,\nerinnerst du dich an die alten Erlebnisse.\nDann wird deine Wut noch größer.\n\nSo kannst du damit umgehen:\nKonzentriere dich auf die Situation jetzt.\nGehe das Problem ruhig an.\nÜbe, die alte Wut loszulassen.\nDie alte Wut hilft dir jetzt nicht.\n\nGibt es noch etwas,\nwas in solchen Situationen deine Wut größer macht?",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es klingt so:\nDu bist wütend.\nDie Wut kommt von schlechten Erlebnissen in der Vergangenheit.\n\nWenn eine ähnliche Situation kommt,\nerinnerst du dich an die alten Erlebnisse.\nDann wird deine Wut noch größer.\n\nSo kannst du damit umgehen:\nKonzentriere dich auf die Situation jetzt.\nGehe das Problem ruhig an.\nÜbe, die alte Wut loszulassen.\nDie alte Wut hilft dir jetzt nicht.\n\nGibt es noch etwas,\nwas in solchen Situationen deine Wut größer macht?",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "182919": {
+  "final": "Es ist wichtig: Sie müssen an Regeln denken. Und an die Kultur von dem Patienten.\n\nSie haben schon die Blumen genommen. Jetzt können Sie so vorgehen: Redet mit dem Patienten. Fragt ihn: Was bedeutet das Geschenk für ihn? Erklärt ihm: Sie müssen kein Geschenk geben. Um Danke zu sagen.\n\nSo verstehen Sie: Was der Patient denkt. Sie können Grenzen zeigen. Und sagen: Was in Zukunft sein soll.",
+  "final_round": 0,
+  "first_draft": "Es ist wichtig:\nSie müssen an Regeln denken.\nUnd an die Kultur von dem Patienten.\n\nSie haben schon die Blumen genommen.\nJetzt können Sie so vorgehen:\nRedet mit dem Patienten.\nFragt ihn:\nWas bedeutet das Geschenk für ihn?\nErklärt ihm:\nSie müssen kein Geschenk geben.\nUm Danke zu sagen.\n\nSo verstehen Sie:\nWas der Patient denkt.\nSie können Grenzen zeigen.\nUnd sagen:\nWas in Zukunft sein soll.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es ist wichtig:\nSie müssen an Regeln denken.\nUnd an die Kultur von dem Patienten.\n\nSie haben schon die Blumen genommen.\nJetzt können Sie so vorgehen:\nRedet mit dem Patienten.\nFragt ihn:\nWas bedeutet das Geschenk für ihn?\nErklärt ihm:\nSie müssen kein Geschenk geben.\nUm Danke zu sagen.\n\nSo verstehen Sie:\nWas der Patient denkt.\nSie können Grenzen zeigen.\nUnd sagen:\nWas in Zukunft sein soll.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "183059": {
+  "final": "Es kann sein, dass Ihre Erfahrungen mit der Hilfe von Ihren Eltern Ihre jetzige Denkweise geprägt haben.\n\nManchmal fühlt sich Hilfe nicht gut an. Auch wenn die Menschen es gut meinen. Dann möchte man vielleicht später keine Hilfe mehr annehmen.\n\nEs ist wichtig, dass Sie dieses Muster erkennen. Sie können daran arbeiten, dass Sie anderen vertrauen. Dass Sie glauben: Andere können mir helfen.\n\nWollen Sie über Beispiele aus Ihrer Vergangenheit reden? Oder über Strategien für die Zukunft?",
+  "final_round": 0,
+  "first_draft": "Es kann sein,\ndass Ihre Erfahrungen mit der Hilfe von Ihren Eltern\nIhre jetzige Denkweise geprägt haben.\n\nManchmal fühlt sich Hilfe nicht gut an.\nAuch wenn die Menschen es gut meinen.\nDann möchte man vielleicht später keine Hilfe mehr annehmen.\n\nEs ist wichtig,\ndass Sie dieses Muster erkennen.\nSie können daran arbeiten,\ndass Sie anderen vertrauen.\nDass Sie glauben:\nAndere können mir helfen.\n\nWollen Sie über Beispiele aus Ihrer Vergangenheit reden?\nOder über Strategien für die Zukunft?",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es kann sein,\ndass Ihre Erfahrungen mit der Hilfe von Ihren Eltern\nIhre jetzige Denkweise geprägt haben.\n\nManchmal fühlt sich Hilfe nicht gut an.\nAuch wenn die Menschen es gut meinen.\nDann möchte man vielleicht später keine Hilfe mehr annehmen.\n\nEs ist wichtig,\ndass Sie dieses Muster erkennen.\nSie können daran arbeiten,\ndass Sie anderen vertrauen.\nDass Sie glauben:\nAndere können mir helfen.\n\nWollen Sie über Beispiele aus Ihrer Vergangenheit reden?\nOder über Strategien für die Zukunft?",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "183039": {
+  "final": "Es sieht so aus: Ihre Angst kommt, weil das Publikum bei Ihrer Präsentation nicht mitmacht. Dann denken Sie schlecht über sich selbst.\n\nWir können so vorgehen: Wir schauen uns die schlechten Gedanken an. Wir hinterfragen die schlechten Gedanken. Wir überlegen uns auch, wie Sie bei der Präsentation besser konzentriert bleiben. Und wie Sie mehr Selbstvertrauen haben.\n\nFrage: Gibt es eine bestimmte Präsentation, bei der die Angst stärker ist? Oder haben Sie bei allen Präsentationen Angst?",
+  "final_round": 0,
+  "first_draft": "Es sieht so aus:\nIhre Angst kommt,\nweil das Publikum bei Ihrer Präsentation nicht mitmacht.\nDann denken Sie schlecht über sich selbst.\n\nWir können so vorgehen:\nWir schauen uns die schlechten Gedanken an.\nWir hinterfragen die schlechten Gedanken.\nWir überlegen uns auch,\nwie Sie bei der Präsentation besser konzentriert bleiben.\nUnd wie Sie mehr Selbstvertrauen haben.\n\nFrage:\nGibt es eine bestimmte Präsentation,\nbei der die Angst stärker ist?\nOder haben Sie bei allen Präsentationen Angst?",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es sieht so aus:\nIhre Angst kommt,\nweil das Publikum bei Ihrer Präsentation nicht mitmacht.\nDann denken Sie schlecht über sich selbst.\n\nWir können so vorgehen:\nWir schauen uns die schlechten Gedanken an.\nWir hinterfragen die schlechten Gedanken.\nWir überlegen uns auch,\nwie Sie bei der Präsentation besser konzentriert bleiben.\nUnd wie Sie mehr Selbstvertrauen haben.\n\nFrage:\nGibt es eine bestimmte Präsentation,\nbei der die Angst stärker ist?\nOder haben Sie bei allen Präsentationen Angst?",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "182977": {
+  "final": "Es ist wichtig: In solchen Situationen solltest du andere Sichtweisen bedenken.\n\nManchmal denken Leute: Die anderen mögen mich nicht. Aber vielleicht wollen sie nur Rücksicht nehmen. Und sie sagen nicht, was sie nicht mögen.\n\nWir können suchen: Gibt es Beweise, die das bestätigen? Gibt es Beweise, die das widerlegen? Wir können auch suchen: Gibt es Zeichen, dass sie dich mögen?\n\nDenk daran: Deine Gedanken beeinflussen deine Gefühle. Deine Gedanken beeinflussen dein Wohlbefinden. Deshalb ist es wichtig: Hinterfrage negative Gedanken.",
+  "final_round": 0,
+  "first_draft": "Es ist wichtig:\nIn solchen Situationen solltest du andere Sichtweisen bedenken.\n\nManchmal denken Leute:\nDie anderen mögen mich nicht.\nAber vielleicht wollen sie nur Rücksicht nehmen.\nUnd sie sagen nicht, was sie nicht mögen.\n\nWir können suchen:\nGibt es Beweise, die das bestätigen?\nGibt es Beweise, die das widerlegen?\nWir können auch suchen:\nGibt es Zeichen, dass sie dich mögen?\n\nDenk daran:\nDeine Gedanken beeinflussen deine Gefühle.\nDeine Gedanken beeinflussen dein Wohlbefinden.\nDeshalb ist es wichtig:\nHinterfrage negative Gedanken.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es ist wichtig:\nIn solchen Situationen solltest du andere Sichtweisen bedenken.\n\nManchmal denken Leute:\nDie anderen mögen mich nicht.\nAber vielleicht wollen sie nur Rücksicht nehmen.\nUnd sie sagen nicht, was sie nicht mögen.\n\nWir können suchen:\nGibt es Beweise, die das bestätigen?\nGibt es Beweise, die das widerlegen?\nWir können auch suchen:\nGibt es Zeichen, dass sie dich mögen?\n\nDenk daran:\nDeine Gedanken beeinflussen deine Gefühle.\nDeine Gedanken beeinflussen dein Wohlbefinden.\nDeshalb ist es wichtig:\nHinterfrage negative Gedanken.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "183115": {
+  "final": "Es ist normal, dass Menschen verschiedene Meinungen haben.\n\nMan kann über Themen reden. Dann versteht man vielleicht mehr.\n\nManchmal macht das Reden Stress. Dann sollst du gut zuhören. Du kannst auch deine Meinung sagen. Aber bleib ruhig und freundlich.\n\nWas bedeutet das für deine Beziehungen?",
+  "final_round": 0,
+  "first_draft": "Es ist normal,\ndass Menschen verschiedene Meinungen haben.\n\nMan kann über Themen reden.\nDann versteht man vielleicht mehr.\n\nManchmal macht das Reden Stress.\nDann sollst du gut zuhören.\nDu kannst auch deine Meinung sagen.\nAber bleib ruhig und freundlich.\n\nWas bedeutet das für deine Beziehungen?",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es ist normal,\ndass Menschen verschiedene Meinungen haben.\n\nMan kann über Themen reden.\nDann versteht man vielleicht mehr.\n\nManchmal macht das Reden Stress.\nDann sollst du gut zuhören.\nDu kannst auch deine Meinung sagen.\nAber bleib ruhig und freundlich.\n\nWas bedeutet das für deine Beziehungen?",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "183537": {
+  "final": "Es kann schwer sein zu wissen, was in der Zukunft passiert. Aber du kannst überlegen: Welche Situationen kommen vielleicht im nächsten Monat? Wie willst du dann reagieren?\n\nWenn jemand schlecht über deine Mutter redet: Überlege, wie du das Problem anders lösen kannst. Ohne Gewalt.\n\nRedet und setzt euch durch. Das hilft oft besser bei Streit als Kämpfen.",
+  "final_round": 0,
+  "first_draft": "Es kann schwer sein zu wissen, was in der Zukunft passiert.\nAber du kannst überlegen:\nWelche Situationen kommen vielleicht im nächsten Monat?\nWie willst du dann reagieren?\n\nWenn jemand schlecht über deine Mutter redet:\nÜberlege, wie du das Problem anders lösen kannst.\nOhne Gewalt.\n\nRedet und setzt euch durch.\nDas hilft oft besser bei Streit als Kämpfen.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es kann schwer sein zu wissen, was in der Zukunft passiert.\nAber du kannst überlegen:\nWelche Situationen kommen vielleicht im nächsten Monat?\nWie willst du dann reagieren?\n\nWenn jemand schlecht über deine Mutter redet:\nÜberlege, wie du das Problem anders lösen kannst.\nOhne Gewalt.\n\nRedet und setzt euch durch.\nDas hilft oft besser bei Streit als Kämpfen.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "183123": {
+  "final": "Es ist wichtig: Du siehst deine Gefühle. Die Gefühle sind Wut und Ärger. Du verstehst die Gefühle.\n\nDeine Gefühle kommen vielleicht von deinen Erlebnissen mit deinem Ex-Mann.\n\nNimm dir Zeit. Denk nach: Warum hast du diese Gefühle? Wie kannst du die Gefühle gut verarbeiten?\n\nWir können zusammen überlegen: Wie kannst du mit den Gefühlen umgehen? Was löst die Gefühle aus?\n\nWenn du willst.",
+  "final_round": 0,
+  "first_draft": "Es ist wichtig:\nDu siehst deine Gefühle.\nDie Gefühle sind Wut und Ärger.\nDu verstehst die Gefühle.\n\nDeine Gefühle kommen vielleicht von deinen Erlebnissen mit deinem Ex-Mann.\n\nNimm dir Zeit.\nDenk nach:\nWarum hast du diese Gefühle?\nWie kannst du die Gefühle gut verarbeiten?\n\nWir können zusammen überlegen:\nWie kannst du mit den Gefühlen umgehen?\nWas löst die Gefühle aus?\n\nWenn du willst.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es ist wichtig:\nDu siehst deine Gefühle.\nDie Gefühle sind Wut und Ärger.\nDu verstehst die Gefühle.\n\nDeine Gefühle kommen vielleicht von deinen Erlebnissen mit deinem Ex-Mann.\n\nNimm dir Zeit.\nDenk nach:\nWarum hast du diese Gefühle?\nWie kannst du die Gefühle gut verarbeiten?\n\nWir können zusammen überlegen:\nWie kannst du mit den Gefühlen umgehen?\nWas löst die Gefühle aus?\n\nWenn du willst.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "183145": {
+  "final": "Es ist normal: Menschen haben Angst, wenn sie denken: Andere beurteilen mich.\n\nAber: Jeder beurteilt andere manchmal. Das ist auch normal.\n\nWichtig ist: Denk an das, was du selbst machen kannst. Zum Beispiel: - Wie du dich vorbereitest. - Was du tust.\n\nDenk nicht zu viel daran, was andere über dich denken.\n\nKonzentriere dich auf deine Aufgabe. Erinnere dich: Du kannst viel.\n\nDu kannst auch Hilfe holen. Zum Beispiel: - Geh zu einer Beratung. - Geh in eine Selbsthilfe-Gruppe.\n\nSo kannst du deine Angst besser bewältigen.",
+  "final_round": 0,
+  "first_draft": "Es ist normal:\nMenschen haben Angst,\nwenn sie denken:\nAndere beurteilen mich.\n\nAber:\nJeder beurteilt andere manchmal.\nDas ist auch normal.\n\nWichtig ist:\nDenk an das,\nwas du selbst machen kannst.\nZum Beispiel:\n- Wie du dich vorbereitest.\n- Was du tust.\n\nDenk nicht zu viel daran,\nwas andere über dich denken.\n\nKonzentriere dich auf deine Aufgabe.\nErinnere dich:\nDu kannst viel.\n\nDu kannst auch Hilfe holen.\nZum Beispiel:\n- Geh zu einer Beratung.\n- Geh in eine Selbsthilfe-Gruppe.\n\nSo kannst du deine Angst besser bewältigen.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es ist normal:\nMenschen haben Angst,\nwenn sie denken:\nAndere beurteilen mich.\n\nAber:\nJeder beurteilt andere manchmal.\nDas ist auch normal.\n\nWichtig ist:\nDenk an das,\nwas du selbst machen kannst.\nZum Beispiel:\n- Wie du dich vorbereitest.\n- Was du tust.\n\nDenk nicht zu viel daran,\nwas andere über dich denken.\n\nKonzentriere dich auf deine Aufgabe.\nErinnere dich:\nDu kannst viel.\n\nDu kannst auch Hilfe holen.\nZum Beispiel:\n- Geh zu einer Beratung.\n- Geh in eine Selbsthilfe-Gruppe.\n\nSo kannst du deine Angst besser bewältigen.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "183957": {
+  "final": "Es klingt so: Du hast viel Stress. Der Stress überfordert dich. Der Stress ist nicht gut für deine Seele und deinen Körper.\n\nSo kannst du besser mit den Gefühlen umgehen: Teile große Aufgaben in kleine Schritte ein. Probiere Entspannung aus. Atme tief durch. Sei achtsam. Bleib in Kontakt mit Freunden oder Familie. Die Freunde oder Familie sollen dich unterstützen.\n\nWenn du dich überfordert fühlst: Denk an Dinge, die du schon gut geschafft hast. Nimm dir Zeit für dich selbst.\n\nWenn alles zu viel wird: Hol dir Hilfe von Fachleuten.",
+  "final_round": 0,
+  "first_draft": "Es klingt so:\nDu hast viel Stress.\nDer Stress überfordert dich.\nDer Stress ist nicht gut für deine Seele und deinen Körper.\n\nSo kannst du besser mit den Gefühlen umgehen:\nTeile große Aufgaben in kleine Schritte ein.\nProbiere Entspannung aus.\nAtme tief durch.\nSei achtsam.\nBleib in Kontakt mit Freunden oder Familie.\nDie Freunde oder Familie sollen dich unterstützen.\n\nWenn du dich überfordert fühlst:\nDenk an Dinge, die du schon gut geschafft hast.\nNimm dir Zeit für dich selbst.\n\nWenn alles zu viel wird:\nHol dir Hilfe von Fachleuten.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es klingt so:\nDu hast viel Stress.\nDer Stress überfordert dich.\nDer Stress ist nicht gut für deine Seele und deinen Körper.\n\nSo kannst du besser mit den Gefühlen umgehen:\nTeile große Aufgaben in kleine Schritte ein.\nProbiere Entspannung aus.\nAtme tief durch.\nSei achtsam.\nBleib in Kontakt mit Freunden oder Familie.\nDie Freunde oder Familie sollen dich unterstützen.\n\nWenn du dich überfordert fühlst:\nDenk an Dinge, die du schon gut geschafft hast.\nNimm dir Zeit für dich selbst.\n\nWenn alles zu viel wird:\nHol dir Hilfe von Fachleuten.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "184185": {
+  "final": "In dir gibt es vielleicht einen Kampf. Du willst deine Gefühle zeigen. Aber frühere Erlebnisse machen das schwer. Zum Beispiel bei Wut. Das ist normal. Du hast dann Wege gefunden, damit umzugehen.\n\nWenn dich Gefühle überfordern: Nimm dir Zeit. Schau dir die Gefühle langsam an. Denk offen darüber nach. So kannst du sie besser verstehen. Und du kannst sie besser verarbeiten.",
+  "final_round": 0,
+  "first_draft": "In dir gibt es vielleicht einen Kampf.\nDu willst deine Gefühle zeigen.\nAber frühere Erlebnisse machen das schwer.\nZum Beispiel bei Wut.\nDas ist normal.\nDu hast dann Wege gefunden, damit umzugehen.\n\nWenn dich Gefühle überfordern:\nNimm dir Zeit.\nSchau dir die Gefühle langsam an.\nDenk offen darüber nach.\nSo kannst du sie besser verstehen.\nUnd du kannst sie besser verarbeiten.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "In dir gibt es vielleicht einen Kampf.\nDu willst deine Gefühle zeigen.\nAber frühere Erlebnisse machen das schwer.\nZum Beispiel bei Wut.\nDas ist normal.\nDu hast dann Wege gefunden, damit umzugehen.\n\nWenn dich Gefühle überfordern:\nNimm dir Zeit.\nSchau dir die Gefühle langsam an.\nDenk offen darüber nach.\nSo kannst du sie besser verstehen.\nUnd du kannst sie besser verarbeiten.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "184061": {
+  "final": "Es ist normal, dass man Druck spürt. Man will Dankbarkeit aufschreiben. Aber denk daran: Am wichtigsten ist, was du damit meinst.\n\nMach dir keine Sorgen. Du musst nicht die perfekten Worte finden. Konzentriere dich auf deine Gefühle. Sag, was du wirklich fühlst. Zeig, dass du dankbar bist.\n\nSelbst wenn du keine Dankes-Karten schickst: Übe das Schreiben. Das hilft dir. Dann kannst du dich besser ausdrücken.",
+  "final_round": 0,
+  "first_draft": "Es ist normal, dass man Druck spürt.\nMan will Dankbarkeit aufschreiben.\nAber denk daran:\nAm wichtigsten ist, was du damit meinst.\n\nMach dir keine Sorgen.\nDu musst nicht die perfekten Worte finden.\nKonzentriere dich auf deine Gefühle.\nSag, was du wirklich fühlst.\nZeig, dass du dankbar bist.\n\nSelbst wenn du keine Dankes-Karten schickst:\nÜbe das Schreiben.\nDas hilft dir.\nDann kannst du dich besser ausdrücken.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es ist normal, dass man Druck spürt.\nMan will Dankbarkeit aufschreiben.\nAber denk daran:\nAm wichtigsten ist, was du damit meinst.\n\nMach dir keine Sorgen.\nDu musst nicht die perfekten Worte finden.\nKonzentriere dich auf deine Gefühle.\nSag, was du wirklich fühlst.\nZeig, dass du dankbar bist.\n\nSelbst wenn du keine Dankes-Karten schickst:\nÜbe das Schreiben.\nDas hilft dir.\nDann kannst du dich besser ausdrücken.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "184233": {
+  "final": "Es ist okay, wenn du nicht alles über Bisexualität weißt. Man lernt immer dazu.\n\nIch rate dir: Lies Artikel oder Bücher. Such dir eine Selbsthilfegruppe. So verstehst du Bisexualität besser.\n\nJeder Mensch ist anders. Jeder hat andere Gefühle und Erfahrungen. Das ist wichtig zu wissen. Und es ist wichtig, dass es Bisexualität gibt.\n\nHast du Fragen zu Bisexualität? Oder machst du dir Sorgen? Sag mir, was du wissen willst.",
+  "final_round": 0,
+  "first_draft": "Es ist okay,\nwenn du nicht alles über Bisexualität weißt.\nMan lernt immer dazu.\n\nIch rate dir:\nLies Artikel oder Bücher.\nSuch dir eine Selbsthilfegruppe.\nSo verstehst du Bisexualität besser.\n\nJeder Mensch ist anders.\nJeder hat andere Gefühle und Erfahrungen.\nDas ist wichtig zu wissen.\nUnd es ist wichtig,\ndass es Bisexualität gibt.\n\nHast du Fragen zu Bisexualität?\nOder machst du dir Sorgen?\nSag mir, was du wissen willst.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es ist okay,\nwenn du nicht alles über Bisexualität weißt.\nMan lernt immer dazu.\n\nIch rate dir:\nLies Artikel oder Bücher.\nSuch dir eine Selbsthilfegruppe.\nSo verstehst du Bisexualität besser.\n\nJeder Mensch ist anders.\nJeder hat andere Gefühle und Erfahrungen.\nDas ist wichtig zu wissen.\nUnd es ist wichtig,\ndass es Bisexualität gibt.\n\nHast du Fragen zu Bisexualität?\nOder machst du dir Sorgen?\nSag mir, was du wissen willst.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "184495": {
+  "final": "Ich verstehe dein Problem. Du hast eigene Wünsche. Die Gruppe hat Erwartungen an dich.\n\nEs ist wichtig: Die Gruppe braucht Mitglieder, die zufrieden sind. Nicht Mitglieder, die etwas bereuen.\n\nHör auf deine eigene Stimme. Achte auf deine Bedürfnisse. Das hilft auch der Gruppe.\n\nFinde ein Gleichgewicht. Deine Wünsche sind wichtig. Die Wünsche der Gruppe sind auch wichtig.",
+  "final_round": 0,
+  "first_draft": "Ich verstehe dein Problem.\nDu hast eigene Wünsche.\nDie Gruppe hat Erwartungen an dich.\n\nEs ist wichtig:\nDie Gruppe braucht Mitglieder, die zufrieden sind.\nNicht Mitglieder, die etwas bereuen.\n\nHör auf deine eigene Stimme.\nAchte auf deine Bedürfnisse.\nDas hilft auch der Gruppe.\n\nFinde ein Gleichgewicht.\nDeine Wünsche sind wichtig.\nDie Wünsche der Gruppe sind auch wichtig.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Ich verstehe dein Problem.\nDu hast eigene Wünsche.\nDie Gruppe hat Erwartungen an dich.\n\nEs ist wichtig:\nDie Gruppe braucht Mitglieder, die zufrieden sind.\nNicht Mitglieder, die etwas bereuen.\n\nHör auf deine eigene Stimme.\nAchte auf deine Bedürfnisse.\nDas hilft auch der Gruppe.\n\nFinde ein Gleichgewicht.\nDeine Wünsche sind wichtig.\nDie Wünsche der Gruppe sind auch wichtig.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "184727": {
+  "final": "Danke, dass Sie über die Geschichte und die Arbeit von Ihren Eltern erzählt haben. Ihre Eltern sind als Flüchtlinge aus Vietnam gekommen. Das war schwer für sie. Sie mussten überleben. Sie mussten für ihre große Familie sorgen. Deshalb haben sie immer sehr hart gearbeitet. Ihre Eltern haben auch Werte aus Vietnam mitgebracht. Diese Werte sind wichtig für die Familie. Und sie helfen, durchzuhalten.\n\nMöchten Sie mehr über die Arbeit von Ihren Eltern erzählen?",
+  "final_round": 0,
+  "first_draft": "Danke, dass Sie über die Geschichte und die Arbeit von Ihren Eltern erzählt haben.\nIhre Eltern sind als Flüchtlinge aus Vietnam gekommen.\nDas war schwer für sie.\nSie mussten überleben.\nSie mussten für ihre große Familie sorgen.\nDeshalb haben sie immer sehr hart gearbeitet.\nIhre Eltern haben auch Werte aus Vietnam mitgebracht.\nDiese Werte sind wichtig für die Familie.\nUnd sie helfen, durchzuhalten.\n\nMöchten Sie mehr über die Arbeit von Ihren Eltern erzählen?",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Danke, dass Sie über die Geschichte und die Arbeit von Ihren Eltern erzählt haben.\nIhre Eltern sind als Flüchtlinge aus Vietnam gekommen.\nDas war schwer für sie.\nSie mussten überleben.\nSie mussten für ihre große Familie sorgen.\nDeshalb haben sie immer sehr hart gearbeitet.\nIhre Eltern haben auch Werte aus Vietnam mitgebracht.\nDiese Werte sind wichtig für die Familie.\nUnd sie helfen, durchzuhalten.\n\nMöchten Sie mehr über die Arbeit von Ihren Eltern erzählen?",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "184637": {
+  "final": "Es ist normal, dass deine Gedanken bei der Meditation weggehen.\n\nWenn du merkst, dass deine Gedanken weg sind: Sei freundlich zu dir selbst. Hol deine Aufmerksamkeit langsam zurück zu deinem Atem. Beobachte deinen Atem weiter. Urteile nicht über deine Gedanken.\n\nEs geht nicht darum, dass keine Gedanken mehr kommen. Es geht darum: Du übst, dass du bei deinen Gedanken bleibst. Und dass du sie so annimmst, wie sie sind.",
+  "final_round": 0,
+  "first_draft": "Es ist normal,\ndass deine Gedanken bei der Meditation weggehen.\n\nWenn du merkst,\ndass deine Gedanken weg sind:\nSei freundlich zu dir selbst.\nHol deine Aufmerksamkeit langsam zurück zu deinem Atem.\nBeobachte deinen Atem weiter.\nUrteile nicht über deine Gedanken.\n\nEs geht nicht darum,\ndass keine Gedanken mehr kommen.\nEs geht darum:\nDu übst,\ndass du bei deinen Gedanken bleibst.\nUnd dass du sie so annimmst,\nwie sie sind.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es ist normal,\ndass deine Gedanken bei der Meditation weggehen.\n\nWenn du merkst,\ndass deine Gedanken weg sind:\nSei freundlich zu dir selbst.\nHol deine Aufmerksamkeit langsam zurück zu deinem Atem.\nBeobachte deinen Atem weiter.\nUrteile nicht über deine Gedanken.\n\nEs geht nicht darum,\ndass keine Gedanken mehr kommen.\nEs geht darum:\nDu übst,\ndass du bei deinen Gedanken bleibst.\nUnd dass du sie so annimmst,\nwie sie sind.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "185613": {
+  "final": "Manche Menschen schauen sehr viel fern. So wollen sie schlechte Gefühle loswerden. Das ist an einem Tag nicht schlimm. Aber du sollst überlegen: Warum habe ich diese Gefühle? Und: Wie kann ich besser damit umgehen?\n\nWenn du merkst: Ich schaue immer sehr viel fern. Oder: Ich vergesse meine Pflichten. Dann ist es gut, andere Lösungen zu suchen. Oder: Du kannst mit einem Berater reden. Der Berater hilft dir.",
+  "final_round": 0,
+  "first_draft": "Manche Menschen schauen sehr viel fern.\nSo wollen sie schlechte Gefühle loswerden.\nDas ist an einem Tag nicht schlimm.\nAber du sollst überlegen:\nWarum habe ich diese Gefühle?\nUnd:\nWie kann ich besser damit umgehen?\n\nWenn du merkst:\nIch schaue immer sehr viel fern.\nOder:\nIch vergesse meine Pflichten.\nDann ist es gut, andere Lösungen zu suchen.\nOder:\nDu kannst mit einem Berater reden.\nDer Berater hilft dir.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Manche Menschen schauen sehr viel fern.\nSo wollen sie schlechte Gefühle loswerden.\nDas ist an einem Tag nicht schlimm.\nAber du sollst überlegen:\nWarum habe ich diese Gefühle?\nUnd:\nWie kann ich besser damit umgehen?\n\nWenn du merkst:\nIch schaue immer sehr viel fern.\nOder:\nIch vergesse meine Pflichten.\nDann ist es gut, andere Lösungen zu suchen.\nOder:\nDu kannst mit einem Berater reden.\nDer Berater hilft dir.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "185875": {
+  "final": "Rückschläge in einem Bereich machen dich nicht zu einem Versager. Du hast deinen Job seit zwei Jahren. Das zeigt: Du hast Fähigkeiten. Es ist normal, dass es in Freundschaften oder anderen Bereichen Probleme gibt. Aber lass diese Probleme nicht dein ganzes Selbstwertgefühl bestimmen. Denk an deine Stärken und Erfolge. So siehst du dich selbst besser.",
+  "final_round": 0,
+  "first_draft": "Rückschläge in einem Bereich machen dich nicht zu einem Versager.\nDu hast deinen Job seit zwei Jahren.\nDas zeigt: Du hast Fähigkeiten.\nEs ist normal, dass es in Freundschaften oder anderen Bereichen Probleme gibt.\nAber lass diese Probleme nicht dein ganzes Selbstwertgefühl bestimmen.\nDenk an deine Stärken und Erfolge.\nSo siehst du dich selbst besser.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Rückschläge in einem Bereich machen dich nicht zu einem Versager.\nDu hast deinen Job seit zwei Jahren.\nDas zeigt: Du hast Fähigkeiten.\nEs ist normal, dass es in Freundschaften oder anderen Bereichen Probleme gibt.\nAber lass diese Probleme nicht dein ganzes Selbstwertgefühl bestimmen.\nDenk an deine Stärken und Erfolge.\nSo siehst du dich selbst besser.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "185867": {
+  "final": "Es klingt so: Sie haben vielleicht Probleme, Ihre Gefühle zu zeigen. Und Sie haben vielleicht Probleme, in Beziehungen schwach zu wirken.\n\nDas kann Probleme machen. Denn in einer Beziehung ist es wichtig, dass beide sich emotional unterstützt fühlen. Und dass beide sich verbunden fühlen.\n\nEs ist gut, dass Sie diese Muster erkennen. Das ist der erste Schritt für eine Veränderung.\n\nKönnen Sie sich an eine Situation erinnern? In dieser Situation war es schwer für Sie, Ihre Gefühle zu zeigen. Oder sich um jemanden zu kümmern. Wie hat sich das auf die Beziehung ausgewirkt?",
+  "final_round": 0,
+  "first_draft": "Es klingt so:\nSie haben vielleicht Probleme,\nIhre Gefühle zu zeigen.\nUnd Sie haben vielleicht Probleme,\nin Beziehungen schwach zu wirken.\n\nDas kann Probleme machen.\nDenn in einer Beziehung ist es wichtig,\ndass beide sich emotional unterstützt fühlen.\nUnd dass beide sich verbunden fühlen.\n\nEs ist gut,\ndass Sie diese Muster erkennen.\nDas ist der erste Schritt für eine Veränderung.\n\nKönnen Sie sich an eine Situation erinnern?\nIn dieser Situation war es schwer für Sie,\nIhre Gefühle zu zeigen.\nOder sich um jemanden zu kümmern.\nWie hat sich das auf die Beziehung ausgewirkt?",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es klingt so:\nSie haben vielleicht Probleme,\nIhre Gefühle zu zeigen.\nUnd Sie haben vielleicht Probleme,\nin Beziehungen schwach zu wirken.\n\nDas kann Probleme machen.\nDenn in einer Beziehung ist es wichtig,\ndass beide sich emotional unterstützt fühlen.\nUnd dass beide sich verbunden fühlen.\n\nEs ist gut,\ndass Sie diese Muster erkennen.\nDas ist der erste Schritt für eine Veränderung.\n\nKönnen Sie sich an eine Situation erinnern?\nIn dieser Situation war es schwer für Sie,\nIhre Gefühle zu zeigen.\nOder sich um jemanden zu kümmern.\nWie hat sich das auf die Beziehung ausgewirkt?",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "185973": {
+  "final": "Es klingt so: Sie hatten eine Panikattacke.\n\nBei einer Panikattacke atmen viele Menschen sehr schnell ein und aus. Das nennt man Hyperventilation. Dann fühlen Sie sich vielleicht angespannt. Sie können auch Hitzewallungen bekommen. Oder Kälteschauer. Oder ein Kribbeln im Körper.\n\nEs ist wichtig: Sie erkennen diese Symptome. Sie versuchen dann, Ihre Atmung zu kontrollieren.",
+  "final_round": 0,
+  "first_draft": "Es klingt so:\nSie hatten eine Panikattacke.\n\nBei einer Panikattacke atmen viele Menschen sehr schnell ein und aus.\nDas nennt man Hyperventilation.\nDann fühlen Sie sich vielleicht angespannt.\nSie können auch Hitzewallungen bekommen.\nOder Kälteschauer.\nOder ein Kribbeln im Körper.\n\nEs ist wichtig:\nSie erkennen diese Symptome.\nSie versuchen dann, Ihre Atmung zu kontrollieren.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es klingt so:\nSie hatten eine Panikattacke.\n\nBei einer Panikattacke atmen viele Menschen sehr schnell ein und aus.\nDas nennt man Hyperventilation.\nDann fühlen Sie sich vielleicht angespannt.\nSie können auch Hitzewallungen bekommen.\nOder Kälteschauer.\nOder ein Kribbeln im Körper.\n\nEs ist wichtig:\nSie erkennen diese Symptome.\nSie versuchen dann, Ihre Atmung zu kontrollieren.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "186289": {
+  "final": "Es ist normal: Junge Leute haben oft Streit mit ihren Eltern. Oder sie fragen sich: Müssen wir immer auf unsere Eltern hören?\n\nAber denken Sie daran: Redet offen miteinander. Versucht, euch zu verstehen. So bleibt die Beziehung zu Ihren Eltern gut.\n\nSagen Sie, was Sie denken und fühlen. Aber machen Sie das mit Respekt. Hören Sie auch zu, was Ihre Eltern sagen.\n\nDas hilft: Ihre Beziehung wird besser. Sie bauen mehr Vertrauen und Respekt auf.",
+  "final_round": 0,
+  "first_draft": "Es ist normal:\nJunge Leute haben oft Streit mit ihren Eltern.\nOder sie fragen sich:\nMüssen wir immer auf unsere Eltern hören?\n\nAber denken Sie daran:\nRedet offen miteinander.\nVersucht, euch zu verstehen.\nSo bleibt die Beziehung zu Ihren Eltern gut.\n\nSagen Sie, was Sie denken und fühlen.\nAber machen Sie das mit Respekt.\nHören Sie auch zu, was Ihre Eltern sagen.\n\nDas hilft:\nIhre Beziehung wird besser.\nSie bauen mehr Vertrauen und Respekt auf.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es ist normal:\nJunge Leute haben oft Streit mit ihren Eltern.\nOder sie fragen sich:\nMüssen wir immer auf unsere Eltern hören?\n\nAber denken Sie daran:\nRedet offen miteinander.\nVersucht, euch zu verstehen.\nSo bleibt die Beziehung zu Ihren Eltern gut.\n\nSagen Sie, was Sie denken und fühlen.\nAber machen Sie das mit Respekt.\nHören Sie auch zu, was Ihre Eltern sagen.\n\nDas hilft:\nIhre Beziehung wird besser.\nSie bauen mehr Vertrauen und Respekt auf.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "187031": {
+  "final": "Es klingt so: Alan hat noch Gefühle für seinen Vater. Diese Gefühle können beeinflussen, wie er deine Wut sieht.\n\nRedet ruhig und offen über die Situation. Sagt, was ihr fühlt. Macht keine Vorwürfe. So wird das Reden und Verstehen besser.\n\nFrag Alan nach seinen Erfahrungen mit seinem Vater. So verstehst du besser, warum er so denkt. Ihr könnt dann zusammen überlegen, was euch hilft.",
+  "final_round": 0,
+  "first_draft": "Es klingt so:\nAlan hat noch Gefühle für seinen Vater.\nDiese Gefühle können beeinflussen,\nwie er deine Wut sieht.\n\nRedet ruhig und offen über die Situation.\nSagt, was ihr fühlt.\nMacht keine Vorwürfe.\nSo wird das Reden und Verstehen besser.\n\nFrag Alan nach seinen Erfahrungen mit seinem Vater.\nSo verstehst du besser,\nwarum er so denkt.\nIhr könnt dann zusammen überlegen,\nwas euch hilft.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es klingt so:\nAlan hat noch Gefühle für seinen Vater.\nDiese Gefühle können beeinflussen,\nwie er deine Wut sieht.\n\nRedet ruhig und offen über die Situation.\nSagt, was ihr fühlt.\nMacht keine Vorwürfe.\nSo wird das Reden und Verstehen besser.\n\nFrag Alan nach seinen Erfahrungen mit seinem Vater.\nSo verstehst du besser,\nwarum er so denkt.\nIhr könnt dann zusammen überlegen,\nwas euch hilft.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "187137": {
+  "final": "Es ist wichtig: Eine Sucht durch eine andere Sucht zu ersetzen, ist vielleicht keine gute Lösung. Denn das kann neue Probleme machen.\n\nTrinken Sie zum Beispiel nicht Alkohol. Suchen Sie stattdessen gesunde Wege, um mit Stress umzugehen.\n\nWenn Sie Angst haben, dass Drogen oder Alkohol Ihre Arbeit beeinträchtigen: Sprechen Sie über diese Probleme. Holen Sie sich Hilfe oder Behandlung. So geht es Ihnen besser.",
+  "final_round": 0,
+  "first_draft": "Es ist wichtig:\nEine Sucht durch eine andere Sucht zu ersetzen,\nist vielleicht keine gute Lösung.\nDenn das kann neue Probleme machen.\n\nTrinken Sie zum Beispiel nicht Alkohol.\nSuchen Sie stattdessen gesunde Wege,\num mit Stress umzugehen.\n\nWenn Sie Angst haben,\ndass Drogen oder Alkohol Ihre Arbeit beeinträchtigen:\nSprechen Sie über diese Probleme.\nHolen Sie sich Hilfe oder Behandlung.\nSo geht es Ihnen besser.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es ist wichtig:\nEine Sucht durch eine andere Sucht zu ersetzen,\nist vielleicht keine gute Lösung.\nDenn das kann neue Probleme machen.\n\nTrinken Sie zum Beispiel nicht Alkohol.\nSuchen Sie stattdessen gesunde Wege,\num mit Stress umzugehen.\n\nWenn Sie Angst haben,\ndass Drogen oder Alkohol Ihre Arbeit beeinträchtigen:\nSprechen Sie über diese Probleme.\nHolen Sie sich Hilfe oder Behandlung.\nSo geht es Ihnen besser.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "186945": {
+  "final": "Es klingt so: Sie haben Probleme mit Gedanken, die immer wieder kommen. Und Sie können sich schlecht konzentrieren.\n\nEs ist gut, dass Sie schon Dinge ausprobiert haben. Zum Beispiel: Sie schreiben Ihre Ideen auf. Sie nutzen die Gedanken-Stopp-Methode.\n\nAber die Methoden helfen nicht ganz. Dann können wir andere Dinge ausprobieren.\n\nEine Möglichkeit ist Achtsamkeits-Meditation. Damit können Sie die Gedanken sehen, ohne sich darin zu verlieren.\n\nIch möchte wissen: Gibt es bestimmte Dinge, die diese Gedanken auslösen? Können wir die Dinge gemeinsam ändern?",
+  "final_round": 0,
+  "first_draft": "Es klingt so:\nSie haben Probleme mit Gedanken,\ndie immer wieder kommen.\nUnd Sie können sich schlecht konzentrieren.\n\nEs ist gut,\ndass Sie schon Dinge ausprobiert haben.\nZum Beispiel:\nSie schreiben Ihre Ideen auf.\nSie nutzen die Gedanken-Stopp-Methode.\n\nAber die Methoden helfen nicht ganz.\nDann können wir andere Dinge ausprobieren.\n\nEine Möglichkeit ist Achtsamkeits-Meditation.\nDamit können Sie die Gedanken sehen,\nohne sich darin zu verlieren.\n\nIch möchte wissen:\nGibt es bestimmte Dinge,\ndie diese Gedanken auslösen?\nKönnen wir die Dinge gemeinsam ändern?",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es klingt so:\nSie haben Probleme mit Gedanken,\ndie immer wieder kommen.\nUnd Sie können sich schlecht konzentrieren.\n\nEs ist gut,\ndass Sie schon Dinge ausprobiert haben.\nZum Beispiel:\nSie schreiben Ihre Ideen auf.\nSie nutzen die Gedanken-Stopp-Methode.\n\nAber die Methoden helfen nicht ganz.\nDann können wir andere Dinge ausprobieren.\n\nEine Möglichkeit ist Achtsamkeits-Meditation.\nDamit können Sie die Gedanken sehen,\nohne sich darin zu verlieren.\n\nIch möchte wissen:\nGibt es bestimmte Dinge,\ndie diese Gedanken auslösen?\nKönnen wir die Dinge gemeinsam ändern?",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "187699": {
+  "final": "Es ist normal, dass Jungen viel Energie haben. Besonders, wenn sie mit anderen Jungen zusammen sind.\n\nSie haben gesagt: Mein Sohn ist anders als andere Kinder in seinem Alter. Dann können Sie schauen, was los ist.\n\nVielleicht hat er ein Problem. Zum Beispiel ADHS oder Hyperaktivität.\n\nSie können das tun: Beobachten Sie Ihren Sohn noch mehr. Oder: Reden Sie mit einem Fachmann. Der Fachmann kann Ihnen helfen. Er versteht das Verhalten von Ihrem Sohn. Er gibt Ihnen Tipps.",
+  "final_round": 0,
+  "first_draft": "Es ist normal, dass Jungen viel Energie haben.\nBesonders, wenn sie mit anderen Jungen zusammen sind.\n\nSie haben gesagt:\nMein Sohn ist anders als andere Kinder in seinem Alter.\nDann können Sie schauen, was los ist.\n\nVielleicht hat er ein Problem.\nZum Beispiel ADHS oder Hyperaktivität.\n\nSie können das tun:\nBeobachten Sie Ihren Sohn noch mehr.\nOder: Reden Sie mit einem Fachmann.\nDer Fachmann kann Ihnen helfen.\nEr versteht das Verhalten von Ihrem Sohn.\nEr gibt Ihnen Tipps.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es ist normal, dass Jungen viel Energie haben.\nBesonders, wenn sie mit anderen Jungen zusammen sind.\n\nSie haben gesagt:\nMein Sohn ist anders als andere Kinder in seinem Alter.\nDann können Sie schauen, was los ist.\n\nVielleicht hat er ein Problem.\nZum Beispiel ADHS oder Hyperaktivität.\n\nSie können das tun:\nBeobachten Sie Ihren Sohn noch mehr.\nOder: Reden Sie mit einem Fachmann.\nDer Fachmann kann Ihnen helfen.\nEr versteht das Verhalten von Ihrem Sohn.\nEr gibt Ihnen Tipps.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "187585": {
+  "final": "Ihr Sohn hatte vielleicht beunruhigende Anzeichen. Das kann von zu viel Essen kommen. Oder von Essen, das er nicht kennt. Es kann auch eine Panikattacke gewesen sein. Bei einer Panikattacke kann man zum Beispiel Schmerzen in der Brust haben. Man kann auch schlecht atmen. Man kann sich auch kalt fühlen.\n\nAchten Sie darauf, ob das noch einmal passiert. Redet mit seinem Arzt darüber. Der Arzt kann prüfen, ob er noch mehr untersuchen muss. Oder ob er etwas tun muss.\n\nWenn es nur einmal passiert ist: Achten Sie darauf, dass Ihr Sohn ausgewogen isst. Und dass er Essen isst, das er kennt. So kann man vielleicht verhindern, dass es noch einmal passiert.",
+  "final_round": 0,
+  "first_draft": "Ihr Sohn hatte vielleicht beunruhigende Anzeichen.\nDas kann von zu viel Essen kommen.\nOder von Essen, das er nicht kennt.\nEs kann auch eine Panikattacke gewesen sein.\nBei einer Panikattacke kann man zum Beispiel Schmerzen in der Brust haben.\nMan kann auch schlecht atmen.\nMan kann sich auch kalt fühlen.\n\nAchten Sie darauf, ob das noch einmal passiert.\nRedet mit seinem Arzt darüber.\nDer Arzt kann prüfen, ob er noch mehr untersuchen muss.\nOder ob er etwas tun muss.\n\nWenn es nur einmal passiert ist:\nAchten Sie darauf, dass Ihr Sohn ausgewogen isst.\nUnd dass er Essen isst, das er kennt.\nSo kann man vielleicht verhindern, dass es noch einmal passiert.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Ihr Sohn hatte vielleicht beunruhigende Anzeichen.\nDas kann von zu viel Essen kommen.\nOder von Essen, das er nicht kennt.\nEs kann auch eine Panikattacke gewesen sein.\nBei einer Panikattacke kann man zum Beispiel Schmerzen in der Brust haben.\nMan kann auch schlecht atmen.\nMan kann sich auch kalt fühlen.\n\nAchten Sie darauf, ob das noch einmal passiert.\nRedet mit seinem Arzt darüber.\nDer Arzt kann prüfen, ob er noch mehr untersuchen muss.\nOder ob er etwas tun muss.\n\nWenn es nur einmal passiert ist:\nAchten Sie darauf, dass Ihr Sohn ausgewogen isst.\nUnd dass er Essen isst, das er kennt.\nSo kann man vielleicht verhindern, dass es noch einmal passiert.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "187639": {
+  "final": "Es ist klar, dass Sie sich vielleicht Sorgen machen. Sie machen sich Sorgen wegen der Vergangenheit von Ihrem Partner. Und Sie machen sich Sorgen, ob die Vergangenheit sein Verhalten beeinflusst.\n\nDie Familie von Ihrem Partner kann wichtig sein. Besonders, wenn es in der Familie psychische Probleme gab. Oder wenn jemand in der Familie Drogen oder Alkohol genommen hat.\n\nAber Ihr Partner kann auch stark sein. Er kann ehrgeizig sein. Das sind gute Eigenschaften. Vielleicht hat er gelernt, mit schwierigen Dingen aus seiner Vergangenheit umzugehen. Vielleicht hat er die Schwierigkeiten überwunden.\n\nRedet offen miteinander. Unterstützen Sie ihn dabei, gesund zu leben. Wenn Sie etwas beunruhigend finden, dann holen Sie sich Hilfe. Zögern Sie nicht, mit Fachleuten zu reden.",
+  "final_round": 0,
+  "first_draft": "Es ist klar, dass Sie sich vielleicht Sorgen machen.\nSie machen sich Sorgen wegen der Vergangenheit von Ihrem Partner.\nUnd Sie machen sich Sorgen, ob die Vergangenheit sein Verhalten beeinflusst.\n\nDie Familie von Ihrem Partner kann wichtig sein.\nBesonders, wenn es in der Familie psychische Probleme gab.\nOder wenn jemand in der Familie Drogen oder Alkohol genommen hat.\n\nAber Ihr Partner kann auch stark sein.\nEr kann ehrgeizig sein.\nDas sind gute Eigenschaften.\nVielleicht hat er gelernt, mit schwierigen Dingen aus seiner Vergangenheit umzugehen.\nVielleicht hat er die Schwierigkeiten überwunden.\n\nRedet offen miteinander.\nUnterstützen Sie ihn dabei, gesund zu leben.\nWenn Sie etwas beunruhigend finden, dann holen Sie sich Hilfe.\nZögern Sie nicht, mit Fachleuten zu reden.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es ist klar, dass Sie sich vielleicht Sorgen machen.\nSie machen sich Sorgen wegen der Vergangenheit von Ihrem Partner.\nUnd Sie machen sich Sorgen, ob die Vergangenheit sein Verhalten beeinflusst.\n\nDie Familie von Ihrem Partner kann wichtig sein.\nBesonders, wenn es in der Familie psychische Probleme gab.\nOder wenn jemand in der Familie Drogen oder Alkohol genommen hat.\n\nAber Ihr Partner kann auch stark sein.\nEr kann ehrgeizig sein.\nDas sind gute Eigenschaften.\nVielleicht hat er gelernt, mit schwierigen Dingen aus seiner Vergangenheit umzugehen.\nVielleicht hat er die Schwierigkeiten überwunden.\n\nRedet offen miteinander.\nUnterstützen Sie ihn dabei, gesund zu leben.\nWenn Sie etwas beunruhigend finden, dann holen Sie sich Hilfe.\nZögern Sie nicht, mit Fachleuten zu reden.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "187701": {
+  "final": "Es klingt so: Ihr Kind hat viel Energie. Vielleicht kann es sich auch schlecht konzentrieren.\n\nKinder sind unterschiedlich. Manche können gut zuhören. Manche haben viel Energie.\n\nAber: Wenn Sie sich Sorgen machen, dann beobachten Sie Ihr Kind. Wann ist es sehr aufmerksam? Wann ist es unruhig?\n\nSchreiben Sie auf, was Sie sehen. Dann reden Sie mit einem Kinderarzt. Oder mit einem Kinderpsychologen.\n\nDer Arzt oder Psychologe kann helfen. Er prüft: Hat Ihr Kind ein Problem? Zum Beispiel ADHS. Oder eine andere Störung beim Lernen oder Verhalten.\n\nDer Arzt oder Psychologe sagt Ihnen: Was kann man tun? Wie kann man Ihrem Kind helfen?",
+  "final_round": 0,
+  "first_draft": "Es klingt so:\nIhr Kind hat viel Energie.\nVielleicht kann es sich auch schlecht konzentrieren.\n\nKinder sind unterschiedlich.\nManche können gut zuhören.\nManche haben viel Energie.\n\nAber:\nWenn Sie sich Sorgen machen,\ndann beobachten Sie Ihr Kind.\nWann ist es sehr aufmerksam?\nWann ist es unruhig?\n\nSchreiben Sie auf, was Sie sehen.\nDann reden Sie mit einem Kinderarzt.\nOder mit einem Kinderpsychologen.\n\nDer Arzt oder Psychologe kann helfen.\nEr prüft:\nHat Ihr Kind ein Problem?\nZum Beispiel ADHS.\nOder eine andere Störung beim Lernen oder Verhalten.\n\nDer Arzt oder Psychologe sagt Ihnen:\nWas kann man tun?\nWie kann man Ihrem Kind helfen?",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es klingt so:\nIhr Kind hat viel Energie.\nVielleicht kann es sich auch schlecht konzentrieren.\n\nKinder sind unterschiedlich.\nManche können gut zuhören.\nManche haben viel Energie.\n\nAber:\nWenn Sie sich Sorgen machen,\ndann beobachten Sie Ihr Kind.\nWann ist es sehr aufmerksam?\nWann ist es unruhig?\n\nSchreiben Sie auf, was Sie sehen.\nDann reden Sie mit einem Kinderarzt.\nOder mit einem Kinderpsychologen.\n\nDer Arzt oder Psychologe kann helfen.\nEr prüft:\nHat Ihr Kind ein Problem?\nZum Beispiel ADHS.\nOder eine andere Störung beim Lernen oder Verhalten.\n\nDer Arzt oder Psychologe sagt Ihnen:\nWas kann man tun?\nWie kann man Ihrem Kind helfen?",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "187703": {
+  "final": "Ich finde es wichtig: Wir schauen uns an, warum Ihr Sohn so laut ist.\n\nEs kann verschiedene Gründe geben. Zum Beispiel: - Er will Aufmerksamkeit. - Er hört vielleicht nicht gut. - Er hat von Natur aus eine laute Stimme.\n\nBeobachten Sie: Kann er leise Stimmen hören? Kann er auf leise Stimmen reagieren? Falls nicht, gehen Sie mit ihm zu einem Arzt.\n\nIn der Zeit können Sie das machen: Loben Sie ihn, wenn er leise ist. Sagen Sie ihm: Achte darauf, wie laut du in verschiedenen Orten bist.",
+  "final_round": 0,
+  "first_draft": "Ich finde es wichtig:\nWir schauen uns an,\nwarum Ihr Sohn so laut ist.\n\nEs kann verschiedene Gründe geben.\nZum Beispiel:\n- Er will Aufmerksamkeit.\n- Er hört vielleicht nicht gut.\n- Er hat von Natur aus eine laute Stimme.\n\nBeobachten Sie:\nKann er leise Stimmen hören?\nKann er auf leise Stimmen reagieren?\nFalls nicht,\ngehen Sie mit ihm zu einem Arzt.\n\nIn der Zeit können Sie das machen:\nLoben Sie ihn,\nwenn er leise ist.\nSagen Sie ihm:\nAchte darauf,\nwie laut du in verschiedenen Orten bist.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Ich finde es wichtig:\nWir schauen uns an,\nwarum Ihr Sohn so laut ist.\n\nEs kann verschiedene Gründe geben.\nZum Beispiel:\n- Er will Aufmerksamkeit.\n- Er hört vielleicht nicht gut.\n- Er hat von Natur aus eine laute Stimme.\n\nBeobachten Sie:\nKann er leise Stimmen hören?\nKann er auf leise Stimmen reagieren?\nFalls nicht,\ngehen Sie mit ihm zu einem Arzt.\n\nIn der Zeit können Sie das machen:\nLoben Sie ihn,\nwenn er leise ist.\nSagen Sie ihm:\nAchte darauf,\nwie laut du in verschiedenen Orten bist.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "187705": {
+  "final": "Es klingt so: Ihr Sohn hat viel Stress. Er hat zu viel Verantwortung. Sein Leben ist chaotisch.\n\nIch bin Berater. Ich schlage vor: Er soll das Chaos in seinem Leben ordnen. Er soll seine Aufgaben in eine Reihenfolge bringen. Er soll Techniken lernen, die ihm helfen, ruhig zu werden. Er soll etwas gegen seine Schlafprobleme tun.\n\nWenn die Probleme bleiben: Er kann zu einem Psychologen oder Psychiater gehen. Der kann prüfen, was genau los ist.\n\nFrage: Fühlt sich Ihr Sohn wohl, wenn er mit Ihnen über seine Gefühle und Gedanken redet?",
+  "final_round": 0,
+  "first_draft": "Es klingt so:\nIhr Sohn hat viel Stress.\nEr hat zu viel Verantwortung.\nSein Leben ist chaotisch.\n\nIch bin Berater.\nIch schlage vor:\nEr soll das Chaos in seinem Leben ordnen.\nEr soll seine Aufgaben in eine Reihenfolge bringen.\nEr soll Techniken lernen, die ihm helfen, ruhig zu werden.\nEr soll etwas gegen seine Schlafprobleme tun.\n\nWenn die Probleme bleiben:\nEr kann zu einem Psychologen oder Psychiater gehen.\nDer kann prüfen, was genau los ist.\n\nFrage:\nFühlt sich Ihr Sohn wohl, wenn er mit Ihnen über seine Gefühle und Gedanken redet?",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es klingt so:\nIhr Sohn hat viel Stress.\nEr hat zu viel Verantwortung.\nSein Leben ist chaotisch.\n\nIch bin Berater.\nIch schlage vor:\nEr soll das Chaos in seinem Leben ordnen.\nEr soll seine Aufgaben in eine Reihenfolge bringen.\nEr soll Techniken lernen, die ihm helfen, ruhig zu werden.\nEr soll etwas gegen seine Schlafprobleme tun.\n\nWenn die Probleme bleiben:\nEr kann zu einem Psychologen oder Psychiater gehen.\nDer kann prüfen, was genau los ist.\n\nFrage:\nFühlt sich Ihr Sohn wohl, wenn er mit Ihnen über seine Gefühle und Gedanken redet?",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "187723": {
+  "final": "Es ist gut, wenn Sie das Verhalten von Ihrem Sohn beobachten. So können Sie die Gründe dafür verstehen.\n\nAus dem, was Sie erzählt haben, kann es sein: Die Wut von Ihrem Sohn hängt mit Ihren kritischen Sätzen zusammen. Aber wir wissen nicht genau, ob ADHS ein Grund ist. Dafür brauchen wir eine genaue Prüfung.\n\nSie sollten mit einem Experten reden. Der Experte hilft Ihnen. Er prüft das Verhalten von Ihrem Sohn. Er gibt Ihnen Tipps für die Probleme.",
+  "final_round": 0,
+  "first_draft": "Es ist gut, wenn Sie das Verhalten von Ihrem Sohn beobachten.\nSo können Sie die Gründe dafür verstehen.\n\nAus dem, was Sie erzählt haben, kann es sein:\nDie Wut von Ihrem Sohn hängt mit Ihren kritischen Sätzen zusammen.\nAber wir wissen nicht genau, ob ADHS ein Grund ist.\nDafür brauchen wir eine genaue Prüfung.\n\nSie sollten mit einem Experten reden.\nDer Experte hilft Ihnen.\nEr prüft das Verhalten von Ihrem Sohn.\nEr gibt Ihnen Tipps für die Probleme.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es ist gut, wenn Sie das Verhalten von Ihrem Sohn beobachten.\nSo können Sie die Gründe dafür verstehen.\n\nAus dem, was Sie erzählt haben, kann es sein:\nDie Wut von Ihrem Sohn hängt mit Ihren kritischen Sätzen zusammen.\nAber wir wissen nicht genau, ob ADHS ein Grund ist.\nDafür brauchen wir eine genaue Prüfung.\n\nSie sollten mit einem Experten reden.\nDer Experte hilft Ihnen.\nEr prüft das Verhalten von Ihrem Sohn.\nEr gibt Ihnen Tipps für die Probleme.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "187789": {
+  "final": "Es ist wichtig: Du spürst deine Gefühle. Du nimmst deine Gefühle ernst.\n\nAber: Du kannst selbst bestimmen, wie du reagierst. Du kannst selbst bestimmen, was du fühlst.\n\nÜberlege noch mal: Was will dein Chef? Was kann dein Chef?\n\nDenk daran: Wenn du wütend bist, kannst du nicht gut nachdenken. Dann wird die Situation nicht besser.\n\nMach eine Pause. Überlege: Wie kannst du mit deinem Chef reden? So dass es gut wird.",
+  "final_round": 0,
+  "first_draft": "Es ist wichtig:\nDu spürst deine Gefühle.\nDu nimmst deine Gefühle ernst.\n\nAber:\nDu kannst selbst bestimmen,\nwie du reagierst.\nDu kannst selbst bestimmen,\nwas du fühlst.\n\nÜberlege noch mal:\nWas will dein Chef?\nWas kann dein Chef?\n\nDenk daran:\nWenn du wütend bist,\nkannst du nicht gut nachdenken.\nDann wird die Situation nicht besser.\n\nMach eine Pause.\nÜberlege:\nWie kannst du mit deinem Chef reden?\nSo dass es gut wird.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es ist wichtig:\nDu spürst deine Gefühle.\nDu nimmst deine Gefühle ernst.\n\nAber:\nDu kannst selbst bestimmen,\nwie du reagierst.\nDu kannst selbst bestimmen,\nwas du fühlst.\n\nÜberlege noch mal:\nWas will dein Chef?\nWas kann dein Chef?\n\nDenk daran:\nWenn du wütend bist,\nkannst du nicht gut nachdenken.\nDann wird die Situation nicht besser.\n\nMach eine Pause.\nÜberlege:\nWie kannst du mit deinem Chef reden?\nSo dass es gut wird.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "187791": {
+  "final": "Deine Wut kommt vielleicht daher: Du hast Angst, dass andere Recht haben. Das könnte dein Selbstvertrauen verunsichern.\n\nKonzentriere dich nicht darauf, ob sie Recht haben. Frage dich: Habe ich Gedanken, die nicht richtig sind? Hinterfrage diese Gedanken.\n\nVersuche, offener zu denken. Es ist okay, wenn man mal Unrecht hat. Das gehört zum Lernen dazu.",
+  "final_round": 0,
+  "first_draft": "Deine Wut kommt vielleicht daher:\nDu hast Angst, dass andere Recht haben.\nDas könnte dein Selbstvertrauen verunsichern.\n\nKonzentriere dich nicht darauf, ob sie Recht haben.\nFrage dich:\nHabe ich Gedanken, die nicht richtig sind?\nHinterfrage diese Gedanken.\n\nVersuche, offener zu denken.\nEs ist okay, wenn man mal Unrecht hat.\nDas gehört zum Lernen dazu.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Deine Wut kommt vielleicht daher:\nDu hast Angst, dass andere Recht haben.\nDas könnte dein Selbstvertrauen verunsichern.\n\nKonzentriere dich nicht darauf, ob sie Recht haben.\nFrage dich:\nHabe ich Gedanken, die nicht richtig sind?\nHinterfrage diese Gedanken.\n\nVersuche, offener zu denken.\nEs ist okay, wenn man mal Unrecht hat.\nDas gehört zum Lernen dazu.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "187809": {
+  "final": "Es ist wichtig: Handlungen von Menschen und die Menschen selbst sind nicht dasselbe.\n\nDu darfst Handlungen nicht mögen. Aber sag nicht: Die Person ist schlecht.\n\nArbeite erst an deinen Gefühlen. Zum Beispiel: Angst oder Wut.\n\nWenn du deine Gefühle besser kontrollierst, überlege: Kann ich der Person helfen? Damit sie die Situation besser versteht. Oder damit sie bessere Entscheidungen trifft.\n\nDenk daran: Auch Chefs können sich ändern. Aber es fängt bei uns an. Bei unseren Reaktionen. Und bei unserer Sichtweise.",
+  "final_round": 0,
+  "first_draft": "Es ist wichtig:\nHandlungen von Menschen und die Menschen selbst sind nicht dasselbe.\n\nDu darfst Handlungen nicht mögen.\nAber sag nicht:\nDie Person ist schlecht.\n\nArbeite erst an deinen Gefühlen.\nZum Beispiel:\nAngst oder Wut.\n\nWenn du deine Gefühle besser kontrollierst,\nüberlege:\nKann ich der Person helfen?\nDamit sie die Situation besser versteht.\nOder damit sie bessere Entscheidungen trifft.\n\nDenk daran:\nAuch Chefs können sich ändern.\nAber es fängt bei uns an.\nBei unseren Reaktionen.\nUnd bei unserer Sichtweise.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es ist wichtig:\nHandlungen von Menschen und die Menschen selbst sind nicht dasselbe.\n\nDu darfst Handlungen nicht mögen.\nAber sag nicht:\nDie Person ist schlecht.\n\nArbeite erst an deinen Gefühlen.\nZum Beispiel:\nAngst oder Wut.\n\nWenn du deine Gefühle besser kontrollierst,\nüberlege:\nKann ich der Person helfen?\nDamit sie die Situation besser versteht.\nOder damit sie bessere Entscheidungen trifft.\n\nDenk daran:\nAuch Chefs können sich ändern.\nAber es fängt bei uns an.\nBei unseren Reaktionen.\nUnd bei unserer Sichtweise.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "188307": {
+  "final": "Es klingt so: In dir ist eine Stimme. Diese Stimme sagt: Du bist nicht gut genug. Du bist nicht wichtig.\n\nWir machen jetzt eine Übung. Du redest mit dieser Stimme. Und du redest mit deinem echten Ich.\n\nDie Übung hilft dir. Du verstehst dann besser: Wie die Stimme und dein echtes Ich zusammenhängen.\n\nAm Ende siehst du dich vielleicht anders. Du bist dann freundlicher zu dir. Du akzeptierst dich mehr.",
+  "final_round": 0,
+  "first_draft": "Es klingt so:\nIn dir ist eine Stimme.\nDiese Stimme sagt:\nDu bist nicht gut genug.\nDu bist nicht wichtig.\n\nWir machen jetzt eine Übung.\nDu redest mit dieser Stimme.\nUnd du redest mit deinem echten Ich.\n\nDie Übung hilft dir.\nDu verstehst dann besser:\nWie die Stimme und dein echtes Ich zusammenhängen.\n\nAm Ende siehst du dich vielleicht anders.\nDu bist dann freundlicher zu dir.\nDu akzeptierst dich mehr.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es klingt so:\nIn dir ist eine Stimme.\nDiese Stimme sagt:\nDu bist nicht gut genug.\nDu bist nicht wichtig.\n\nWir machen jetzt eine Übung.\nDu redest mit dieser Stimme.\nUnd du redest mit deinem echten Ich.\n\nDie Übung hilft dir.\nDu verstehst dann besser:\nWie die Stimme und dein echtes Ich zusammenhängen.\n\nAm Ende siehst du dich vielleicht anders.\nDu bist dann freundlicher zu dir.\nDu akzeptierst dich mehr.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "188105": {
+  "final": "Für Berater und Therapeuten ist es wichtig: Sie sollen nicht nur ihre Arbeit besser machen. Sie sollen auch selbst wachsen.\n\nDie Veränderungen bei anderen passieren nicht nur durch das, was wir tun. Sondern auch durch das, wer wir sind.\n\nDeshalb sage ich jungen Beratern und Therapeuten: Arbeiten Sie an sich selbst. Achten Sie auf sich. Versuchen Sie, das selbst zu tun, was Sie anderen raten.\n\nDas hilft Ihnen: Sie können besser mit Klienten reden. Sie finden mehr Freiheit. Sie entdecken neue Wege. Nicht nur die alten Methoden sind wichtig.",
+  "final_round": 0,
+  "first_draft": "Für Berater und Therapeuten ist es wichtig:\nSie sollen nicht nur ihre Arbeit besser machen.\nSie sollen auch selbst wachsen.\n\nDie Veränderungen bei anderen passieren nicht nur durch das, was wir tun.\nSondern auch durch das, wer wir sind.\n\nDeshalb sage ich jungen Beratern und Therapeuten:\nArbeiten Sie an sich selbst.\nAchten Sie auf sich.\nVersuchen Sie, das selbst zu tun, was Sie anderen raten.\n\nDas hilft Ihnen:\nSie können besser mit Klienten reden.\nSie finden mehr Freiheit.\nSie entdecken neue Wege.\nNicht nur die alten Methoden sind wichtig.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Für Berater und Therapeuten ist es wichtig:\nSie sollen nicht nur ihre Arbeit besser machen.\nSie sollen auch selbst wachsen.\n\nDie Veränderungen bei anderen passieren nicht nur durch das, was wir tun.\nSondern auch durch das, wer wir sind.\n\nDeshalb sage ich jungen Beratern und Therapeuten:\nArbeiten Sie an sich selbst.\nAchten Sie auf sich.\nVersuchen Sie, das selbst zu tun, was Sie anderen raten.\n\nDas hilft Ihnen:\nSie können besser mit Klienten reden.\nSie finden mehr Freiheit.\nSie entdecken neue Wege.\nNicht nur die alten Methoden sind wichtig.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "188507": {
+  "final": "Es macht mich froh, dass die Therapie für Sie beide gut war. Manchmal geht es nicht immer nur vorwärts. Aber es ist wichtig, dass Sie kleine gute Schritte sehen.\n\nSie haben Ihre Angst vor Bindung überwunden. Sie haben einen Heiratsantrag gemacht. Das sind schon große Schritte.\n\nNutzen Sie weiter die Dinge, die Sie in der Therapie gelernt haben. So bleibt es gut. Und Ihre Beziehung wird stärker.",
+  "final_round": 0,
+  "first_draft": "Es macht mich froh, dass die Therapie für Sie beide gut war.\nManchmal geht es nicht immer nur vorwärts.\nAber es ist wichtig, dass Sie kleine gute Schritte sehen.\n\nSie haben Ihre Angst vor Bindung überwunden.\nSie haben einen Heiratsantrag gemacht.\nDas sind schon große Schritte.\n\nNutzen Sie weiter die Dinge, die Sie in der Therapie gelernt haben.\nSo bleibt es gut.\nUnd Ihre Beziehung wird stärker.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es macht mich froh, dass die Therapie für Sie beide gut war.\nManchmal geht es nicht immer nur vorwärts.\nAber es ist wichtig, dass Sie kleine gute Schritte sehen.\n\nSie haben Ihre Angst vor Bindung überwunden.\nSie haben einen Heiratsantrag gemacht.\nDas sind schon große Schritte.\n\nNutzen Sie weiter die Dinge, die Sie in der Therapie gelernt haben.\nSo bleibt es gut.\nUnd Ihre Beziehung wird stärker.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "188683": {
+  "final": "Ich verstehe Ihre Sorgen wegen Abschieden. Wir können über das Thema reden. Wir müssen kein Ende für unsere Gespräche festlegen.\n\nWichtig ist: Sie sollen Ihr persönliches Wachstum beenden. Sie sollen Ihre Gefühle wegen Abschieden anschauen.\n\nSo kann unsere Zusammenarbeit natürlich enden. Dann haben Sie ein Gefühl von Vollständigkeit. Und Sie freuen sich auf die Zukunft. Sie haben nicht das Gefühl, dass es plötzlich aufhört.",
+  "final_round": 0,
+  "first_draft": "Ich verstehe Ihre Sorgen wegen Abschieden.\nWir können über das Thema reden.\nWir müssen kein Ende für unsere Gespräche festlegen.\n\nWichtig ist:\nSie sollen Ihr persönliches Wachstum beenden.\nSie sollen Ihre Gefühle wegen Abschieden anschauen.\n\nSo kann unsere Zusammenarbeit natürlich enden.\nDann haben Sie ein Gefühl von Vollständigkeit.\nUnd Sie freuen sich auf die Zukunft.\nSie haben nicht das Gefühl, dass es plötzlich aufhört.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Ich verstehe Ihre Sorgen wegen Abschieden.\nWir können über das Thema reden.\nWir müssen kein Ende für unsere Gespräche festlegen.\n\nWichtig ist:\nSie sollen Ihr persönliches Wachstum beenden.\nSie sollen Ihre Gefühle wegen Abschieden anschauen.\n\nSo kann unsere Zusammenarbeit natürlich enden.\nDann haben Sie ein Gefühl von Vollständigkeit.\nUnd Sie freuen sich auf die Zukunft.\nSie haben nicht das Gefühl, dass es plötzlich aufhört.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "188655": {
+  "final": "Es ist okay, wenn Sie Angst haben, Ihre Wut zu zeigen. Denn Wut kann Sie vor emotionalem Schmerz schützen.\n\nSie haben schon gemerkt, dass Sie diese Angst haben. Das ist gut. Denn das zeigt, dass Sie sich selbst gut kennen. Das ist ein wichtiger Schritt, um das Problem zu lösen.\n\nEs kann helfen, wenn Sie herausfinden, warum Sie wütend sind. Dann können Sie lernen, besser mit Ihrer Wut umzugehen. So, dass Sie sich dabei nicht verletzlich fühlen.\n\nDenken Sie daran: Es ist ein langer Weg. Es ist okay, wenn Sie kleine Schritte machen.",
+  "final_round": 0,
+  "first_draft": "Es ist okay, wenn Sie Angst haben, Ihre Wut zu zeigen.\nDenn Wut kann Sie vor emotionalem Schmerz schützen.\n\nSie haben schon gemerkt, dass Sie diese Angst haben.\nDas ist gut.\nDenn das zeigt, dass Sie sich selbst gut kennen.\nDas ist ein wichtiger Schritt, um das Problem zu lösen.\n\nEs kann helfen, wenn Sie herausfinden, warum Sie wütend sind.\nDann können Sie lernen, besser mit Ihrer Wut umzugehen.\nSo, dass Sie sich dabei nicht verletzlich fühlen.\n\nDenken Sie daran:\nEs ist ein langer Weg.\nEs ist okay, wenn Sie kleine Schritte machen.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es ist okay, wenn Sie Angst haben, Ihre Wut zu zeigen.\nDenn Wut kann Sie vor emotionalem Schmerz schützen.\n\nSie haben schon gemerkt, dass Sie diese Angst haben.\nDas ist gut.\nDenn das zeigt, dass Sie sich selbst gut kennen.\nDas ist ein wichtiger Schritt, um das Problem zu lösen.\n\nEs kann helfen, wenn Sie herausfinden, warum Sie wütend sind.\nDann können Sie lernen, besser mit Ihrer Wut umzugehen.\nSo, dass Sie sich dabei nicht verletzlich fühlen.\n\nDenken Sie daran:\nEs ist ein langer Weg.\nEs ist okay, wenn Sie kleine Schritte machen.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "188663": {
+  "final": "Es klingt so: In deiner letzten Beziehung hast du viel Schmerz erlebt. Du hast dich betrogen gefühlt. Deshalb traust du dich jetzt nicht mehr so leicht, einer neuen Liebe zu vertrauen.\n\nDas ist normal. Nach so einer Erfahrung ist es okay, wenn du erstmal vorsichtig bist.\n\nVielleicht hilft es dir, wenn du über deine Gefühle redest. Du kannst zum Beispiel zu einer Therapie gehen. Dort kannst du deine Gefühle besser verstehen. Und du kannst langsam heilen.\n\nEs ist normal, dass du möchtest, dass andere dich verstehen. Es gibt Menschen, die deine Erfahrungen nachvollziehen können.",
+  "final_round": 0,
+  "first_draft": "Es klingt so:\nIn deiner letzten Beziehung hast du viel Schmerz erlebt.\nDu hast dich betrogen gefühlt.\nDeshalb traust du dich jetzt nicht mehr so leicht,\neiner neuen Liebe zu vertrauen.\n\nDas ist normal.\nNach so einer Erfahrung ist es okay,\nwenn du erstmal vorsichtig bist.\n\nVielleicht hilft es dir,\nwenn du über deine Gefühle redest.\nDu kannst zum Beispiel zu einer Therapie gehen.\nDort kannst du deine Gefühle besser verstehen.\nUnd du kannst langsam heilen.\n\nEs ist normal, dass du möchtest,\ndass andere dich verstehen.\nEs gibt Menschen,\ndie deine Erfahrungen nachvollziehen können.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es klingt so:\nIn deiner letzten Beziehung hast du viel Schmerz erlebt.\nDu hast dich betrogen gefühlt.\nDeshalb traust du dich jetzt nicht mehr so leicht,\neiner neuen Liebe zu vertrauen.\n\nDas ist normal.\nNach so einer Erfahrung ist es okay,\nwenn du erstmal vorsichtig bist.\n\nVielleicht hilft es dir,\nwenn du über deine Gefühle redest.\nDu kannst zum Beispiel zu einer Therapie gehen.\nDort kannst du deine Gefühle besser verstehen.\nUnd du kannst langsam heilen.\n\nEs ist normal, dass du möchtest,\ndass andere dich verstehen.\nEs gibt Menschen,\ndie deine Erfahrungen nachvollziehen können.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "188989": {
+  "final": "Es klingt so: Ihre Wut kommt vielleicht daher, wie Sie Situationen sehen und verarbeiten.\n\nEs ist ärgerlich, wenn Menschen unachtsam sind. Aber wir alle haben verschiedene Grenzen. Manche Dinge stören den einen mehr, den anderen weniger.\n\nSie können Ihre Wut besser kontrollieren. Dafür können Sie überlegen: Wie sehe ich die Situation? Und Sie können Achtsamkeit üben. Das hilft Ihnen, Ihre Gefühle zu steuern.\n\nGibt es Situationen, die Ihre Wut besonders stark machen?",
+  "final_round": 0,
+  "first_draft": "Es klingt so:\nIhre Wut kommt vielleicht daher,\nwie Sie Situationen sehen und verarbeiten.\n\nEs ist ärgerlich,\nwenn Menschen unachtsam sind.\nAber wir alle haben verschiedene Grenzen.\nManche Dinge stören den einen mehr,\nden anderen weniger.\n\nSie können Ihre Wut besser kontrollieren.\nDafür können Sie überlegen:\nWie sehe ich die Situation?\nUnd Sie können Achtsamkeit üben.\nDas hilft Ihnen,\nIhre Gefühle zu steuern.\n\nGibt es Situationen,\ndie Ihre Wut besonders stark machen?",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es klingt so:\nIhre Wut kommt vielleicht daher,\nwie Sie Situationen sehen und verarbeiten.\n\nEs ist ärgerlich,\nwenn Menschen unachtsam sind.\nAber wir alle haben verschiedene Grenzen.\nManche Dinge stören den einen mehr,\nden anderen weniger.\n\nSie können Ihre Wut besser kontrollieren.\nDafür können Sie überlegen:\nWie sehe ich die Situation?\nUnd Sie können Achtsamkeit üben.\nDas hilft Ihnen,\nIhre Gefühle zu steuern.\n\nGibt es Situationen,\ndie Ihre Wut besonders stark machen?",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "189201": {
+  "final": "Deine Sorgen sind Gedanken über Dinge, die jeden Tag passieren. Die Sorgen kommen in verschiedenen Situationen und zu verschiedenen Zeiten. Sie kommen jeden Tag wieder.\n\nManche Situationen lösen deine Sorgen aus. Wenn du wieder in so eine Situation kommst, kommen die Sorgen wieder. Die Sorgen und die Situationen hängen zusammen. Weil es immer wieder passiert, bleibt die Verbindung zwischen Situation und Sorge.",
+  "final_round": 0,
+  "first_draft": "Deine Sorgen sind Gedanken über Dinge,\ndie jeden Tag passieren.\nDie Sorgen kommen in verschiedenen Situationen\nund zu verschiedenen Zeiten.\nSie kommen jeden Tag wieder.\n\nManche Situationen lösen deine Sorgen aus.\nWenn du wieder in so eine Situation kommst,\nkommen die Sorgen wieder.\nDie Sorgen und die Situationen hängen zusammen.\nWeil es immer wieder passiert,\nbleibt die Verbindung zwischen Situation und Sorge.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Deine Sorgen sind Gedanken über Dinge,\ndie jeden Tag passieren.\nDie Sorgen kommen in verschiedenen Situationen\nund zu verschiedenen Zeiten.\nSie kommen jeden Tag wieder.\n\nManche Situationen lösen deine Sorgen aus.\nWenn du wieder in so eine Situation kommst,\nkommen die Sorgen wieder.\nDie Sorgen und die Situationen hängen zusammen.\nWeil es immer wieder passiert,\nbleibt die Verbindung zwischen Situation und Sorge.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "189511": {
+  "final": "Es ist normal: Man will aus alten Erlebnissen lernen. Dann geht es in Zukunft besser.\n\nDamit du nicht überrascht wirst, kannst du dir überlegen: Was hilft mir? Zum Beispiel: Gut zuhören. Sagen, was ich will und was nicht.\n\nDu kannst auch üben: Wie war die Situation? Was kann ich tun? Dann erkennst du schneller: So eine Situation kommt wieder. Und du weißt: So reagiere ich.",
+  "final_round": 0,
+  "first_draft": "Es ist normal:\nMan will aus alten Erlebnissen lernen.\nDann geht es in Zukunft besser.\n\nDamit du nicht überrascht wirst,\nkannst du dir überlegen:\nWas hilft mir?\nZum Beispiel:\nGut zuhören.\nSagen, was ich will und was nicht.\n\nDu kannst auch üben:\nWie war die Situation?\nWas kann ich tun?\nDann erkennst du schneller:\nSo eine Situation kommt wieder.\nUnd du weißt:\nSo reagiere ich.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es ist normal:\nMan will aus alten Erlebnissen lernen.\nDann geht es in Zukunft besser.\n\nDamit du nicht überrascht wirst,\nkannst du dir überlegen:\nWas hilft mir?\nZum Beispiel:\nGut zuhören.\nSagen, was ich will und was nicht.\n\nDu kannst auch üben:\nWie war die Situation?\nWas kann ich tun?\nDann erkennst du schneller:\nSo eine Situation kommt wieder.\nUnd du weißt:\nSo reagiere ich.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "189161": {
+  "final": "Viele Menschen mit Ess-Störungen oder Problemen mit ihrem Körper benutzen Spiegel auf eine besondere Weise. So wie Sie es machen.\n\nWenn Sie sich nur auf die Körper-Teile konzentrieren, die Ihnen nicht gefallen, kann das Ihr Bild von Ihrem Körper verändern.\n\nDas gleiche passiert bei Menschen mit Ängsten. Zum Beispiel bei Menschen, die Angst vor Spinnen haben.\n\nWir können zusammen überlegen, wie Sie eine bessere Beziehung zu Spiegeln bekommen. Und wie Sie Ihren Körper positiver sehen.\n\nWollen Sie über Situationen reden, in denen Sie das Problem haben?",
+  "final_round": 0,
+  "first_draft": "Viele Menschen mit Ess-Störungen oder Problemen mit ihrem Körper\nbenutzen Spiegel auf eine besondere Weise.\nSo wie Sie es machen.\n\nWenn Sie sich nur auf die Körper-Teile konzentrieren,\ndie Ihnen nicht gefallen,\nkann das Ihr Bild von Ihrem Körper verändern.\n\nDas gleiche passiert bei Menschen mit Ängsten.\nZum Beispiel bei Menschen, die Angst vor Spinnen haben.\n\nWir können zusammen überlegen,\nwie Sie eine bessere Beziehung zu Spiegeln bekommen.\nUnd wie Sie Ihren Körper positiver sehen.\n\nWollen Sie über Situationen reden,\nin denen Sie das Problem haben?",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Viele Menschen mit Ess-Störungen oder Problemen mit ihrem Körper\nbenutzen Spiegel auf eine besondere Weise.\nSo wie Sie es machen.\n\nWenn Sie sich nur auf die Körper-Teile konzentrieren,\ndie Ihnen nicht gefallen,\nkann das Ihr Bild von Ihrem Körper verändern.\n\nDas gleiche passiert bei Menschen mit Ängsten.\nZum Beispiel bei Menschen, die Angst vor Spinnen haben.\n\nWir können zusammen überlegen,\nwie Sie eine bessere Beziehung zu Spiegeln bekommen.\nUnd wie Sie Ihren Körper positiver sehen.\n\nWollen Sie über Situationen reden,\nin denen Sie das Problem haben?",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "189935": {
+  "final": "Es ist gut, dass du darüber nachdenkst. Du willst deine kreative Seite und deine praktische Seite in Einklang bringen.\n\nDu kannst nach Jobs suchen, bei denen du anderen hilfst. Gleichzeitig kannst du dabei kreativ sein.\n\nDu kannst auch in deiner Freizeit kreative Hobbys machen. So kannst du deine Kreativität ausleben.\n\nHast du schon Ideen oder Aktivitäten, die dir dabei helfen?",
+  "final_round": 0,
+  "first_draft": "Es ist gut, dass du darüber nachdenkst.\nDu willst deine kreative Seite und deine praktische Seite in Einklang bringen.\n\nDu kannst nach Jobs suchen, bei denen du anderen hilfst.\nGleichzeitig kannst du dabei kreativ sein.\n\nDu kannst auch in deiner Freizeit kreative Hobbys machen.\nSo kannst du deine Kreativität ausleben.\n\nHast du schon Ideen oder Aktivitäten, die dir dabei helfen?",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es ist gut, dass du darüber nachdenkst.\nDu willst deine kreative Seite und deine praktische Seite in Einklang bringen.\n\nDu kannst nach Jobs suchen, bei denen du anderen hilfst.\nGleichzeitig kannst du dabei kreativ sein.\n\nDu kannst auch in deiner Freizeit kreative Hobbys machen.\nSo kannst du deine Kreativität ausleben.\n\nHast du schon Ideen oder Aktivitäten, die dir dabei helfen?",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "190659": {
+  "final": "Sie haben das Muster jetzt gesehen. Welche von diesen beiden Erklärungen passt besser zu Ihrer Situation? Liegt es nur an der Arbeit? Oder gibt es noch etwas anderes in Ihrem Leben, das Ihre Gefühle beeinflusst?\n\nWenn Sie das andere beachten, können Sie die Ursache finden. Dann kommen wir vielleicht zu einer guten Lösung.",
+  "final_round": 0,
+  "first_draft": "Sie haben das Muster jetzt gesehen.\nWelche von diesen beiden Erklärungen passt besser zu Ihrer Situation?\nLiegt es nur an der Arbeit?\nOder gibt es noch etwas anderes in Ihrem Leben, das Ihre Gefühle beeinflusst?\n\nWenn Sie das andere beachten, können Sie die Ursache finden.\nDann kommen wir vielleicht zu einer guten Lösung.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Sie haben das Muster jetzt gesehen.\nWelche von diesen beiden Erklärungen passt besser zu Ihrer Situation?\nLiegt es nur an der Arbeit?\nOder gibt es noch etwas anderes in Ihrem Leben, das Ihre Gefühle beeinflusst?\n\nWenn Sie das andere beachten, können Sie die Ursache finden.\nDann kommen wir vielleicht zu einer guten Lösung.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "190693": {
+  "final": "Es sieht so aus: Nach einem großen Streit kommt bei dir eine ruhige Phase. Das passiert oft in Beziehungen. Manche nennen das die \"Honeymoon-Phase\".\n\nDenk darüber nach: Ist das gut so? Oder gibt es Probleme, die du lösen musst?\n\nGibt es Themen, die immer wieder Streit machen? Gibt es Probleme, die noch nicht gelöst sind?",
+  "final_round": 0,
+  "first_draft": "Es sieht so aus:\nNach einem großen Streit kommt bei dir eine ruhige Phase.\nDas passiert oft in Beziehungen.\nManche nennen das die \"Honeymoon-Phase\".\n\nDenk darüber nach:\nIst das gut so?\nOder gibt es Probleme, die du lösen musst?\n\nGibt es Themen, die immer wieder Streit machen?\nGibt es Probleme, die noch nicht gelöst sind?",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es sieht so aus:\nNach einem großen Streit kommt bei dir eine ruhige Phase.\nDas passiert oft in Beziehungen.\nManche nennen das die \"Honeymoon-Phase\".\n\nDenk darüber nach:\nIst das gut so?\nOder gibt es Probleme, die du lösen musst?\n\nGibt es Themen, die immer wieder Streit machen?\nGibt es Probleme, die noch nicht gelöst sind?",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "190441": {
+  "final": "Du schiebst oft Dinge auf. Erst wenn es dringend ist, machst du sie. Oder wenn jemand dich dazu bringt.\n\nViele Menschen machen das. Aber wenn du es erkennst, kannst du es ändern.\n\nTeile große Aufgaben in kleine Stücke. Setze dir selbst eine Zeit. Frage Freunde oder Familie um Hilfe. Sie können dich erinnern.\n\nWenn du immer noch Probleme hast: Hol dir Hilfe von einem Profi. Er kann mit dir über die Ursachen reden.",
+  "final_round": 0,
+  "first_draft": "Du schiebst oft Dinge auf.\nErst wenn es dringend ist, machst du sie.\nOder wenn jemand dich dazu bringt.\n\nViele Menschen machen das.\nAber wenn du es erkennst, kannst du es ändern.\n\nTeile große Aufgaben in kleine Stücke.\nSetze dir selbst eine Zeit.\nFrage Freunde oder Familie um Hilfe.\nSie können dich erinnern.\n\nWenn du immer noch Probleme hast:\nHol dir Hilfe von einem Profi.\nEr kann mit dir über die Ursachen reden.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Du schiebst oft Dinge auf.\nErst wenn es dringend ist, machst du sie.\nOder wenn jemand dich dazu bringt.\n\nViele Menschen machen das.\nAber wenn du es erkennst, kannst du es ändern.\n\nTeile große Aufgaben in kleine Stücke.\nSetze dir selbst eine Zeit.\nFrage Freunde oder Familie um Hilfe.\nSie können dich erinnern.\n\nWenn du immer noch Probleme hast:\nHol dir Hilfe von einem Profi.\nEr kann mit dir über die Ursachen reden.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "190743": {
+  "final": "Ich sage als Berater: Jeder kommt aus anderen Familien. Jeder hat andere Gedanken. Es ist gut, dass du ihre Meinung verstehst und respektierst.\n\nDu kannst versuchen: Finde Dinge, die ihr gemeinsam habt. Redet offen und freundlich über Missverständnisse.\n\nDenk daran: Gegenseitiges Verstehen braucht Zeit. Sei geduldig. Zeige deiner Familie weiterhin Liebe und Unterstützung.",
+  "final_round": 0,
+  "first_draft": "Ich sage als Berater:\nJeder kommt aus anderen Familien.\nJeder hat andere Gedanken.\nEs ist gut, dass du ihre Meinung verstehst und respektierst.\n\nDu kannst versuchen:\nFinde Dinge, die ihr gemeinsam habt.\nRedet offen und freundlich über Missverständnisse.\n\nDenk daran:\nGegenseitiges Verstehen braucht Zeit.\nSei geduldig.\nZeige deiner Familie weiterhin Liebe und Unterstützung.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Ich sage als Berater:\nJeder kommt aus anderen Familien.\nJeder hat andere Gedanken.\nEs ist gut, dass du ihre Meinung verstehst und respektierst.\n\nDu kannst versuchen:\nFinde Dinge, die ihr gemeinsam habt.\nRedet offen und freundlich über Missverständnisse.\n\nDenk daran:\nGegenseitiges Verstehen braucht Zeit.\nSei geduldig.\nZeige deiner Familie weiterhin Liebe und Unterstützung.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "190853": {
+  "final": "Ich bin Ihr Berater. Ich finde es gut, dass Sie verstehen, wann ich etwas nicht geheim halten kann.\n\nDas ist wichtig für uns beide. So können wir sicher und gut beraten.\n\nHaben Sie Fragen dazu? Dann sagen Sie mir das. Ich erkläre es Ihnen.\n\nUnser Ziel ist: Ich helfe Ihnen bei Ihren Problemen. Aber ich halte mich auch an die Regeln von meinem Beruf.",
+  "final_round": 0,
+  "first_draft": "Ich bin Ihr Berater.\nIch finde es gut,\ndass Sie verstehen,\nwann ich etwas nicht geheim halten kann.\n\nDas ist wichtig für uns beide.\nSo können wir sicher und gut beraten.\n\nHaben Sie Fragen dazu?\nDann sagen Sie mir das.\nIch erkläre es Ihnen.\n\nUnser Ziel ist:\nIch helfe Ihnen bei Ihren Problemen.\nAber ich halte mich auch an die Regeln von meinem Beruf.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Ich bin Ihr Berater.\nIch finde es gut,\ndass Sie verstehen,\nwann ich etwas nicht geheim halten kann.\n\nDas ist wichtig für uns beide.\nSo können wir sicher und gut beraten.\n\nHaben Sie Fragen dazu?\nDann sagen Sie mir das.\nIch erkläre es Ihnen.\n\nUnser Ziel ist:\nIch helfe Ihnen bei Ihren Problemen.\nAber ich halte mich auch an die Regeln von meinem Beruf.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "190807": {
+  "final": "Sie erleben vielleicht ein schlechtes Arbeitsumfeld. Sie fühlen sich dort ausgegrenzt, weil Sie aus einem anderen Land kommen.\n\nEs ist wichtig, dass Sie diese Gefühle ernst nehmen. Sie können mit Ihrem Chef oder der Personalabteilung darüber reden. Die sollen gegen Vorurteile etwas tun. Sie sollen dafür sorgen, dass alle fair behandelt werden.\n\nWenn es zu schwer für Sie wird, können Sie nach einer anderen Arbeit suchen. Dort sollen Sie sich wertvoll und respektiert fühlen.",
+  "final_round": 0,
+  "first_draft": "Sie erleben vielleicht ein schlechtes Arbeitsumfeld.\nSie fühlen sich dort ausgegrenzt, weil Sie aus einem anderen Land kommen.\n\nEs ist wichtig, dass Sie diese Gefühle ernst nehmen.\nSie können mit Ihrem Chef oder der Personalabteilung darüber reden.\nDie sollen gegen Vorurteile etwas tun.\nSie sollen dafür sorgen, dass alle fair behandelt werden.\n\nWenn es zu schwer für Sie wird, können Sie nach einer anderen Arbeit suchen.\nDort sollen Sie sich wertvoll und respektiert fühlen.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Sie erleben vielleicht ein schlechtes Arbeitsumfeld.\nSie fühlen sich dort ausgegrenzt, weil Sie aus einem anderen Land kommen.\n\nEs ist wichtig, dass Sie diese Gefühle ernst nehmen.\nSie können mit Ihrem Chef oder der Personalabteilung darüber reden.\nDie sollen gegen Vorurteile etwas tun.\nSie sollen dafür sorgen, dass alle fair behandelt werden.\n\nWenn es zu schwer für Sie wird, können Sie nach einer anderen Arbeit suchen.\nDort sollen Sie sich wertvoll und respektiert fühlen.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "190889": {
+  "final": "Es ist gut, dass du siehst: Es ist wichtig, sich seinen Problemen zu stellen. Und dass du Menschen hast, die dir helfen.\n\nManchmal fühlt es sich erstmal besser an, ein Problem zu vermeiden. Aber wenn du dich dem Problem stellst, kannst du daran wachsen. Du wirst stärker. Und du lernst dich selbst besser kennen.\n\nWenn dich ein Problem belastet, kannst du mir mehr darüber erzählen. Dann können wir zusammen überlegen, wie du es lösen kannst.",
+  "final_round": 0,
+  "first_draft": "Es ist gut, dass du siehst:\nEs ist wichtig, sich seinen Problemen zu stellen.\nUnd dass du Menschen hast, die dir helfen.\n\nManchmal fühlt es sich erstmal besser an, ein Problem zu vermeiden.\nAber wenn du dich dem Problem stellst, kannst du daran wachsen.\nDu wirst stärker.\nUnd du lernst dich selbst besser kennen.\n\nWenn dich ein Problem belastet, kannst du mir mehr darüber erzählen.\nDann können wir zusammen überlegen, wie du es lösen kannst.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es ist gut, dass du siehst:\nEs ist wichtig, sich seinen Problemen zu stellen.\nUnd dass du Menschen hast, die dir helfen.\n\nManchmal fühlt es sich erstmal besser an, ein Problem zu vermeiden.\nAber wenn du dich dem Problem stellst, kannst du daran wachsen.\nDu wirst stärker.\nUnd du lernst dich selbst besser kennen.\n\nWenn dich ein Problem belastet, kannst du mir mehr darüber erzählen.\nDann können wir zusammen überlegen, wie du es lösen kannst.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "190869": {
+  "final": "Es ist klar, dass Sie so fühlen. Sie vermissen Ihre Lieben. Das zeigt, wie sehr Sie sie mögen.\n\nAber Menschen können sich anpassen. Auch in schweren Zeiten. Sie können wachsen.\n\nWenn Sie immer für sie da sind, können sie nicht lernen, stark zu sein. Sie können nicht lernen, Dinge allein zu machen. Das ist nicht gut für sie.\n\nVertrauen Sie ihnen. Lassen Sie langsam los.\n\nWürde es Ihnen helfen, weniger Sorgen zu haben, wenn Sie ihnen mehr Chancen geben, Dinge allein zu machen?",
+  "final_round": 0,
+  "first_draft": "Es ist klar, dass Sie so fühlen.\nSie vermissen Ihre Lieben.\nDas zeigt, wie sehr Sie sie mögen.\n\nAber Menschen können sich anpassen.\nAuch in schweren Zeiten.\nSie können wachsen.\n\nWenn Sie immer für sie da sind,\nkönnen sie nicht lernen, stark zu sein.\nSie können nicht lernen, Dinge allein zu machen.\nDas ist nicht gut für sie.\n\nVertrauen Sie ihnen.\nLassen Sie langsam los.\n\nWürde es Ihnen helfen, weniger Sorgen zu haben,\nwenn Sie ihnen mehr Chancen geben,\nDinge allein zu machen?",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es ist klar, dass Sie so fühlen.\nSie vermissen Ihre Lieben.\nDas zeigt, wie sehr Sie sie mögen.\n\nAber Menschen können sich anpassen.\nAuch in schweren Zeiten.\nSie können wachsen.\n\nWenn Sie immer für sie da sind,\nkönnen sie nicht lernen, stark zu sein.\nSie können nicht lernen, Dinge allein zu machen.\nDas ist nicht gut für sie.\n\nVertrauen Sie ihnen.\nLassen Sie langsam los.\n\nWürde es Ihnen helfen, weniger Sorgen zu haben,\nwenn Sie ihnen mehr Chancen geben,\nDinge allein zu machen?",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "191385": {
+  "final": "Es ist okay, wenn du dich von Hass und schlechten Dingen überfordert fühlst. Aber denk daran: Es gibt auch viel Schönes um dich herum.\n\nEin gutes Gleichgewicht findest du, wenn du dir Zeit für dich nimmst. Konzentriere dich auf gute Erlebnisse und schöne Dinge im Leben.\n\nWenn du über deine Gefühle und Erlebnisse nachdenkst, verstehst du besser, wie schlechte Dinge und tiefe Gefühle zusammenhängen.",
+  "final_round": 0,
+  "first_draft": "Es ist okay, wenn du dich von Hass und schlechten Dingen überfordert fühlst.\nAber denk daran: Es gibt auch viel Schönes um dich herum.\n\nEin gutes Gleichgewicht findest du, wenn du dir Zeit für dich nimmst.\nKonzentriere dich auf gute Erlebnisse und schöne Dinge im Leben.\n\nWenn du über deine Gefühle und Erlebnisse nachdenkst, verstehst du besser, wie schlechte Dinge und tiefe Gefühle zusammenhängen.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es ist okay, wenn du dich von Hass und schlechten Dingen überfordert fühlst.\nAber denk daran: Es gibt auch viel Schönes um dich herum.\n\nEin gutes Gleichgewicht findest du, wenn du dir Zeit für dich nimmst.\nKonzentriere dich auf gute Erlebnisse und schöne Dinge im Leben.\n\nWenn du über deine Gefühle und Erlebnisse nachdenkst, verstehst du besser, wie schlechte Dinge und tiefe Gefühle zusammenhängen.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "191059": {
+  "final": "Es ist klar, dass Sie viel Druck spüren. Sie wollen als Vertreter von Ihrer Gruppe gut sein. Das Gefühl, doppelt so gut sein zu müssen, kann Stress machen. Manchmal fühlt man sich dann wie ein Betrüger.\n\nAber es ist wichtig: Erkennen Sie Ihre Erfolge an. Freuen Sie sich über Ihre Erfolge. Denken Sie daran: Sie sind mehr als nur Ihre Leistung.\n\nHaben Sie Ideen, wie Sie mit dem Druck umgehen können? Wie können Sie sich mehr auf Ihr eigenes Wachstum konzentrieren?",
+  "final_round": 0,
+  "first_draft": "Es ist klar, dass Sie viel Druck spüren.\nSie wollen als Vertreter von Ihrer Gruppe gut sein.\nDas Gefühl, doppelt so gut sein zu müssen, kann Stress machen.\nManchmal fühlt man sich dann wie ein Betrüger.\n\nAber es ist wichtig:\nErkennen Sie Ihre Erfolge an.\nFreuen Sie sich über Ihre Erfolge.\nDenken Sie daran:\nSie sind mehr als nur Ihre Leistung.\n\nHaben Sie Ideen, wie Sie mit dem Druck umgehen können?\nWie können Sie sich mehr auf Ihr eigenes Wachstum konzentrieren?",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es ist klar, dass Sie viel Druck spüren.\nSie wollen als Vertreter von Ihrer Gruppe gut sein.\nDas Gefühl, doppelt so gut sein zu müssen, kann Stress machen.\nManchmal fühlt man sich dann wie ein Betrüger.\n\nAber es ist wichtig:\nErkennen Sie Ihre Erfolge an.\nFreuen Sie sich über Ihre Erfolge.\nDenken Sie daran:\nSie sind mehr als nur Ihre Leistung.\n\nHaben Sie Ideen, wie Sie mit dem Druck umgehen können?\nWie können Sie sich mehr auf Ihr eigenes Wachstum konzentrieren?",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "191397": {
+  "final": "Es ist okay, dass du nach vorne schauen willst. Und dass du Streit vermeiden willst.\n\nEs ist auch okay, wenn du Zeit brauchst. Du kannst deine Gefühle sortieren. Und du kannst dich auf deine Heilung konzentrieren.\n\nAber denk daran: Offen reden ist wichtig. So kannst du Probleme lösen. Und deine Beziehungen werden stärker.\n\nErlaube dir, deine Gedanken und Gefühle ruhig zu sagen. Höre auch den anderen Menschen zu. Versuche, ihre Sicht zu verstehen. So könnt ihr zusammen eine Lösung finden.",
+  "final_round": 0,
+  "first_draft": "Es ist okay, dass du nach vorne schauen willst.\nUnd dass du Streit vermeiden willst.\n\nEs ist auch okay, wenn du Zeit brauchst.\nDu kannst deine Gefühle sortieren.\nUnd du kannst dich auf deine Heilung konzentrieren.\n\nAber denk daran:\nOffen reden ist wichtig.\nSo kannst du Probleme lösen.\nUnd deine Beziehungen werden stärker.\n\nErlaube dir, deine Gedanken und Gefühle ruhig zu sagen.\nHöre auch den anderen Menschen zu.\nVersuche, ihre Sicht zu verstehen.\nSo könnt ihr zusammen eine Lösung finden.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es ist okay, dass du nach vorne schauen willst.\nUnd dass du Streit vermeiden willst.\n\nEs ist auch okay, wenn du Zeit brauchst.\nDu kannst deine Gefühle sortieren.\nUnd du kannst dich auf deine Heilung konzentrieren.\n\nAber denk daran:\nOffen reden ist wichtig.\nSo kannst du Probleme lösen.\nUnd deine Beziehungen werden stärker.\n\nErlaube dir, deine Gedanken und Gefühle ruhig zu sagen.\nHöre auch den anderen Menschen zu.\nVersuche, ihre Sicht zu verstehen.\nSo könnt ihr zusammen eine Lösung finden.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "191465": {
+  "final": "Es klingt so: Du kämpfst mit vielen Gedanken wie: Ich bin ein Versager. Du bist sehr empfindlich. Das kann sehr anstrengend sein. Ständig zu warten oder etwas zu vermeiden ist schwer.\n\nEs ist wichtig: Du erkennst deine Gefühle. Zum Beispiel Wut. Du arbeitest mit den Gefühlen. Das hilft dir. Dann verstehst du dich selbst besser. Und du verstehst deine Erlebnisse besser.\n\nHast du schon daran gedacht: Du probierst Techniken aus. Oder du suchst Hilfe. Damit du die Gedanken und Gefühle besser schaffst?",
+  "final_round": 0,
+  "first_draft": "Es klingt so:\nDu kämpfst mit vielen Gedanken wie:\nIch bin ein Versager.\nDu bist sehr empfindlich.\nDas kann sehr anstrengend sein.\nStändig zu warten oder etwas zu vermeiden ist schwer.\n\nEs ist wichtig:\nDu erkennst deine Gefühle.\nZum Beispiel Wut.\nDu arbeitest mit den Gefühlen.\nDas hilft dir.\nDann verstehst du dich selbst besser.\nUnd du verstehst deine Erlebnisse besser.\n\nHast du schon daran gedacht:\nDu probierst Techniken aus.\nOder du suchst Hilfe.\nDamit du die Gedanken und Gefühle besser schaffst?",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es klingt so:\nDu kämpfst mit vielen Gedanken wie:\nIch bin ein Versager.\nDu bist sehr empfindlich.\nDas kann sehr anstrengend sein.\nStändig zu warten oder etwas zu vermeiden ist schwer.\n\nEs ist wichtig:\nDu erkennst deine Gefühle.\nZum Beispiel Wut.\nDu arbeitest mit den Gefühlen.\nDas hilft dir.\nDann verstehst du dich selbst besser.\nUnd du verstehst deine Erlebnisse besser.\n\nHast du schon daran gedacht:\nDu probierst Techniken aus.\nOder du suchst Hilfe.\nDamit du die Gedanken und Gefühle besser schaffst?",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "191889": {
+  "final": "Es klingt so: Die Person hat ein Problem mit Alkohol. Vielleicht war ihr der Alkohol wichtiger als ihre Gesundheit.\n\nEs ist wichtig: Man muss herausfinden, warum die Person so viel trinkt.\n\nIch als Berater würde der Person helfen. Wir würden zusammen schauen: Was denkt die Person? Was fühlt die Person? Dann würden wir Lösungen suchen. Die Person soll lernen, besser mit ihren Problemen umzugehen.\n\nKönnen Sie mir mehr erzählen? Was denken Sie: Warum trinkt die Person so viel? Warum fällt es ihr schwer, etwas zu ändern?",
+  "final_round": 0,
+  "first_draft": "Es klingt so:\nDie Person hat ein Problem mit Alkohol.\nVielleicht war ihr der Alkohol wichtiger als ihre Gesundheit.\n\nEs ist wichtig:\nMan muss herausfinden,\nwarum die Person so viel trinkt.\n\nIch als Berater würde der Person helfen.\nWir würden zusammen schauen:\nWas denkt die Person?\nWas fühlt die Person?\nDann würden wir Lösungen suchen.\nDie Person soll lernen,\nbesser mit ihren Problemen umzugehen.\n\nKönnen Sie mir mehr erzählen?\nWas denken Sie:\nWarum trinkt die Person so viel?\nWarum fällt es ihr schwer,\netwas zu ändern?",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es klingt so:\nDie Person hat ein Problem mit Alkohol.\nVielleicht war ihr der Alkohol wichtiger als ihre Gesundheit.\n\nEs ist wichtig:\nMan muss herausfinden,\nwarum die Person so viel trinkt.\n\nIch als Berater würde der Person helfen.\nWir würden zusammen schauen:\nWas denkt die Person?\nWas fühlt die Person?\nDann würden wir Lösungen suchen.\nDie Person soll lernen,\nbesser mit ihren Problemen umzugehen.\n\nKönnen Sie mir mehr erzählen?\nWas denken Sie:\nWarum trinkt die Person so viel?\nWarum fällt es ihr schwer,\netwas zu ändern?",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "192371": {
+  "final": "Es ist gut, dass du verschiedene Rollen ausprobieren konntest. Du hast dabei ein Gefühl von Zufriedenheit entdeckt.\n\nDenke darüber nach: Welche Teile von der starken Persönlichkeit haben sich für dich gut angefühlt?\n\nNimm diese Teile langsam in deinen Alltag auf. Lob dich selbst, wenn du merkst, dass du das Gefühl von Zufriedenheit annimmst.\n\nEin Tagebuch kann dir helfen. Schreib deine Fortschritte und Gedanken auf.",
+  "final_round": 0,
+  "first_draft": "Es ist gut, dass du verschiedene Rollen ausprobieren konntest.\nDu hast dabei ein Gefühl von Zufriedenheit entdeckt.\n\nDenke darüber nach:\nWelche Teile von der starken Persönlichkeit haben sich für dich gut angefühlt?\n\nNimm diese Teile langsam in deinen Alltag auf.\nLob dich selbst, wenn du merkst, dass du das Gefühl von Zufriedenheit annimmst.\n\nEin Tagebuch kann dir helfen.\nSchreib deine Fortschritte und Gedanken auf.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es ist gut, dass du verschiedene Rollen ausprobieren konntest.\nDu hast dabei ein Gefühl von Zufriedenheit entdeckt.\n\nDenke darüber nach:\nWelche Teile von der starken Persönlichkeit haben sich für dich gut angefühlt?\n\nNimm diese Teile langsam in deinen Alltag auf.\nLob dich selbst, wenn du merkst, dass du das Gefühl von Zufriedenheit annimmst.\n\nEin Tagebuch kann dir helfen.\nSchreib deine Fortschritte und Gedanken auf.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "191829": {
+  "final": "Ich verstehe, dass es schwer sein kann, Ihre Gefühle zu spüren. Manchmal denken Sie zu viel nach. Oder Sie achten zu sehr auf Geräusche oder auf Dinge, die Sie sehen.\n\nEs kann helfen, wenn Sie Übungen machen, um wieder im Hier und Jetzt zu sein. Achten Sie zum Beispiel darauf, was Sie in Ihrem Körper spüren. Das kann sein, wie sich Ihr Körper anfühlt, wenn Sie mit jemandem reden.\n\nDas kann Ihnen helfen, Ihre Gefühle stärker zu spüren. Und es kann helfen, dass Sie sich besser auf Gespräche einlassen.\n\nGibt es Situationen, in denen das für Sie gut funktionieren könnte?",
+  "final_round": 0,
+  "first_draft": "Ich verstehe, dass es schwer sein kann, Ihre Gefühle zu spüren.\nManchmal denken Sie zu viel nach.\nOder Sie achten zu sehr auf Geräusche oder auf Dinge, die Sie sehen.\n\nEs kann helfen, wenn Sie Übungen machen, um wieder im Hier und Jetzt zu sein.\nAchten Sie zum Beispiel darauf, was Sie in Ihrem Körper spüren.\nDas kann sein, wie sich Ihr Körper anfühlt, wenn Sie mit jemandem reden.\n\nDas kann Ihnen helfen, Ihre Gefühle stärker zu spüren.\nUnd es kann helfen, dass Sie sich besser auf Gespräche einlassen.\n\nGibt es Situationen, in denen das für Sie gut funktionieren könnte?",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Ich verstehe, dass es schwer sein kann, Ihre Gefühle zu spüren.\nManchmal denken Sie zu viel nach.\nOder Sie achten zu sehr auf Geräusche oder auf Dinge, die Sie sehen.\n\nEs kann helfen, wenn Sie Übungen machen, um wieder im Hier und Jetzt zu sein.\nAchten Sie zum Beispiel darauf, was Sie in Ihrem Körper spüren.\nDas kann sein, wie sich Ihr Körper anfühlt, wenn Sie mit jemandem reden.\n\nDas kann Ihnen helfen, Ihre Gefühle stärker zu spüren.\nUnd es kann helfen, dass Sie sich besser auf Gespräche einlassen.\n\nGibt es Situationen, in denen das für Sie gut funktionieren könnte?",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "192397": {
+  "final": "Du hast Recht. Manchmal fühlt sich jeder schwach und verletzlich. Aber du bist in Ordnung. Auch wenn du dich schwach fühlst.\n\nVersuche nicht, zu viel über Schwäche nachzudenken. Übe lieber positive Dinge. Stell dir vor, du fühlst dich niedergeschlagen oder schwach. Dann denk an starke, gute Gedanken. So trainierst du dein Gehirn. Du lernst, dich nicht selbst zu verurteilen. Und du wirst stärker.",
+  "final_round": 0,
+  "first_draft": "Du hast Recht.\nManchmal fühlt sich jeder schwach und verletzlich.\nAber du bist in Ordnung.\nAuch wenn du dich schwach fühlst.\n\nVersuche nicht, zu viel über Schwäche nachzudenken.\nÜbe lieber positive Dinge.\nStell dir vor, du fühlst dich niedergeschlagen oder schwach.\nDann denk an starke, gute Gedanken.\nSo trainierst du dein Gehirn.\nDu lernst, dich nicht selbst zu verurteilen.\nUnd du wirst stärker.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Du hast Recht.\nManchmal fühlt sich jeder schwach und verletzlich.\nAber du bist in Ordnung.\nAuch wenn du dich schwach fühlst.\n\nVersuche nicht, zu viel über Schwäche nachzudenken.\nÜbe lieber positive Dinge.\nStell dir vor, du fühlst dich niedergeschlagen oder schwach.\nDann denk an starke, gute Gedanken.\nSo trainierst du dein Gehirn.\nDu lernst, dich nicht selbst zu verurteilen.\nUnd du wirst stärker.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "193229": {
+  "final": "Du hast viele verschiedene Gefühle. Das kann zu viel sein. Das kann Angst machen.\n\nEs ist gut: Du nimmst die Gefühle ernst. Du lässt die Gefühle zu. Du drückst die Gefühle nicht weg.\n\nAlkohol hilft nur kurz. Alkohol ist keine gute Lösung.\n\nProbiere andere Dinge aus: Schreibe in ein Tagebuch. Rede mit jemandem, dem du vertraust. Hol dir Hilfe von Fachleuten.",
+  "final_round": 0,
+  "first_draft": "Du hast viele verschiedene Gefühle.\nDas kann zu viel sein.\nDas kann Angst machen.\n\nEs ist gut:\nDu nimmst die Gefühle ernst.\nDu lässt die Gefühle zu.\nDu drückst die Gefühle nicht weg.\n\nAlkohol hilft nur kurz.\nAlkohol ist keine gute Lösung.\n\nProbiere andere Dinge aus:\nSchreibe in ein Tagebuch.\nRede mit jemandem, dem du vertraust.\nHol dir Hilfe von Fachleuten.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Du hast viele verschiedene Gefühle.\nDas kann zu viel sein.\nDas kann Angst machen.\n\nEs ist gut:\nDu nimmst die Gefühle ernst.\nDu lässt die Gefühle zu.\nDu drückst die Gefühle nicht weg.\n\nAlkohol hilft nur kurz.\nAlkohol ist keine gute Lösung.\n\nProbiere andere Dinge aus:\nSchreibe in ein Tagebuch.\nRede mit jemandem, dem du vertraust.\nHol dir Hilfe von Fachleuten.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "192857": {
+  "final": "Es ist okay, Angst zu haben. Wenn sich etwas Großes in deinem Leben ändert. Und du es deinen Lieben sagen musst.\n\nNimm dir erstmal Zeit. Denk darüber nach, wie du zu deiner Entscheidung gekommen bist.\n\nWenn du mit deinen Eltern redest: Überleg, wie sie vielleicht reagieren. Bereite dich auf verschiedene Möglichkeiten vor.\n\nSei ehrlich und offen zu ihnen. Dann wird das Gespräch wahrscheinlich besser.\n\nFühlst du dich überfordert? Dann erzähl mehr über deine Entscheidung. Und sag, was dir beim Reden mit deinen Eltern Sorgen macht.",
+  "final_round": 0,
+  "first_draft": "Es ist okay, Angst zu haben.\nWenn sich etwas Großes in deinem Leben ändert.\nUnd du es deinen Lieben sagen musst.\n\nNimm dir erstmal Zeit.\nDenk darüber nach, wie du zu deiner Entscheidung gekommen bist.\n\nWenn du mit deinen Eltern redest:\nÜberleg, wie sie vielleicht reagieren.\nBereite dich auf verschiedene Möglichkeiten vor.\n\nSei ehrlich und offen zu ihnen.\nDann wird das Gespräch wahrscheinlich besser.\n\nFühlst du dich überfordert?\nDann erzähl mehr über deine Entscheidung.\nUnd sag, was dir beim Reden mit deinen Eltern Sorgen macht.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es ist okay, Angst zu haben.\nWenn sich etwas Großes in deinem Leben ändert.\nUnd du es deinen Lieben sagen musst.\n\nNimm dir erstmal Zeit.\nDenk darüber nach, wie du zu deiner Entscheidung gekommen bist.\n\nWenn du mit deinen Eltern redest:\nÜberleg, wie sie vielleicht reagieren.\nBereite dich auf verschiedene Möglichkeiten vor.\n\nSei ehrlich und offen zu ihnen.\nDann wird das Gespräch wahrscheinlich besser.\n\nFühlst du dich überfordert?\nDann erzähl mehr über deine Entscheidung.\nUnd sag, was dir beim Reden mit deinen Eltern Sorgen macht.",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "193127": {
+  "final": "Es klingt so: Du gibst dir sehr viel Mühe. Du hast viel Verantwortung. Deshalb hast du Stress. Und du kannst nicht gut schlafen.\n\nManche trinken dann mehr Alkohol. Das hilft vielleicht für eine kurze Zeit. Aber es ist keine gute Lösung für lange Zeit.\n\nWir können andere Dinge ausprobieren. Zum Beispiel: - Übungen zum Entspannen - Gespräche mit einer Beratung\n\nDamit kannst du Stress besser bewältigen. Und du kannst besser mit alten Erlebnissen umgehen.\n\nWelche Hilfe hast du jetzt?",
+  "final_round": 0,
+  "first_draft": "Es klingt so:\nDu gibst dir sehr viel Mühe.\nDu hast viel Verantwortung.\nDeshalb hast du Stress.\nUnd du kannst nicht gut schlafen.\n\nManche trinken dann mehr Alkohol.\nDas hilft vielleicht für eine kurze Zeit.\nAber es ist keine gute Lösung für lange Zeit.\n\nWir können andere Dinge ausprobieren.\nZum Beispiel:\n- Übungen zum Entspannen\n- Gespräche mit einer Beratung\n\nDamit kannst du Stress besser bewältigen.\nUnd du kannst besser mit alten Erlebnissen umgehen.\n\nWelche Hilfe hast du jetzt?",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es klingt so:\nDu gibst dir sehr viel Mühe.\nDu hast viel Verantwortung.\nDeshalb hast du Stress.\nUnd du kannst nicht gut schlafen.\n\nManche trinken dann mehr Alkohol.\nDas hilft vielleicht für eine kurze Zeit.\nAber es ist keine gute Lösung für lange Zeit.\n\nWir können andere Dinge ausprobieren.\nZum Beispiel:\n- Übungen zum Entspannen\n- Gespräche mit einer Beratung\n\nDamit kannst du Stress besser bewältigen.\nUnd du kannst besser mit alten Erlebnissen umgehen.\n\nWelche Hilfe hast du jetzt?",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "193469": {
+  "final": "Ich verstehe: Deine Methoden haben dir geholfen, mit dem Alkohol aufzuhören. Das ist gut.\n\nAber wenn du die Methoden jeden Tag nutzt, solltest du auf ein Gleichgewicht achten.\n\nDu möchtest lieber deine Methoden nutzen, als wieder Alkohol zu trinken. Das ist klar.\n\nAber überlege: Kannst du die Ursache von deinem Problem lösen? Kannst du bessere Wege finden, um mit Stress umzugehen?",
+  "final_round": 0,
+  "first_draft": "Ich verstehe:\nDeine Methoden haben dir geholfen,\nmit dem Alkohol aufzuhören.\nDas ist gut.\n\nAber wenn du die Methoden jeden Tag nutzt,\nsolltest du auf ein Gleichgewicht achten.\n\nDu möchtest lieber deine Methoden nutzen,\nals wieder Alkohol zu trinken.\nDas ist klar.\n\nAber überlege:\nKannst du die Ursache von deinem Problem lösen?\nKannst du bessere Wege finden,\num mit Stress umzugehen?",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Ich verstehe:\nDeine Methoden haben dir geholfen,\nmit dem Alkohol aufzuhören.\nDas ist gut.\n\nAber wenn du die Methoden jeden Tag nutzt,\nsolltest du auf ein Gleichgewicht achten.\n\nDu möchtest lieber deine Methoden nutzen,\nals wieder Alkohol zu trinken.\nDas ist klar.\n\nAber überlege:\nKannst du die Ursache von deinem Problem lösen?\nKannst du bessere Wege finden,\num mit Stress umzugehen?",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ },
+ "193475": {
+  "final": "Du merkst, dass du oft müde bist. Das kommt vielleicht daher, dass du immer alles perfekt machen willst. Und dass du alles in deinem Leben planen willst.\n\nEs kann anstrengend sein, wenn man immer perfekt sein will. Und wenn man immer alles genau machen will.\n\nDamit es dir besser geht, kannst du Folgendes versuchen: Sei freundlich zu dir selbst. Erwarte nicht zu viel von dir.\n\nProbiere auch, achtsam zu sein. Das heißt: Konzentriere dich auf das, was jetzt gerade passiert. Denk nicht zu viel an andere Dinge oder Pläne.\n\nErzähl mir: Was hast du schon ausprobiert, um damit klarzukommen?",
+  "final_round": 0,
+  "first_draft": "Du merkst, dass du oft müde bist.\nDas kommt vielleicht daher, dass du immer alles perfekt machen willst.\nUnd dass du alles in deinem Leben planen willst.\n\nEs kann anstrengend sein, wenn man immer perfekt sein will.\nUnd wenn man immer alles genau machen will.\n\nDamit es dir besser geht, kannst du Folgendes versuchen:\nSei freundlich zu dir selbst.\nErwarte nicht zu viel von dir.\n\nProbiere auch, achtsam zu sein.\nDas heißt: Konzentriere dich auf das, was jetzt gerade passiert.\nDenk nicht zu viel an andere Dinge oder Pläne.\n\nErzähl mir: Was hast du schon ausprobiert, um damit klarzukommen?",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Du merkst, dass du oft müde bist.\nDas kommt vielleicht daher, dass du immer alles perfekt machen willst.\nUnd dass du alles in deinem Leben planen willst.\n\nEs kann anstrengend sein, wenn man immer perfekt sein will.\nUnd wenn man immer alles genau machen will.\n\nDamit es dir besser geht, kannst du Folgendes versuchen:\nSei freundlich zu dir selbst.\nErwarte nicht zu viel von dir.\n\nProbiere auch, achtsam zu sein.\nDas heißt: Konzentriere dich auf das, was jetzt gerade passiert.\nDenk nicht zu viel an andere Dinge oder Pläne.\n\nErzähl mir: Was hast du schon ausprobiert, um damit klarzukommen?",
+    "feedback": [],
+    "n_findings_total": 0
+   }
+  ]
+ }
+}

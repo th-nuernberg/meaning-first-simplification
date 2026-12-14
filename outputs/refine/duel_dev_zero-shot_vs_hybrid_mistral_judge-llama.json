@@ -1,0 +1,502 @@
+{
+ "14006": {
+  "winner": "tie",
+  "order_ab": "a",
+  "order_ba": "b"
+ },
+ "14004": {
+  "winner": "tie",
+  "order_ab": "a",
+  "order_ba": "b"
+ },
+ "13734": {
+  "winner": "b",
+  "order_ab": "b",
+  "order_ba": "b"
+ },
+ "14984": {
+  "winner": "tie",
+  "order_ab": "a",
+  "order_ba": "b"
+ },
+ "14834": {
+  "winner": "a",
+  "order_ab": "a",
+  "order_ba": "a"
+ },
+ "13562": {
+  "winner": "tie",
+  "order_ab": "a",
+  "order_ba": "b"
+ },
+ "14500": {
+  "winner": "tie",
+  "order_ab": "a",
+  "order_ba": "b"
+ },
+ "14468": {
+  "winner": "tie",
+  "order_ab": "a",
+  "order_ba": "b"
+ },
+ "13868": {
+  "winner": "tie",
+  "order_ab": "a",
+  "order_ba": "b"
+ },
+ "14740": {
+  "winner": "b",
+  "order_ab": "b",
+  "order_ba": "b"
+ },
+ "14120": {
+  "winner": "tie",
+  "order_ab": "a",
+  "order_ba": "b"
+ },
+ "177769": {
+  "winner": "b",
+  "order_ab": "b",
+  "order_ba": "b"
+ },
+ "178411": {
+  "winner": "b",
+  "order_ab": "b",
+  "order_ba": "b"
+ },
+ "178371": {
+  "winner": "tie",
+  "order_ab": "a",
+  "order_ba": "b"
+ },
+ "178089": {
+  "winner": "tie",
+  "order_ab": "a",
+  "order_ba": "b"
+ },
+ "15086": {
+  "winner": "b",
+  "order_ab": "b",
+  "order_ba": "b"
+ },
+ "178107": {
+  "winner": "tie",
+  "order_ab": "a",
+  "order_ba": "b"
+ },
+ "179005": {
+  "winner": "tie",
+  "order_ab": "a",
+  "order_ba": "b"
+ },
+ "179097": {
+  "winner": "tie",
+  "order_ab": "a",
+  "order_ba": "b"
+ },
+ "179643": {
+  "winner": "b",
+  "order_ab": "b",
+  "order_ba": "b"
+ },
+ "178361": {
+  "winner": "b",
+  "order_ab": "b",
+  "order_ba": "b"
+ },
+ "180263": {
+  "winner": "a",
+  "order_ab": "a",
+  "order_ba": "a"
+ },
+ "179825": {
+  "winner": "tie",
+  "order_ab": "a",
+  "order_ba": "b"
+ },
+ "179099": {
+  "winner": "tie",
+  "order_ab": "a",
+  "order_ba": "b"
+ },
+ "182043": {
+  "winner": "a",
+  "order_ab": "a",
+  "order_ba": "a"
+ },
+ "181981": {
+  "winner": "tie",
+  "order_ab": "a",
+  "order_ba": "b"
+ },
+ "180241": {
+  "winner": "tie",
+  "order_ab": "a",
+  "order_ba": "b"
+ },
+ "180619": {
+  "winner": "b",
+  "order_ab": "b",
+  "order_ba": "b"
+ },
+ "181067": {
+  "winner": "tie",
+  "order_ab": "b",
+  "order_ba": "a"
+ },
+ "181645": {
+  "winner": "a",
+  "order_ab": "a",
+  "order_ba": "a"
+ },
+ "181449": {
+  "winner": "tie",
+  "order_ab": "a",
+  "order_ba": "b"
+ },
+ "182805": {
+  "winner": "tie",
+  "order_ab": "a",
+  "order_ba": "b"
+ },
+ "182601": {
+  "winner": "tie",
+  "order_ab": "a",
+  "order_ba": "b"
+ },
+ "182443": {
+  "winner": "b",
+  "order_ab": "b",
+  "order_ba": "b"
+ },
+ "182919": {
+  "winner": "b",
+  "order_ab": "b",
+  "order_ba": "b"
+ },
+ "182977": {
+  "winner": "b",
+  "order_ab": "b",
+  "order_ba": "b"
+ },
+ "183039": {
+  "winner": "a",
+  "order_ab": "a",
+  "order_ba": "a"
+ },
+ "183123": {
+  "winner": "b",
+  "order_ab": "b",
+  "order_ba": "b"
+ },
+ "183537": {
+  "winner": "tie",
+  "order_ab": "a",
+  "order_ba": "b"
+ },
+ "183059": {
+  "winner": "b",
+  "order_ab": "b",
+  "order_ba": "b"
+ },
+ "183115": {
+  "winner": "tie",
+  "order_ab": "a",
+  "order_ba": "b"
+ },
+ "183145": {
+  "winner": "tie",
+  "order_ab": "a",
+  "order_ba": "b"
+ },
+ "184185": {
+  "winner": "tie",
+  "order_ab": "a",
+  "order_ba": "b"
+ },
+ "184061": {
+  "winner": "b",
+  "order_ab": "b",
+  "order_ba": "b"
+ },
+ "183957": {
+  "winner": "tie",
+  "order_ab": "a",
+  "order_ba": "b"
+ },
+ "184495": {
+  "winner": "tie",
+  "order_ab": "a",
+  "order_ba": "b"
+ },
+ "184233": {
+  "winner": "tie",
+  "order_ab": "a",
+  "order_ba": "b"
+ },
+ "185613": {
+  "winner": "b",
+  "order_ab": "b",
+  "order_ba": "b"
+ },
+ "184637": {
+  "winner": "tie",
+  "order_ab": "b",
+  "order_ba": "a"
+ },
+ "185875": {
+  "winner": "b",
+  "order_ab": "b",
+  "order_ba": "b"
+ },
+ "184727": {
+  "winner": "tie",
+  "order_ab": "a",
+  "order_ba": "b"
+ },
+ "185973": {
+  "winner": "tie",
+  "order_ab": "a",
+  "order_ba": "b"
+ },
+ "186289": {
+  "winner": "tie",
+  "order_ab": "a",
+  "order_ba": "b"
+ },
+ "185867": {
+  "winner": "tie",
+  "order_ab": "a",
+  "order_ba": "b"
+ },
+ "187031": {
+  "winner": "b",
+  "order_ab": "b",
+  "order_ba": "b"
+ },
+ "187585": {
+  "winner": "a",
+  "order_ab": "a",
+  "order_ba": "a"
+ },
+ "187137": {
+  "winner": "tie",
+  "order_ab": "b",
+  "order_ba": "a"
+ },
+ "187699": {
+  "winner": "a",
+  "order_ab": "a",
+  "order_ba": "a"
+ },
+ "187639": {
+  "winner": "tie",
+  "order_ab": "b",
+  "order_ba": "a"
+ },
+ "186945": {
+  "winner": "a",
+  "order_ab": "a",
+  "order_ba": "a"
+ },
+ "187705": {
+  "winner": "tie",
+  "order_ab": "a",
+  "order_ba": "b"
+ },
+ "187703": {
+  "winner": "tie",
+  "order_ab": "a",
+  "order_ba": "b"
+ },
+ "187701": {
+  "winner": "tie",
+  "order_ab": "a",
+  "order_ba": "b"
+ },
+ "187789": {
+  "winner": "b",
+  "order_ab": "b",
+  "order_ba": "b"
+ },
+ "187791": {
+  "winner": "tie",
+  "order_ab": "a",
+  "order_ba": "b"
+ },
+ "187723": {
+  "winner": "a",
+  "order_ab": "a",
+  "order_ba": "a"
+ },
+ "188307": {
+  "winner": "tie",
+  "order_ab": "a",
+  "order_ba": "b"
+ },
+ "188507": {
+  "winner": "a",
+  "order_ab": "a",
+  "order_ba": "a"
+ },
+ "188105": {
+  "winner": "tie",
+  "order_ab": "a",
+  "order_ba": "b"
+ },
+ "188655": {
+  "winner": "tie",
+  "order_ab": "a",
+  "order_ba": "b"
+ },
+ "187809": {
+  "winner": "b",
+  "order_ab": "b",
+  "order_ba": "b"
+ },
+ "188663": {
+  "winner": "b",
+  "order_ab": "b",
+  "order_ba": "b"
+ },
+ "188683": {
+  "winner": "a",
+  "order_ab": "a",
+  "order_ba": "a"
+ },
+ "189161": {
+  "winner": "a",
+  "order_ab": "a",
+  "order_ba": "a"
+ },
+ "188989": {
+  "winner": "tie",
+  "order_ab": "a",
+  "order_ba": "b"
+ },
+ "189511": {
+  "winner": "tie",
+  "order_ab": "a",
+  "order_ba": "b"
+ },
+ "189201": {
+  "winner": "a",
+  "order_ab": "a",
+  "order_ba": "a"
+ },
+ "189935": {
+  "winner": "tie",
+  "order_ab": "a",
+  "order_ba": "b"
+ },
+ "190853": {
+  "winner": "tie",
+  "order_ab": "a",
+  "order_ba": "b"
+ },
+ "190693": {
+  "winner": "tie",
+  "order_ab": "a",
+  "order_ba": "b"
+ },
+ "190441": {
+  "winner": "tie",
+  "order_ab": "a",
+  "order_ba": "b"
+ },
+ "190659": {
+  "winner": "tie",
+  "order_ab": "a",
+  "order_ba": "b"
+ },
+ "190743": {
+  "winner": "a",
+  "order_ab": "a",
+  "order_ba": "a"
+ },
+ "190807": {
+  "winner": "b",
+  "order_ab": "b",
+  "order_ba": "b"
+ },
+ "190889": {
+  "winner": "tie",
+  "order_ab": "a",
+  "order_ba": "b"
+ },
+ "191385": {
+  "winner": "tie",
+  "order_ab": "a",
+  "order_ba": "b"
+ },
+ "191059": {
+  "winner": "tie",
+  "order_ab": "a",
+  "order_ba": "b"
+ },
+ "191397": {
+  "winner": "tie",
+  "order_ab": "a",
+  "order_ba": "b"
+ },
+ "190869": {
+  "winner": "a",
+  "order_ab": "a",
+  "order_ba": "a"
+ },
+ "192397": {
+  "winner": "tie",
+  "order_ab": "a",
+  "order_ba": "b"
+ },
+ "191465": {
+  "winner": "tie",
+  "order_ab": "a",
+  "order_ba": "b"
+ },
+ "191829": {
+  "winner": "tie",
+  "order_ab": "a",
+  "order_ba": "b"
+ },
+ "191889": {
+  "winner": "tie",
+  "order_ab": "a",
+  "order_ba": "b"
+ },
+ "192371": {
+  "winner": "tie",
+  "order_ab": "a",
+  "order_ba": "b"
+ },
+ "192857": {
+  "winner": "tie",
+  "order_ab": "a",
+  "order_ba": "b"
+ },
+ "193127": {
+  "winner": "tie",
+  "order_ab": "a",
+  "order_ba": "b"
+ },
+ "193229": {
+  "winner": "b",
+  "order_ab": "b",
+  "order_ba": "b"
+ },
+ "193469": {
+  "winner": "tie",
+  "order_ab": "a",
+  "order_ba": "b"
+ },
+ "193475": {
+  "winner": "a",
+  "order_ab": "a",
+  "order_ba": "a"
+ },
+ "14888": {
+  "winner": "tie",
+  "order_ab": "b",
+  "order_ba": "a"
+ }
+}

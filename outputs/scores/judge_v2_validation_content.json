@@ -1,0 +1,4002 @@
+{
+ "40790": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40786": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40788": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40787": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40789": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40791": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40792": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40795": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40794": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40793": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40799": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40797": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40800": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40805": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40801": {
+  "score": 0.9,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 1
+ },
+ "40804": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40798": {
+  "score": 0.9,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 1
+ },
+ "40796": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40803": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40802": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40807": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 5,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40810": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 5,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40806": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 5,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40814": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40808": {
+  "score": 0.9,
+  "coverage": 1.0,
+  "n_messages": 5,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 1
+ },
+ "40809": {
+  "score": 0.9,
+  "coverage": 0.9,
+  "n_messages": 5,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40811": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40813": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40812": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40815": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40817": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 2,
+  "n_hallucinations": 0
+ },
+ "40816": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40819": {
+  "score": 0.5833333333333334,
+  "coverage": 0.583,
+  "n_messages": 6,
+  "n_missing": 2,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40818": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40820": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40822": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40824": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40821": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40825": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40823": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40826": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40828": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40829": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40827": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40832": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40830": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 2,
+  "n_hallucinations": 0
+ },
+ "40834": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40835": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40833": {
+  "score": 0.8166666666666667,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 1
+ },
+ "40831": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40836": {
+  "score": 0.8,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 2
+ },
+ "40837": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40840": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40838": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40839": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40842": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40844": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40841": {
+  "score": 0.5333333333333333,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 2,
+  "n_hallucinations": 3
+ },
+ "40846": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 2,
+  "n_hallucinations": 0
+ },
+ "40843": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40845": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40847": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 2,
+  "n_hallucinations": 0
+ },
+ "40849": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40848": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40851": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40854": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40850": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40855": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40852": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40853": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40857": {
+  "score": 0.75,
+  "coverage": 0.75,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40858": {
+  "score": 0.75,
+  "coverage": 0.75,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40856": {
+  "score": 0.75,
+  "coverage": 0.75,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40859": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40860": {
+  "score": 0.75,
+  "coverage": 0.75,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40861": {
+  "score": 0.5,
+  "coverage": 0.5,
+  "n_messages": 6,
+  "n_missing": 3,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40864": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40863": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40862": {
+  "score": 0.8166666666666667,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 1
+ },
+ "40866": {
+  "score": 0.75,
+  "coverage": 0.75,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40865": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40867": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40868": {
+  "score": 0.7333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 0,
+  "n_hallucinations": 1
+ },
+ "40869": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40874": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40871": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40870": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40873": {
+  "score": 0.75,
+  "coverage": 0.75,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40872": {
+  "score": 0.6666666666666666,
+  "coverage": 0.667,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 2,
+  "n_hallucinations": 0
+ },
+ "40875": {
+  "score": 0.9,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 1
+ },
+ "40877": {
+  "score": 0.75,
+  "coverage": 0.75,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40876": {
+  "score": 0.6666666666666666,
+  "coverage": 0.667,
+  "n_messages": 6,
+  "n_missing": 2,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40883": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40885": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40878": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40880": {
+  "score": 0.6666666666666666,
+  "coverage": 0.667,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 2,
+  "n_hallucinations": 0
+ },
+ "40879": {
+  "score": 0.6666666666666666,
+  "coverage": 0.667,
+  "n_messages": 6,
+  "n_missing": 2,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40881": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40884": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40882": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40889": {
+  "score": 0.6666666666666666,
+  "coverage": 0.667,
+  "n_messages": 6,
+  "n_missing": 2,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40886": {
+  "score": 0.75,
+  "coverage": 0.75,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40887": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40888": {
+  "score": 0.6666666666666666,
+  "coverage": 0.667,
+  "n_messages": 6,
+  "n_missing": 2,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40890": {
+  "score": 0.75,
+  "coverage": 0.75,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40891": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40892": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40894": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40893": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40896": {
+  "score": 0.75,
+  "coverage": 0.75,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40895": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40898": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40900": {
+  "score": 0.75,
+  "coverage": 0.75,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40899": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40897": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40902": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 2,
+  "n_hallucinations": 0
+ },
+ "40901": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 2,
+  "n_hallucinations": 0
+ },
+ "40907": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 4,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40908": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 4,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40906": {
+  "score": 0.875,
+  "coverage": 0.875,
+  "n_messages": 4,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40904": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40905": {
+  "score": 0.75,
+  "coverage": 0.75,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 3,
+  "n_hallucinations": 0
+ },
+ "40910": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 4,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40903": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 2,
+  "n_hallucinations": 0
+ },
+ "40909": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 4,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40911": {
+  "score": 0.5666666666666667,
+  "coverage": 0.667,
+  "n_messages": 6,
+  "n_missing": 2,
+  "n_weak": 0,
+  "n_hallucinations": 1
+ },
+ "40912": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40916": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40913": {
+  "score": 0.6666666666666666,
+  "coverage": 0.667,
+  "n_messages": 6,
+  "n_missing": 2,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40914": {
+  "score": 0.5833333333333334,
+  "coverage": 0.583,
+  "n_messages": 6,
+  "n_missing": 2,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40915": {
+  "score": 0.6666666666666666,
+  "coverage": 0.667,
+  "n_messages": 6,
+  "n_missing": 2,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40919": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40917": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40918": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40920": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40923": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40921": {
+  "score": 0.75,
+  "coverage": 0.75,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40922": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40924": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40925": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40926": {
+  "score": 0.7333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 2,
+  "n_hallucinations": 1
+ },
+ "40927": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40928": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40930": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40929": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40932": {
+  "score": 0.8166666666666667,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 1
+ },
+ "40931": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40933": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40934": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 2,
+  "n_hallucinations": 0
+ },
+ "40936": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40935": {
+  "score": 0.75,
+  "coverage": 0.75,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40938": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40939": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40937": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40941": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40943": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40940": {
+  "score": 0.7166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 2
+ },
+ "40950": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40942": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40947": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40944": {
+  "score": 0.75,
+  "coverage": 0.75,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40946": {
+  "score": 0.75,
+  "coverage": 0.75,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40945": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40948": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40955": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 5,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40952": {
+  "score": 0.9,
+  "coverage": 0.9,
+  "n_messages": 5,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40953": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 5,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40949": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40951": {
+  "score": 0.7,
+  "coverage": 0.7,
+  "n_messages": 5,
+  "n_missing": 0,
+  "n_weak": 3,
+  "n_hallucinations": 0
+ },
+ "40954": {
+  "score": 0.8,
+  "coverage": 0.8,
+  "n_messages": 5,
+  "n_missing": 0,
+  "n_weak": 2,
+  "n_hallucinations": 0
+ },
+ "40957": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40959": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40956": {
+  "score": 0.8,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 2
+ },
+ "40958": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40960": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40965": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 2,
+  "n_hallucinations": 0
+ },
+ "40961": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40964": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40962": {
+  "score": 0.75,
+  "coverage": 0.75,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40963": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40968": {
+  "score": 0.75,
+  "coverage": 0.75,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40967": {
+  "score": 0.7333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 0,
+  "n_hallucinations": 1
+ },
+ "40972": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40969": {
+  "score": 0.65,
+  "coverage": 0.75,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 1,
+  "n_hallucinations": 1
+ },
+ "40966": {
+  "score": 0.75,
+  "coverage": 0.75,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40970": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40975": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40974": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40973": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40971": {
+  "score": 0.75,
+  "coverage": 0.75,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40977": {
+  "score": 0.6666666666666666,
+  "coverage": 0.667,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 2,
+  "n_hallucinations": 0
+ },
+ "40976": {
+  "score": 0.6666666666666666,
+  "coverage": 0.667,
+  "n_messages": 6,
+  "n_missing": 2,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40979": {
+  "score": 0.6666666666666666,
+  "coverage": 0.667,
+  "n_messages": 6,
+  "n_missing": 2,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40981": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40980": {
+  "score": 0.75,
+  "coverage": 0.75,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40982": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 2,
+  "n_hallucinations": 0
+ },
+ "40978": {
+  "score": 0.5833333333333334,
+  "coverage": 0.583,
+  "n_messages": 6,
+  "n_missing": 2,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40983": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40987": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40985": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40989": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40984": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40990": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40988": {
+  "score": 0.7333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 0,
+  "n_hallucinations": 1
+ },
+ "40992": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40986": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40991": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40994": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40993": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40995": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 2,
+  "n_hallucinations": 0
+ },
+ "40996": {
+  "score": 0.4166666666666667,
+  "coverage": 0.417,
+  "n_messages": 6,
+  "n_missing": 3,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40999": {
+  "score": 0.9,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 1
+ },
+ "41002": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41000": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "40997": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "40998": {
+  "score": 0.75,
+  "coverage": 0.75,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41001": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41005": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41003": {
+  "score": 0.9,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 1
+ },
+ "41004": {
+  "score": 0.75,
+  "coverage": 0.75,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41008": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41006": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41009": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41010": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41007": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41015": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41012": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41014": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41013": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41011": {
+  "score": 0.7333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 0,
+  "n_hallucinations": 1
+ },
+ "41016": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41019": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41020": {
+  "score": 0.75,
+  "coverage": 0.75,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41017": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41021": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41022": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41018": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41025": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41024": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41026": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41030": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41028": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41027": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41029": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41023": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41033": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41034": {
+  "score": 0.75,
+  "coverage": 0.75,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41031": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41035": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41032": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41036": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41037": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41042": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41040": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41039": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41041": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41038": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41043": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41044": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41046": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41050": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41045": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41047": {
+  "score": 0.55,
+  "coverage": 0.75,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 1,
+  "n_hallucinations": 2
+ },
+ "41048": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41053": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41049": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41052": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41051": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 2,
+  "n_hallucinations": 0
+ },
+ "41056": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41060": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41055": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41058": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41054": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41057": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41059": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41063": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41062": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41066": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41064": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41065": {
+  "score": 0.9,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 1
+ },
+ "41061": {
+  "score": 0.75,
+  "coverage": 0.75,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41067": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41068": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41070": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41069": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41075": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41073": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41072": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41071": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41074": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41078": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41077": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41079": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41076": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41080": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41081": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41084": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41085": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41082": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41083": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41086": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 2,
+  "n_hallucinations": 0
+ },
+ "41087": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41088": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41089": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41093": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41094": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41091": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41090": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41097": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41095": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41098": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41092": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 2,
+  "n_hallucinations": 0
+ },
+ "41096": {
+  "score": 0.9,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 1
+ },
+ "41099": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41103": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41100": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41104": {
+  "score": 0.75,
+  "coverage": 0.75,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41101": {
+  "score": 0.75,
+  "coverage": 0.75,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41102": {
+  "score": 0.75,
+  "coverage": 0.75,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41109": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41105": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41107": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41108": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41110": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41106": {
+  "score": 0.8166666666666667,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 1
+ },
+ "41114": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41111": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41115": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41112": {
+  "score": 0.8,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 2
+ },
+ "41113": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41117": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41120": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41118": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41119": {
+  "score": 0.5666666666666667,
+  "coverage": 0.667,
+  "n_messages": 6,
+  "n_missing": 2,
+  "n_weak": 0,
+  "n_hallucinations": 1
+ },
+ "41122": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41116": {
+  "score": 0.7333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 0,
+  "n_hallucinations": 1
+ },
+ "41121": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41123": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41127": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41125": {
+  "score": 0.9,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 1
+ },
+ "41124": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41128": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41126": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41129": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41130": {
+  "score": 0.5666666666666667,
+  "coverage": 0.667,
+  "n_messages": 6,
+  "n_missing": 2,
+  "n_weak": 0,
+  "n_hallucinations": 1
+ },
+ "41134": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41132": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41133": {
+  "score": 0.6666666666666666,
+  "coverage": 0.667,
+  "n_messages": 6,
+  "n_missing": 2,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41135": {
+  "score": 0.75,
+  "coverage": 0.75,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 3,
+  "n_hallucinations": 0
+ },
+ "41131": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 2,
+  "n_hallucinations": 0
+ },
+ "41136": {
+  "score": 0.5,
+  "coverage": 0.5,
+  "n_messages": 6,
+  "n_missing": 2,
+  "n_weak": 2,
+  "n_hallucinations": 0
+ },
+ "41140": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 2,
+  "n_hallucinations": 0
+ },
+ "41139": {
+  "score": 0.6666666666666666,
+  "coverage": 0.667,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 2,
+  "n_hallucinations": 0
+ },
+ "41143": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41138": {
+  "score": 0.6666666666666666,
+  "coverage": 0.667,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 2,
+  "n_hallucinations": 0
+ },
+ "41145": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 2,
+  "n_hallucinations": 0
+ },
+ "41141": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41142": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 2,
+  "n_hallucinations": 0
+ },
+ "41137": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 2,
+  "n_hallucinations": 0
+ },
+ "41147": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41144": {
+  "score": 0.75,
+  "coverage": 0.75,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41148": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41146": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 2,
+  "n_hallucinations": 0
+ },
+ "41149": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41150": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41155": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41152": {
+  "score": 0.75,
+  "coverage": 0.75,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41151": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 2,
+  "n_hallucinations": 0
+ },
+ "41154": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 2,
+  "n_hallucinations": 0
+ },
+ "41153": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41156": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41157": {
+  "score": 0.8166666666666667,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 1
+ },
+ "41159": {
+  "score": 0.75,
+  "coverage": 0.75,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41158": {
+  "score": 0.8166666666666667,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 1
+ },
+ "41163": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41161": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41165": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41160": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41162": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41164": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41169": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41168": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41170": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41166": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41167": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41172": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41173": {
+  "score": 0.5666666666666667,
+  "coverage": 0.667,
+  "n_messages": 6,
+  "n_missing": 2,
+  "n_weak": 0,
+  "n_hallucinations": 1
+ },
+ "41171": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41175": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41174": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41180": {
+  "score": 0.9,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 1
+ },
+ "41176": {
+  "score": 0.75,
+  "coverage": 0.75,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 3,
+  "n_hallucinations": 0
+ },
+ "41177": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41178": {
+  "score": 0.75,
+  "coverage": 0.75,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41179": {
+  "score": 0.75,
+  "coverage": 0.75,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41183": {
+  "score": 0.75,
+  "coverage": 0.75,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41185": {
+  "score": 0.75,
+  "coverage": 0.75,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41181": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41182": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41184": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41186": {
+  "score": 0.75,
+  "coverage": 0.75,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 3,
+  "n_hallucinations": 0
+ },
+ "41187": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41190": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41192": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41188": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41191": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41189": {
+  "score": 0.5666666666666667,
+  "coverage": 0.667,
+  "n_messages": 6,
+  "n_missing": 2,
+  "n_weak": 0,
+  "n_hallucinations": 1
+ },
+ "41193": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41198": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41194": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 2,
+  "n_hallucinations": 0
+ },
+ "41200": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41195": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41196": {
+  "score": 0.8,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 2
+ },
+ "41197": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41199": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41205": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41204": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41207": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41202": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41201": {
+  "score": 0.6666666666666666,
+  "coverage": 0.667,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 2,
+  "n_hallucinations": 0
+ },
+ "41203": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41206": {
+  "score": 0.9,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 1
+ },
+ "41212": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41210": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41215": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41208": {
+  "score": 0.5666666666666667,
+  "coverage": 0.667,
+  "n_messages": 6,
+  "n_missing": 2,
+  "n_weak": 0,
+  "n_hallucinations": 1
+ },
+ "41211": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41209": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41214": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41213": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41216": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41217": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41218": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41220": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41219": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41223": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 5,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41225": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 5,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41224": {
+  "score": 0.8,
+  "coverage": 0.8,
+  "n_messages": 5,
+  "n_missing": 1,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41221": {
+  "score": 0.9,
+  "coverage": 0.9,
+  "n_messages": 5,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41222": {
+  "score": 0.9,
+  "coverage": 1.0,
+  "n_messages": 5,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 1
+ },
+ "41230": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 2,
+  "n_hallucinations": 0
+ },
+ "41226": {
+  "score": 0.75,
+  "coverage": 0.75,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 3,
+  "n_hallucinations": 0
+ },
+ "41229": {
+  "score": 0.75,
+  "coverage": 0.75,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41227": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 2,
+  "n_hallucinations": 0
+ },
+ "41228": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41231": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41233": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41232": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41234": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 2,
+  "n_hallucinations": 0
+ },
+ "41236": {
+  "score": 0.75,
+  "coverage": 0.75,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41243": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41235": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41240": {
+  "score": 0.7333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 0,
+  "n_hallucinations": 1
+ },
+ "41239": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41242": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41238": {
+  "score": 0.6666666666666666,
+  "coverage": 0.667,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 2,
+  "n_hallucinations": 0
+ },
+ "41244": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41237": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 2,
+  "n_hallucinations": 0
+ },
+ "41245": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41241": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41249": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41247": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41246": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41252": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41248": {
+  "score": 0.6666666666666666,
+  "coverage": 0.667,
+  "n_messages": 6,
+  "n_missing": 2,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41253": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41255": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41254": {
+  "score": 0.6666666666666666,
+  "coverage": 0.667,
+  "n_messages": 6,
+  "n_missing": 2,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41250": {
+  "score": 0.6166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 3
+ },
+ "41251": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41257": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41259": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41256": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 2,
+  "n_hallucinations": 0
+ },
+ "41263": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41260": {
+  "score": 0.9,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 1
+ },
+ "41261": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41262": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41258": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41267": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41264": {
+  "score": 0.75,
+  "coverage": 0.75,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41265": {
+  "score": 0.8333333333333334,
+  "coverage": 0.833,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41275": {
+  "score": 0.9,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 1
+ },
+ "41272": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41266": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41269": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41270": {
+  "score": 0.9,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 1
+ },
+ "41268": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41271": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41274": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41273": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41280": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41281": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41276": {
+  "score": 0.75,
+  "coverage": 0.75,
+  "n_messages": 6,
+  "n_missing": 1,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41278": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41277": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41283": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41282": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41279": {
+  "score": 1.0,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 0
+ },
+ "41284": {
+  "score": 0.9166666666666666,
+  "coverage": 0.917,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 1,
+  "n_hallucinations": 0
+ },
+ "41285": {
+  "score": 0.6,
+  "coverage": 1.0,
+  "n_messages": 6,
+  "n_missing": 0,
+  "n_weak": 0,
+  "n_hallucinations": 4
+ }
+}

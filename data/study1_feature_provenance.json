@@ -1,0 +1,2002 @@
+{
+ "40786": {
+  "item_id": 6635,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "40788": {
+  "item_id": 6635,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "40790": {
+  "item_id": 6635,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "40787": {
+  "item_id": 6635,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "40789": {
+  "item_id": 6635,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "40791": {
+  "item_id": 6636,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "40792": {
+  "item_id": 6636,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "40795": {
+  "item_id": 6636,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "40794": {
+  "item_id": 6636,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "40793": {
+  "item_id": 6636,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "40798": {
+  "item_id": 6637,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "40797": {
+  "item_id": 6637,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "40796": {
+  "item_id": 6637,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "40800": {
+  "item_id": 6637,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "40799": {
+  "item_id": 6637,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "40801": {
+  "item_id": 6638,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "40802": {
+  "item_id": 6638,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "40804": {
+  "item_id": 6638,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "40805": {
+  "item_id": 6638,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "40803": {
+  "item_id": 6638,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "40806": {
+  "item_id": 6639,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "40810": {
+  "item_id": 6639,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "40807": {
+  "item_id": 6639,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "40808": {
+  "item_id": 6639,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "40809": {
+  "item_id": 6639,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "40812": {
+  "item_id": 6640,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "40811": {
+  "item_id": 6640,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "40814": {
+  "item_id": 6640,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "40813": {
+  "item_id": 6640,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "40815": {
+  "item_id": 6640,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "40817": {
+  "item_id": 6641,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "40820": {
+  "item_id": 6641,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "40816": {
+  "item_id": 6641,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "40819": {
+  "item_id": 6641,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "40818": {
+  "item_id": 6641,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "40822": {
+  "item_id": 6642,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "40821": {
+  "item_id": 6642,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "40823": {
+  "item_id": 6642,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "40824": {
+  "item_id": 6642,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "40825": {
+  "item_id": 6642,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "40826": {
+  "item_id": 6643,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "40827": {
+  "item_id": 6643,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "40828": {
+  "item_id": 6643,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "40829": {
+  "item_id": 6643,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "40830": {
+  "item_id": 6643,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "40833": {
+  "item_id": 6644,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "40831": {
+  "item_id": 6644,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "40832": {
+  "item_id": 6644,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "40834": {
+  "item_id": 6644,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "40835": {
+  "item_id": 6644,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "40836": {
+  "item_id": 6645,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "40837": {
+  "item_id": 6645,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "40838": {
+  "item_id": 6645,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "40840": {
+  "item_id": 6645,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "40839": {
+  "item_id": 6645,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "40842": {
+  "item_id": 6646,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "40845": {
+  "item_id": 6646,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "40843": {
+  "item_id": 6646,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "40841": {
+  "item_id": 6646,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "40844": {
+  "item_id": 6646,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "40846": {
+  "item_id": 6647,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "40847": {
+  "item_id": 6647,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "40848": {
+  "item_id": 6647,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "40849": {
+  "item_id": 6647,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "40850": {
+  "item_id": 6647,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "40851": {
+  "item_id": 6648,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "40855": {
+  "item_id": 6648,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "40852": {
+  "item_id": 6648,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "40853": {
+  "item_id": 6648,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "40854": {
+  "item_id": 6648,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "40856": {
+  "item_id": 6649,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "40857": {
+  "item_id": 6649,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "40858": {
+  "item_id": 6649,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "40859": {
+  "item_id": 6649,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "40860": {
+  "item_id": 6649,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "40861": {
+  "item_id": 6650,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "40863": {
+  "item_id": 6650,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "40862": {
+  "item_id": 6650,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "40864": {
+  "item_id": 6650,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "40865": {
+  "item_id": 6650,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "40866": {
+  "item_id": 6651,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "40868": {
+  "item_id": 6651,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "40867": {
+  "item_id": 6651,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "40869": {
+  "item_id": 6651,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "40870": {
+  "item_id": 6651,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "40871": {
+  "item_id": 6652,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "40872": {
+  "item_id": 6652,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "40873": {
+  "item_id": 6652,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "40874": {
+  "item_id": 6652,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "40875": {
+  "item_id": 6652,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "40877": {
+  "item_id": 6653,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "40876": {
+  "item_id": 6653,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "40880": {
+  "item_id": 6653,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "40878": {
+  "item_id": 6653,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "40879": {
+  "item_id": 6653,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "40883": {
+  "item_id": 6654,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "40885": {
+  "item_id": 6654,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "40881": {
+  "item_id": 6654,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "40884": {
+  "item_id": 6654,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "40882": {
+  "item_id": 6654,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "40886": {
+  "item_id": 6655,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "40888": {
+  "item_id": 6655,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "40887": {
+  "item_id": 6655,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "40889": {
+  "item_id": 6655,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "40890": {
+  "item_id": 6655,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "40926": {
+  "item_id": 6663,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "40927": {
+  "item_id": 6663,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "40930": {
+  "item_id": 6663,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "40928": {
+  "item_id": 6663,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "40929": {
+  "item_id": 6663,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "40892": {
+  "item_id": 6656,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "40893": {
+  "item_id": 6656,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "40891": {
+  "item_id": 6656,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "40894": {
+  "item_id": 6656,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "40895": {
+  "item_id": 6656,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "40896": {
+  "item_id": 6657,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "40897": {
+  "item_id": 6657,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "40898": {
+  "item_id": 6657,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "40900": {
+  "item_id": 6657,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "40899": {
+  "item_id": 6657,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "40901": {
+  "item_id": 6658,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "40902": {
+  "item_id": 6658,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "40905": {
+  "item_id": 6658,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "40903": {
+  "item_id": 6658,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "40904": {
+  "item_id": 6658,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "40906": {
+  "item_id": 6659,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "40907": {
+  "item_id": 6659,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "40908": {
+  "item_id": 6659,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "40910": {
+  "item_id": 6659,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "40909": {
+  "item_id": 6659,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "40911": {
+  "item_id": 6660,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "40913": {
+  "item_id": 6660,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "40912": {
+  "item_id": 6660,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "40915": {
+  "item_id": 6660,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "40914": {
+  "item_id": 6660,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "40916": {
+  "item_id": 6661,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "40918": {
+  "item_id": 6661,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "40920": {
+  "item_id": 6661,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "40917": {
+  "item_id": 6661,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "40919": {
+  "item_id": 6661,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "40931": {
+  "item_id": 6664,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "40932": {
+  "item_id": 6664,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "40933": {
+  "item_id": 6664,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "40934": {
+  "item_id": 6664,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "40935": {
+  "item_id": 6664,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "40946": {
+  "item_id": 6667,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "40947": {
+  "item_id": 6667,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "40950": {
+  "item_id": 6667,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "40948": {
+  "item_id": 6667,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "40949": {
+  "item_id": 6667,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "40951": {
+  "item_id": 6668,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "40955": {
+  "item_id": 6668,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "40953": {
+  "item_id": 6668,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "40952": {
+  "item_id": 6668,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "40954": {
+  "item_id": 6668,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "40961": {
+  "item_id": 6670,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "40965": {
+  "item_id": 6670,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "40963": {
+  "item_id": 6670,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "40962": {
+  "item_id": 6670,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "40964": {
+  "item_id": 6670,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "40968": {
+  "item_id": 6671,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "40966": {
+  "item_id": 6671,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "40967": {
+  "item_id": 6671,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "40970": {
+  "item_id": 6671,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "40969": {
+  "item_id": 6671,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "40972": {
+  "item_id": 6672,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "40971": {
+  "item_id": 6672,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "40973": {
+  "item_id": 6672,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "40975": {
+  "item_id": 6672,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "40974": {
+  "item_id": 6672,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "40977": {
+  "item_id": 6673,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "40976": {
+  "item_id": 6673,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "40979": {
+  "item_id": 6673,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "40980": {
+  "item_id": 6673,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "40978": {
+  "item_id": 6673,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "40981": {
+  "item_id": 6674,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "40982": {
+  "item_id": 6674,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "40983": {
+  "item_id": 6674,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "40985": {
+  "item_id": 6674,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "40984": {
+  "item_id": 6674,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "40990": {
+  "item_id": 6675,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "40988": {
+  "item_id": 6675,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "40987": {
+  "item_id": 6675,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "40989": {
+  "item_id": 6675,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "40986": {
+  "item_id": 6675,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "40993": {
+  "item_id": 6676,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "40991": {
+  "item_id": 6676,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "40995": {
+  "item_id": 6676,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "40992": {
+  "item_id": 6676,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "40994": {
+  "item_id": 6676,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "40996": {
+  "item_id": 6677,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "40998": {
+  "item_id": 6677,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "40997": {
+  "item_id": 6677,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "41000": {
+  "item_id": 6677,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "40999": {
+  "item_id": 6677,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "41002": {
+  "item_id": 6678,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "41001": {
+  "item_id": 6678,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "41004": {
+  "item_id": 6678,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "41003": {
+  "item_id": 6678,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "41005": {
+  "item_id": 6678,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "41006": {
+  "item_id": 6679,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "41008": {
+  "item_id": 6679,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "41007": {
+  "item_id": 6679,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "41010": {
+  "item_id": 6679,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "41009": {
+  "item_id": 6679,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "41011": {
+  "item_id": 6680,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "41012": {
+  "item_id": 6680,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "41015": {
+  "item_id": 6680,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "41013": {
+  "item_id": 6680,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "41014": {
+  "item_id": 6680,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "41016": {
+  "item_id": 6681,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "41017": {
+  "item_id": 6681,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "41020": {
+  "item_id": 6681,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "41019": {
+  "item_id": 6681,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "41018": {
+  "item_id": 6681,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "41021": {
+  "item_id": 6682,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "41022": {
+  "item_id": 6682,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "41025": {
+  "item_id": 6682,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "41023": {
+  "item_id": 6682,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "41024": {
+  "item_id": 6682,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "41026": {
+  "item_id": 6683,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "41027": {
+  "item_id": 6683,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "41030": {
+  "item_id": 6683,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "41028": {
+  "item_id": 6683,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "41029": {
+  "item_id": 6683,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "41031": {
+  "item_id": 6684,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "41033": {
+  "item_id": 6684,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "41034": {
+  "item_id": 6684,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "41035": {
+  "item_id": 6684,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "41032": {
+  "item_id": 6684,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "41036": {
+  "item_id": 6685,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "41037": {
+  "item_id": 6685,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "41038": {
+  "item_id": 6685,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "41040": {
+  "item_id": 6685,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "41039": {
+  "item_id": 6685,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "41041": {
+  "item_id": 6686,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "41042": {
+  "item_id": 6686,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "41045": {
+  "item_id": 6686,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "41043": {
+  "item_id": 6686,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "41044": {
+  "item_id": 6686,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "41046": {
+  "item_id": 6687,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "41047": {
+  "item_id": 6687,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "41050": {
+  "item_id": 6687,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "41048": {
+  "item_id": 6687,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "41049": {
+  "item_id": 6687,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "41052": {
+  "item_id": 6688,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "41051": {
+  "item_id": 6688,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "41053": {
+  "item_id": 6688,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "41055": {
+  "item_id": 6688,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "41054": {
+  "item_id": 6688,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "41056": {
+  "item_id": 6689,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "41057": {
+  "item_id": 6689,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "41060": {
+  "item_id": 6689,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "41058": {
+  "item_id": 6689,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "41059": {
+  "item_id": 6689,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "41066": {
+  "item_id": 6691,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "41067": {
+  "item_id": 6691,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "41068": {
+  "item_id": 6691,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "41070": {
+  "item_id": 6691,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "41069": {
+  "item_id": 6691,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "41075": {
+  "item_id": 6692,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "41072": {
+  "item_id": 6692,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "41073": {
+  "item_id": 6692,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "41071": {
+  "item_id": 6692,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "41074": {
+  "item_id": 6692,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "41077": {
+  "item_id": 6693,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "41078": {
+  "item_id": 6693,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "41080": {
+  "item_id": 6693,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "41076": {
+  "item_id": 6693,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "41079": {
+  "item_id": 6693,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "41081": {
+  "item_id": 6694,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "41085": {
+  "item_id": 6694,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "41082": {
+  "item_id": 6694,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "41083": {
+  "item_id": 6694,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "41084": {
+  "item_id": 6694,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "40921": {
+  "item_id": 6662,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "40923": {
+  "item_id": 6662,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "40922": {
+  "item_id": 6662,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "40924": {
+  "item_id": 6662,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "40925": {
+  "item_id": 6662,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "40936": {
+  "item_id": 6665,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "40937": {
+  "item_id": 6665,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "40938": {
+  "item_id": 6665,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "40939": {
+  "item_id": 6665,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "40940": {
+  "item_id": 6665,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "40941": {
+  "item_id": 6666,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "40943": {
+  "item_id": 6666,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "40945": {
+  "item_id": 6666,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "40944": {
+  "item_id": 6666,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "40942": {
+  "item_id": 6666,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "40958": {
+  "item_id": 6669,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "40956": {
+  "item_id": 6669,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "40957": {
+  "item_id": 6669,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "40959": {
+  "item_id": 6669,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "40960": {
+  "item_id": 6669,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "41062": {
+  "item_id": 6690,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "41061": {
+  "item_id": 6690,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "41063": {
+  "item_id": 6690,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "41064": {
+  "item_id": 6690,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "41065": {
+  "item_id": 6690,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "41086": {
+  "item_id": 6695,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "41088": {
+  "item_id": 6695,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "41087": {
+  "item_id": 6695,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "41089": {
+  "item_id": 6695,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "41090": {
+  "item_id": 6695,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "41093": {
+  "item_id": 6696,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "41091": {
+  "item_id": 6696,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "41095": {
+  "item_id": 6696,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "41092": {
+  "item_id": 6696,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "41094": {
+  "item_id": 6696,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "41097": {
+  "item_id": 6697,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "41098": {
+  "item_id": 6697,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "41096": {
+  "item_id": 6697,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "41099": {
+  "item_id": 6697,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "41100": {
+  "item_id": 6697,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "41101": {
+  "item_id": 6698,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "41103": {
+  "item_id": 6698,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "41102": {
+  "item_id": 6698,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "41104": {
+  "item_id": 6698,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "41105": {
+  "item_id": 6698,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "41106": {
+  "item_id": 6699,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "41108": {
+  "item_id": 6699,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "41110": {
+  "item_id": 6699,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "41107": {
+  "item_id": 6699,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "41109": {
+  "item_id": 6699,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "41115": {
+  "item_id": 6700,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "41111": {
+  "item_id": 6700,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "41113": {
+  "item_id": 6700,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "41112": {
+  "item_id": 6700,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "41114": {
+  "item_id": 6700,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "41117": {
+  "item_id": 6701,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "41120": {
+  "item_id": 6701,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "41116": {
+  "item_id": 6701,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "41118": {
+  "item_id": 6701,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "41119": {
+  "item_id": 6701,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "41121": {
+  "item_id": 6702,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "41122": {
+  "item_id": 6702,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "41124": {
+  "item_id": 6702,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "41125": {
+  "item_id": 6702,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "41123": {
+  "item_id": 6702,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "41126": {
+  "item_id": 6703,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "41127": {
+  "item_id": 6703,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "41128": {
+  "item_id": 6703,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "41130": {
+  "item_id": 6703,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "41129": {
+  "item_id": 6703,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "41131": {
+  "item_id": 6704,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "41132": {
+  "item_id": 6704,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "41135": {
+  "item_id": 6704,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "41133": {
+  "item_id": 6704,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "41134": {
+  "item_id": 6704,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "41281": {
+  "item_id": 6734,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "41282": {
+  "item_id": 6734,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "41283": {
+  "item_id": 6734,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "41285": {
+  "item_id": 6734,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "41284": {
+  "item_id": 6734,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "41136": {
+  "item_id": 6705,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "41140": {
+  "item_id": 6705,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "41137": {
+  "item_id": 6705,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "41138": {
+  "item_id": 6705,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "41139": {
+  "item_id": 6705,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "41141": {
+  "item_id": 6706,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "41142": {
+  "item_id": 6706,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "41143": {
+  "item_id": 6706,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "41145": {
+  "item_id": 6706,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "41144": {
+  "item_id": 6706,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "41151": {
+  "item_id": 6708,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "41155": {
+  "item_id": 6708,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "41152": {
+  "item_id": 6708,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "41154": {
+  "item_id": 6708,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "41153": {
+  "item_id": 6708,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "41156": {
+  "item_id": 6709,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "41158": {
+  "item_id": 6709,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "41157": {
+  "item_id": 6709,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "41159": {
+  "item_id": 6709,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "41160": {
+  "item_id": 6709,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "41148": {
+  "item_id": 6707,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "41146": {
+  "item_id": 6707,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "41150": {
+  "item_id": 6707,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "41147": {
+  "item_id": 6707,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "41149": {
+  "item_id": 6707,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "41163": {
+  "item_id": 6710,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "41165": {
+  "item_id": 6710,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "41162": {
+  "item_id": 6710,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "41164": {
+  "item_id": 6710,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "41161": {
+  "item_id": 6710,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "41168": {
+  "item_id": 6711,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "41167": {
+  "item_id": 6711,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "41170": {
+  "item_id": 6711,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "41166": {
+  "item_id": 6711,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "41169": {
+  "item_id": 6711,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "41173": {
+  "item_id": 6712,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "41171": {
+  "item_id": 6712,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "41172": {
+  "item_id": 6712,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "41175": {
+  "item_id": 6712,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "41174": {
+  "item_id": 6712,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "41176": {
+  "item_id": 6713,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "41180": {
+  "item_id": 6713,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "41177": {
+  "item_id": 6713,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "41179": {
+  "item_id": 6713,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "41178": {
+  "item_id": 6713,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "41183": {
+  "item_id": 6714,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "41185": {
+  "item_id": 6714,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "41181": {
+  "item_id": 6714,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "41182": {
+  "item_id": 6714,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "41184": {
+  "item_id": 6714,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "41186": {
+  "item_id": 6715,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "41187": {
+  "item_id": 6715,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "41190": {
+  "item_id": 6715,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "41189": {
+  "item_id": 6715,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "41188": {
+  "item_id": 6715,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "41191": {
+  "item_id": 6716,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "41193": {
+  "item_id": 6716,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "41192": {
+  "item_id": 6716,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "41194": {
+  "item_id": 6716,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "41195": {
+  "item_id": 6716,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "41198": {
+  "item_id": 6717,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "41200": {
+  "item_id": 6717,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "41196": {
+  "item_id": 6717,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "41197": {
+  "item_id": 6717,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "41199": {
+  "item_id": 6717,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "41201": {
+  "item_id": 6718,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "41205": {
+  "item_id": 6718,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "41203": {
+  "item_id": 6718,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "41202": {
+  "item_id": 6718,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "41204": {
+  "item_id": 6718,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "41207": {
+  "item_id": 6719,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "41206": {
+  "item_id": 6719,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "41208": {
+  "item_id": 6719,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "41209": {
+  "item_id": 6719,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "41210": {
+  "item_id": 6719,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "41211": {
+  "item_id": 6720,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "41212": {
+  "item_id": 6720,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "41213": {
+  "item_id": 6720,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "41215": {
+  "item_id": 6720,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "41214": {
+  "item_id": 6720,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "41216": {
+  "item_id": 6721,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "41220": {
+  "item_id": 6721,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "41218": {
+  "item_id": 6721,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "41217": {
+  "item_id": 6721,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "41219": {
+  "item_id": 6721,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "41223": {
+  "item_id": 6722,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "41222": {
+  "item_id": 6722,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "41221": {
+  "item_id": 6722,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "41224": {
+  "item_id": 6722,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "41225": {
+  "item_id": 6722,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "41231": {
+  "item_id": 6724,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "41232": {
+  "item_id": 6724,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "41234": {
+  "item_id": 6724,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "41235": {
+  "item_id": 6724,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "41233": {
+  "item_id": 6724,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "41226": {
+  "item_id": 6723,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "41230": {
+  "item_id": 6723,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "41228": {
+  "item_id": 6723,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "41229": {
+  "item_id": 6723,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "41227": {
+  "item_id": 6723,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "41236": {
+  "item_id": 6725,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "41238": {
+  "item_id": 6725,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "41237": {
+  "item_id": 6725,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "41240": {
+  "item_id": 6725,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "41239": {
+  "item_id": 6725,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "41243": {
+  "item_id": 6726,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "41242": {
+  "item_id": 6726,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "41245": {
+  "item_id": 6726,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "41244": {
+  "item_id": 6726,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "41241": {
+  "item_id": 6726,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "41246": {
+  "item_id": 6727,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "41249": {
+  "item_id": 6727,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "41248": {
+  "item_id": 6727,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "41247": {
+  "item_id": 6727,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "41250": {
+  "item_id": 6727,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "41252": {
+  "item_id": 6728,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "41253": {
+  "item_id": 6728,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "41254": {
+  "item_id": 6728,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "41251": {
+  "item_id": 6728,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "41255": {
+  "item_id": 6728,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "41257": {
+  "item_id": 6729,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "41256": {
+  "item_id": 6729,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "41258": {
+  "item_id": 6729,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "41259": {
+  "item_id": 6729,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "41260": {
+  "item_id": 6729,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "41263": {
+  "item_id": 6730,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "41265": {
+  "item_id": 6730,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "41262": {
+  "item_id": 6730,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "41264": {
+  "item_id": 6730,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "41261": {
+  "item_id": 6730,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "41267": {
+  "item_id": 6731,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "41266": {
+  "item_id": 6731,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "41268": {
+  "item_id": 6731,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "41269": {
+  "item_id": 6731,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "41270": {
+  "item_id": 6731,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "41275": {
+  "item_id": 6732,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "41272": {
+  "item_id": 6732,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "41273": {
+  "item_id": 6732,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "41271": {
+  "item_id": 6732,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "41274": {
+  "item_id": 6732,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ },
+ "41280": {
+  "item_id": 6733,
+  "model": "meta-llama/Meta-Llama-3.1-405B-Instruct-FP8"
+ },
+ "41276": {
+  "item_id": 6733,
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ "41277": {
+  "item_id": 6733,
+  "model": "mistralai/Magistral-Small-2509"
+ },
+ "41278": {
+  "item_id": 6733,
+  "model": "meta-llama/Llama-3.3-70B-Instruct"
+ },
+ "41279": {
+  "item_id": 6733,
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+ }
+}

@@ -1,0 +1,2967 @@
+{
+ "13734": {
+  "final": "Wenn die Symptome sehr stark sind, können Sie vielleicht eine Behandlung machen. PTBS, Angst und Depressionen gehen oft gut weg. Das geht gut, wenn ein Therapeut hilft. Es gibt verschiedene Behandlungen für PTBS. Zum Beispiel die kognitive Verarbeitungstherapie oder EMDR. Die kognitive Verarbeitungstherapie dauert nicht lange. Sie dauert meist nur 17 Sitzungen.",
+  "final_round": 0,
+  "first_draft": "Wenn die Symptome sehr stark sind, können Sie vielleicht eine Behandlung machen. PTBS, Angst und Depressionen gehen oft gut weg. Das geht gut, wenn ein Therapeut hilft. Es gibt verschiedene Behandlungen für PTBS. Zum Beispiel die kognitive Verarbeitungstherapie oder EMDR. Die kognitive Verarbeitungstherapie dauert nicht lange. Sie dauert meist nur 17 Sitzungen.",
+  "rounds": 3,
+  "converged": false,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Wenn die Symptome sehr stark sind, können Sie vielleicht eine Behandlung machen. PTBS, Angst und Depressionen gehen oft gut weg. Das geht gut, wenn ein Therapeut hilft. Es gibt verschiedene Behandlungen für PTBS. Zum Beispiel die kognitive Verarbeitungstherapie oder EMDR. Die kognitive Verarbeitungstherapie dauert nicht lange. Sie dauert meist nur 17 Sitzungen.",
+    "tool_critic": {
+     "passed": false,
+     "violations": [
+      "Text ist noch zu komplex (Komplexitäts-Score 1.0, Ziel ≤ 1.0). Verwende einfachere Wörter und kürzere Sätze.",
+      "Lesbarkeitsniveau zu hoch (Wiener Sachtextformel 5.8, Ziel ≤ 5.0)."
+     ],
+     "metrics": {
+      "complexity": 0.9737390279769897,
+      "wiener_sachtextformel": 5.753403296703297,
+      "avg_sentence_length_words": 7.428571428571429
+     }
+    },
+    "faithfulness": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "faithfulness": 0.8571428571428571
+     }
+    },
+    "rule_critic": {
+     "passed": false,
+     "violations": [
+      {
+       "rule": 3,
+       "quote": "PTBS, Angst und Depressionen",
+       "fix": "Verwenden Sie einfache Wörter statt Fachbegriffe, z. B. „Trauma, Angst und Depressionen“."
+      },
+      {
+       "rule": 4,
+       "quote": "PTBS",
+       "fix": "Schreiben Sie das Wort aus, z. B. „posttraumatische Belastungsstörung“ oder ersetzen Sie es durch ein einfaches Wort."
+      },
+      {
+       "rule": 4,
+       "quote": "EMDR",
+       "fix": "Schreiben Sie das Wort aus oder ersetzen Sie es durch eine einfache Beschreibung, z. B. „eine spezielle Therapie, die das Gehirn unterstützt“."
+      },
+      {
+       "rule": 5,
+       "quote": "eine Behandlung machen",
+       "fix": "Verwenden Sie ein Verb, z. B. „sich behandeln lassen“."
+      },
+      {
+       "rule": 9,
+       "quote": "Zum Beispiel die kognitive Verarbeitungstherapie oder EMDR.",
+       "fix": "Formulieren Sie einen vollständigen Satz, z. B. „Zum Beispiel gibt es die kognitive Verarbeitungstherapie oder EMDR.“"
+      }
+     ],
+     "content_issues": [
+      {
+       "type": "verändert",
+       "detail": "Die Formulierung „können Sie vielleicht eine Behandlung machen“ ändert die ursprüngliche Empfehlung „sollten Sie eventuell eine Behandlung in Erwägung ziehen“."
+      }
+     ]
+    },
+    "feedback": [
+     "Text ist noch zu komplex (Komplexitäts-Score 1.0, Ziel ≤ 1.0). Verwende einfachere Wörter und kürzere Sätze.",
+     "Lesbarkeitsniveau zu hoch (Wiener Sachtextformel 5.8, Ziel ≤ 5.0).",
+     "Regel 3 verletzt bei „PTBS, Angst und Depressionen“ — Verwenden Sie einfache Wörter statt Fachbegriffe, z. B. „Trauma, Angst und Depressionen“.",
+     "Regel 4 verletzt bei „PTBS“ — Schreiben Sie das Wort aus, z. B. „posttraumatische Belastungsstörung“ oder ersetzen Sie es durch ein einfaches Wort.",
+     "Regel 4 verletzt bei „EMDR“ — Schreiben Sie das Wort aus oder ersetzen Sie es durch eine einfache Beschreibung, z. B. „eine spezielle Therapie, die das Gehirn unterstützt“.",
+     "Regel 5 verletzt bei „eine Behandlung machen“ — Verwenden Sie ein Verb, z. B. „sich behandeln lassen“.",
+     "Regel 9 verletzt bei „Zum Beispiel die kognitive Verarbeitungstherapie oder EMDR.“ — Formulieren Sie einen vollständigen Satz, z. B. „Zum Beispiel gibt es die kognitive Verarbeitungstherapie oder EMDR.“",
+     "Inhalt verändert: Die Formulierung „können Sie vielleicht eine Behandlung machen“ ändert die ursprüngliche Empfehlung „sollten Sie eventuell eine Behandlung in Erwägung ziehen“."
+    ]
+   },
+   {
+    "round": 1,
+    "draft": "Wenn die Symptome sehr stark sind, sollten Sie sich vielleicht behandeln lassen. Trauma, Angst und Depressionen gehen oft gut weg. Das geht gut, wenn ein Therapeut hilft. Es gibt verschiedene Behandlungen für Trauma. Zum Beispiel gibt es die kognitive Verarbeitungstherapie oder eine spezielle Therapie, die das Gehirn unterstützt. Die kognitive Verarbeitungstherapie dauert nicht lange. Sie dauert meist nur 17 Sitzungen.",
+    "tool_critic": {
+     "passed": false,
+     "violations": [
+      "Text ist noch zu komplex (Komplexitäts-Score 1.0, Ziel ≤ 1.0). Verwende einfachere Wörter und kürzere Sätze.",
+      "Lesbarkeitsniveau zu hoch (Wiener Sachtextformel 6.9, Ziel ≤ 5.0)."
+     ],
+     "metrics": {
+      "complexity": 0.9802995920181274,
+      "wiener_sachtextformel": 6.894976190476191,
+      "avg_sentence_length_words": 8.571428571428571
+     }
+    },
+    "faithfulness": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "faithfulness": 0.5714285714285714
+     }
+    },
+    "rule_critic": {
+     "passed": false,
+     "violations": [
+      {
+       "rule": 3,
+       "quote": "kognitive Verarbeitungstherapie",
+       "fix": "Verwende ein einfaches Wort wie „Therapie“ oder erkläre den Begriff in einfachen Worten."
+      },
+      {
+       "rule": 5,
+       "quote": "Es gibt verschiedene Behandlungen für Trauma.",
+       "fix": "Formuliere mit einem Verb, z. B. „Man kann verschiedene Therapien für Trauma nutzen.“"
+      },
+      {
+       "rule": 9,
+       "quote": "Zum Beispiel gibt es die kognitive Verarbeitungstherapie oder eine spezielle Therapie, die das Gehirn unterstützt.",
+       "fix": "Teile den Satz: „Zum Beispiel gibt es die kognitive Verarbeitungstherapie. Es gibt auch eine spezielle Therapie, die das Gehirn unterstützt.“"
+      },
+      {
+       "rule": 13,
+       "quote": "Es gibt verschiedene Behandlungen für Trauma… kognitive Verarbeitungstherapie",
+       "fix": "Verwende für das Gleiche immer das gleiche Wort, z. B. nur „Therapie“."
+      },
+      {
+       "rule": 2,
+       "quote": "Verarbeitungstherapie",
+       "fix": "Ersetze das lange Wort durch ein kürzeres, z. B. „Therapie“."
+      }
+     ],
+     "content_issues": [
+      {
+       "type": "weggelassen",
+       "detail": "Der Begriff PTBS (posttraumatische Belastungsstörung) fehlt."
+      },
+      {
+       "type": "weggelassen",
+       "detail": "Die Behandlung EMDR wird nicht erwähnt."
+      },
+      {
+       "type": "weggelassen",
+       "detail": "Der Hinweis auf einen ausgebildeten Therapeuten fehlt."
+      },
+      {
+       "type": "hinzugefügt",
+       "detail": "„eine spezielle Therapie, die das Gehirn unterstützt“ ist nicht im Originaltext enthalten."
+      }
+     ]
+    },
+    "feedback": [
+     "Text ist noch zu komplex (Komplexitäts-Score 1.0, Ziel ≤ 1.0). Verwende einfachere Wörter und kürzere Sätze.",
+     "Lesbarkeitsniveau zu hoch (Wiener Sachtextformel 6.9, Ziel ≤ 5.0).",
+     "Regel 3 verletzt bei „kognitive Verarbeitungstherapie“ — Verwende ein einfaches Wort wie „Therapie“ oder erkläre den Begriff in einfachen Worten.",
+     "Regel 5 verletzt bei „Es gibt verschiedene Behandlungen für Trauma.“ — Formuliere mit einem Verb, z. B. „Man kann verschiedene Therapien für Trauma nutzen.“",
+     "Regel 9 verletzt bei „Zum Beispiel gibt es die kognitive Verarbeitungstherapie oder eine spezielle The“ — Teile den Satz: „Zum Beispiel gibt es die kognitive Verarbeitungstherapie. Es gibt auch eine spezielle Therapie, die das Gehirn unterstützt.“",
+     "Regel 13 verletzt bei „Es gibt verschiedene Behandlungen für Trauma… kognitive Verarbeitungstherapie“ — Verwende für das Gleiche immer das gleiche Wort, z. B. nur „Therapie“.",
+     "Regel 2 verletzt bei „Verarbeitungstherapie“ — Ersetze das lange Wort durch ein kürzeres, z. B. „Therapie“.",
+     "Inhalt weggelassen: Der Begriff PTBS (posttraumatische Belastungsstörung) fehlt.",
+     "Inhalt weggelassen: Die Behandlung EMDR wird nicht erwähnt.",
+     "Inhalt weggelassen: Der Hinweis auf einen ausgebildeten Therapeuten fehlt.",
+     "Inhalt hinzugefügt: „eine spezielle Therapie, die das Gehirn unterstützt“ ist nicht im Originaltext enthalten."
+    ]
+   },
+   {
+    "round": 2,
+    "draft": "Wenn die Symptome sehr stark sind, sollten Sie sich vielleicht behandeln lassen. PTBS, Angst und Depressionen gehen oft gut weg. Das geht gut, wenn ein Therapeut hilft. Man kann verschiedene Therapien für PTBS nutzen. Zum Beispiel gibt es die kognitive Therapie. Es gibt auch eine Therapie, die EMDR heißt. Die kognitive Therapie dauert nicht lange. Sie dauert meist nur 17 Sitzungen.",
+    "tool_critic": {
+     "passed": false,
+     "violations": [
+      "Text ist noch zu komplex (Komplexitäts-Score 1.0, Ziel ≤ 1.0). Verwende einfachere Wörter und kürzere Sätze.",
+      "Lesbarkeitsniveau zu hoch (Wiener Sachtextformel 5.4, Ziel ≤ 5.0)."
+     ],
+     "metrics": {
+      "complexity": 0.9717220067977905,
+      "wiener_sachtextformel": 5.358752459016395,
+      "avg_sentence_length_words": 7.625
+     }
+    },
+    "faithfulness": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "faithfulness": 0.75
+     }
+    },
+    "rule_critic": {
+     "passed": false,
+     "violations": [
+      {
+       "rule": 3,
+       "quote": "PTBS",
+       "fix": "Verwende das einfache Wort „posttraumatische Belastungsstörung“."
+      },
+      {
+       "rule": 3,
+       "quote": "Therapeut",
+       "fix": "Verwende das einfache Wort „Helfer“ oder „Berater“."
+      },
+      {
+       "rule": 4,
+       "quote": "PTBS",
+       "fix": "Schreibe das Wort aus: „posttraumatische Belastungsstörung“."
+      },
+      {
+       "rule": 4,
+       "quote": "EMR",
+       "fix": "Schreibe das Wort aus: „EMDR“ und erkläre es einfach, z. B. „eine spezielle Therapie, die EMDR heißt“."
+      },
+      {
+       "rule": 1,
+       "quote": "kognitive Therapie",
+       "fix": "Verwende ein einfaches Wort, z. B. „Denken‑Therapie“ oder „Gedanken‑Therapie“."
+      }
+     ],
+     "content_issues": [
+      {
+       "type": "weggelassen",
+       "detail": "Der Hinweis, dass die starken Symptome die Funktionsfähigkeit beeinträchtigen, fehlt."
+      },
+      {
+       "type": "verändert",
+       "detail": "Im Original wird gesagt, dass PTBS, Angstzustände und Depressionen gut auf eine Behandlung ansprechen, nicht dass sie von selbst „weggehen“."
+      },
+      {
+       "type": "verändert",
+       "detail": "Der Originaltext nennt „ausgebildete Therapeuten“, das wird im vereinfachten Text nicht erwähnt."
+      },
+      {
+       "type": "hinzugefügt",
+       "detail": "Der Name der Therapie wird als „EMR“ angegeben, was im Original „EMDR“ heißt."
+      },
+      {
+       "type": "verändert",
+       "detail": "Im Original heißt die Therapie „kognitive Verarbeitungstherapie“, im vereinfachten Text wird nur „kognitive Therapie“ genannt."
+      }
+     ]
+    },
+    "feedback": [
+     "Text ist noch zu komplex (Komplexitäts-Score 1.0, Ziel ≤ 1.0). Verwende einfachere Wörter und kürzere Sätze.",
+     "Lesbarkeitsniveau zu hoch (Wiener Sachtextformel 5.4, Ziel ≤ 5.0).",
+     "Regel 3 verletzt bei „PTBS“ — Verwende das einfache Wort „posttraumatische Belastungsstörung“.",
+     "Regel 3 verletzt bei „Therapeut“ — Verwende das einfache Wort „Helfer“ oder „Berater“.",
+     "Regel 4 verletzt bei „PTBS“ — Schreibe das Wort aus: „posttraumatische Belastungsstörung“.",
+     "Regel 4 verletzt bei „EMR“ — Schreibe das Wort aus: „EMDR“ und erkläre es einfach, z. B. „eine spezielle Therapie, die EMDR heißt“.",
+     "Regel 1 verletzt bei „kognitive Therapie“ — Verwende ein einfaches Wort, z. B. „Denken‑Therapie“ oder „Gedanken‑Therapie“.",
+     "Inhalt weggelassen: Der Hinweis, dass die starken Symptome die Funktionsfähigkeit beeinträchtigen, fehlt.",
+     "Inhalt verändert: Im Original wird gesagt, dass PTBS, Angstzustände und Depressionen gut auf eine Behandlung ansprechen, nicht dass sie von selbst „weggehen“.",
+     "Inhalt verändert: Der Originaltext nennt „ausgebildete Therapeuten“, das wird im vereinfachten Text nicht erwähnt.",
+     "Inhalt hinzugefügt: Der Name der Therapie wird als „EMR“ angegeben, was im Original „EMDR“ heißt.",
+     "Inhalt verändert: Im Original heißt die Therapie „kognitive Verarbeitungstherapie“, im vereinfachten Text wird nur „kognitive Therapie“ genannt."
+    ]
+   },
+   {
+    "round": 3,
+    "draft": "Wenn die Symptome sehr stark sind, können Sie nicht gut leben. Sie sollten sich dann behandeln lassen. Posttraumatische Belastungsstörung, Angst und Depressionen gehen oft weg. Das geht gut, wenn ein ausgebildeter Helfer hilft. Es gibt verschiedene Therapien für posttraumatische Belastungsstörung. Zum Beispiel gibt es die Gedanken-Therapie. Es gibt auch eine Therapie, die EMDR heißt. EMDR ist eine spezielle Therapie. Die Gedanken-Therapie dauert nicht lange. Sie dauert meist nur 17 Sitzungen.",
+    "tool_critic": {
+     "passed": false,
+     "violations": [
+      "Text ist noch zu komplex (Komplexitäts-Score 1.0, Ziel ≤ 1.0). Verwende einfachere Wörter und kürzere Sätze.",
+      "Lesbarkeitsniveau zu hoch (Wiener Sachtextformel 6.2, Ziel ≤ 5.0)."
+     ],
+     "metrics": {
+      "complexity": 0.9731304049491882,
+      "wiener_sachtextformel": 6.184828571428572,
+      "avg_sentence_length_words": 7.0
+     }
+    },
+    "faithfulness": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "faithfulness": 0.6
+     }
+    },
+    "rule_critic": {
+     "passed": false,
+     "violations": [
+      {
+       "rule": 3,
+       "quote": "Posttraumatische Belastungsstörung, Angst und Depressionen",
+       "fix": "Verwende einfache Wörter, z. B. „starke Belastung nach einem schlimmen Ereignis“, „starke Angst“ und „schwere Traurigkeit“."
+      },
+      {
+       "rule": 3,
+       "quote": "Gedanken‑Therapie",
+       "fix": "Ersetze den Fachbegriff durch eine einfache Formulierung, z. B. „Therapie, bei der man über die belastenden Gedanken spricht“."
+      },
+      {
+       "rule": 4,
+       "quote": "EMDR",
+       "fix": "Schreibe den Namen aus oder ersetze ihn durch eine einfache Beschreibung, z. B. „eine Therapie, bei der Augenbewegungen helfen, belastende Erinnerungen zu verarbeiten“."
+      },
+      {
+       "rule": 6,
+       "quote": "Sie sollten sich dann behandeln lassen.",
+       "fix": "Formuliere aktiv: „Sie sollten dann eine Behandlung machen.“"
+      },
+      {
+       "rule": 5,
+       "quote": "Es gibt verschiedene Therapien für posttraumatische Belastungsstörung.",
+       "fix": "Verwende ein Verb statt eines Nominals: „Man kann verschiedene Therapien für die Belastung nach einem schlimmen Ereignis nutzen.“"
+      }
+     ],
+     "content_issues": [
+      {
+       "type": "verändert",
+       "detail": "Der Ausdruck „ausgebildeter Helfer“ ersetzt das im Original genannte „ausgebildeter Therapeut“."
+      }
+     ]
+    },
+    "feedback": [
+     "Text ist noch zu komplex (Komplexitäts-Score 1.0, Ziel ≤ 1.0). Verwende einfachere Wörter und kürzere Sätze.",
+     "Lesbarkeitsniveau zu hoch (Wiener Sachtextformel 6.2, Ziel ≤ 5.0).",
+     "Regel 3 verletzt bei „Posttraumatische Belastungsstörung, Angst und Depressionen“ — Verwende einfache Wörter, z. B. „starke Belastung nach einem schlimmen Ereignis“, „starke Angst“ und „schwere Traurigkeit“.",
+     "Regel 3 verletzt bei „Gedanken‑Therapie“ — Ersetze den Fachbegriff durch eine einfache Formulierung, z. B. „Therapie, bei der man über die belastenden Gedanken spricht“.",
+     "Regel 4 verletzt bei „EMDR“ — Schreibe den Namen aus oder ersetze ihn durch eine einfache Beschreibung, z. B. „eine Therapie, bei der Augenbewegungen helfen, belastende Erinnerungen zu verarbeiten“.",
+     "Regel 6 verletzt bei „Sie sollten sich dann behandeln lassen.“ — Formuliere aktiv: „Sie sollten dann eine Behandlung machen.“",
+     "Regel 5 verletzt bei „Es gibt verschiedene Therapien für posttraumatische Belastungsstörung.“ — Verwende ein Verb statt eines Nominals: „Man kann verschiedene Therapien für die Belastung nach einem schlimmen Ereignis nutzen.“",
+     "Inhalt verändert: Der Ausdruck „ausgebildeter Helfer“ ersetzt das im Original genannte „ausgebildeter Therapeut“."
+    ]
+   }
+  ]
+ },
+ "14004": {
+  "final": "Ihre Tochter ist in der Grundschule. Sie kann nicht gut malen. Sie vermischt Wörter beim Schreiben. Oder sie überspringt Zeilen. Das kann ein Lernproblem sein.\n\nWenden Sie sich an den Schulberater. Sie beantragen eine Bewertung. Die Beraterin prüft Ihre Tochter. Sie sagt, was Ihre Tochter braucht.\n\nVielleicht braucht Ihre Tochter Hilfe. Zum Beispiel:\n- Übungstherapie\n- Eine Brille\n- Hilfe im Unterricht\n\nDiese Hilfe gibt es nach dem Gesetz für besondere Unterstützung.\n\nBeobachten Sie Ihre Tochter. Prüfen Sie:\n- Wie geht es ihr in der Schule?\n- Wie geht es ihr sonst?\n- Wie fühlt sie sich?\n- Wie benimmt sie sich?\n\nSprechen Sie mit der Beraterin. Erzählen Sie von Ihren Beobachtungen.",
+  "final_round": 1,
+  "first_draft": "Ihre Tochter ist in der Grundschule. Sie kann nicht gut malen. Sie vermischt Wörter beim Schreiben. Oder sie überspringt Zeilen. Das kann ein Lernproblem sein.\n\nWenden Sie sich an den Schulberater. Beantragen Sie eine Beurteilung. Die Beraterin prüft Ihre Tochter. Sie sagt, was Ihre Tochter braucht.\n\nVielleicht braucht Ihre Tochter Hilfe. Zum Beispiel:\n- Ergotherapie\n- Eine Lesebrille\n- Hilfe im Unterricht\n\nDiese Hilfe gibt es nach Abschnitt 504.\n\nBeobachten Sie Ihre Tochter. Prüfen Sie:\n- Wie geht es ihr in der Schule?\n- Wie geht es ihr sonst?\n\nSprechen Sie mit der Beraterin. Erzählen Sie von Ihren Beobachtungen.",
+  "rounds": 3,
+  "converged": false,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Ihre Tochter ist in der Grundschule. Sie kann nicht gut malen. Sie vermischt Wörter beim Schreiben. Oder sie überspringt Zeilen. Das kann ein Lernproblem sein.\n\nWenden Sie sich an den Schulberater. Beantragen Sie eine Beurteilung. Die Beraterin prüft Ihre Tochter. Sie sagt, was Ihre Tochter braucht.\n\nVielleicht braucht Ihre Tochter Hilfe. Zum Beispiel:\n- Ergotherapie\n- Eine Lesebrille\n- Hilfe im Unterricht\n\nDiese Hilfe gibt es nach Abschnitt 504.\n\nBeobachten Sie Ihre Tochter. Prüfen Sie:\n- Wie geht es ihr in der Schule?\n- Wie geht es ihr sonst?\n\nSprechen Sie mit der Beraterin. Erzählen Sie von Ihren Beobachtungen.",
+    "tool_critic": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "complexity": 0.9530118107795715,
+      "wiener_sachtextformel": 4.734640425531915,
+      "avg_sentence_length_words": 6.1875
+     }
+    },
+    "faithfulness": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "faithfulness": 1.0
+     }
+    },
+    "rule_critic": {
+     "passed": false,
+     "violations": [
+      {
+       "rule": 3,
+       "quote": "Ergotherapie",
+       "fix": "Verwenden Sie ein einfaches Wort wie \"Übungstherapie\""
+      },
+      {
+       "rule": 3,
+       "quote": "Lesebrille",
+       "fix": "Verwenden Sie ein einfaches Wort wie \"Brille\""
+      },
+      {
+       "rule": 3,
+       "quote": "Abschnitt 504",
+       "fix": "Erklären Sie in einfachen Worten, z. B. \"nach dem Gesetz für besondere Unterstützung\""
+      },
+      {
+       "rule": 3,
+       "quote": "Beurteilung",
+       "fix": "Verwenden Sie das Wort \"Bewertung\""
+      },
+      {
+       "rule": 5,
+       "quote": "Beantragen Sie eine Beurteilung.",
+       "fix": "Formulieren Sie aktiv, z. B. \"Sie beantragen die Bewertung.\""
+      }
+     ],
+     "content_issues": [
+      {
+       "type": "weggelassen",
+       "detail": "Hinweis, das Verhalten und die Emotionen des Kindes zu beobachten und zu prüfen, fehlt."
+      }
+     ]
+    },
+    "feedback": [
+     "Regel 3 verletzt bei „Ergotherapie“ — Verwenden Sie ein einfaches Wort wie \"Übungstherapie\"",
+     "Regel 3 verletzt bei „Lesebrille“ — Verwenden Sie ein einfaches Wort wie \"Brille\"",
+     "Regel 3 verletzt bei „Abschnitt 504“ — Erklären Sie in einfachen Worten, z. B. \"nach dem Gesetz für besondere Unterstützung\"",
+     "Regel 3 verletzt bei „Beurteilung“ — Verwenden Sie das Wort \"Bewertung\"",
+     "Regel 5 verletzt bei „Beantragen Sie eine Beurteilung.“ — Formulieren Sie aktiv, z. B. \"Sie beantragen die Bewertung.\"",
+     "Inhalt weggelassen: Hinweis, das Verhalten und die Emotionen des Kindes zu beobachten und zu prüfen, fehlt."
+    ]
+   },
+   {
+    "round": 1,
+    "draft": "Ihre Tochter ist in der Grundschule. Sie kann nicht gut malen. Sie vermischt Wörter beim Schreiben. Oder sie überspringt Zeilen. Das kann ein Lernproblem sein.\n\nWenden Sie sich an den Schulberater. Sie beantragen eine Bewertung. Die Beraterin prüft Ihre Tochter. Sie sagt, was Ihre Tochter braucht.\n\nVielleicht braucht Ihre Tochter Hilfe. Zum Beispiel:\n- Übungstherapie\n- Eine Brille\n- Hilfe im Unterricht\n\nDiese Hilfe gibt es nach dem Gesetz für besondere Unterstützung.\n\nBeobachten Sie Ihre Tochter. Prüfen Sie:\n- Wie geht es ihr in der Schule?\n- Wie geht es ihr sonst?\n- Wie fühlt sie sich?\n- Wie benimmt sie sich?\n\nSprechen Sie mit der Beraterin. Erzählen Sie von Ihren Beobachtungen.",
+    "tool_critic": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "complexity": 0.9585935473442078,
+      "wiener_sachtextformel": 4.30157142857143,
+      "avg_sentence_length_words": 6.222222222222222
+     }
+    },
+    "faithfulness": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "faithfulness": 1.0
+     }
+    },
+    "rule_critic": {
+     "passed": false,
+     "violations": [
+      {
+       "rule": 3,
+       "quote": "Übungstherapie",
+       "fix": "Verwende ein einfaches Wort wie „Übung“ oder „Therapie“ statt des Fachbegriffs."
+      },
+      {
+       "rule": 13,
+       "quote": "Wenden Sie sich an den Schulberater. … Die Beraterin prüft Ihre Tochter.",
+       "fix": "Verwende für dieselbe Person immer das gleiche Wort, z. B. nur „Schulberater“ oder nur „Beraterin“."
+      },
+      {
+       "rule": 1,
+       "quote": "Übungstherapie",
+       "fix": "Ersetze das Wort durch ein einfaches Wort, z. B. „Übung“ oder „Therapie“."
+      }
+     ],
+     "content_issues": []
+    },
+    "feedback": [
+     "Regel 3 verletzt bei „Übungstherapie“ — Verwende ein einfaches Wort wie „Übung“ oder „Therapie“ statt des Fachbegriffs.",
+     "Regel 13 verletzt bei „Wenden Sie sich an den Schulberater. … Die Beraterin prüft Ihre Tochter.“ — Verwende für dieselbe Person immer das gleiche Wort, z. B. nur „Schulberater“ oder nur „Beraterin“.",
+     "Regel 1 verletzt bei „Übungstherapie“ — Ersetze das Wort durch ein einfaches Wort, z. B. „Übung“ oder „Therapie“."
+    ]
+   },
+   {
+    "round": 2,
+    "draft": "Ihre Tochter ist in der Grundschule. Sie kann nicht gut malen. Sie vermischt Wörter beim Schreiben. Oder sie überspringt Zeilen. Das kann ein Lernproblem sein.\n\nWenden Sie sich an den Schulberater. Sie beantragen eine Bewertung. Der Schulberater prüft Ihre Tochter. Er sagt, was Ihre Tochter braucht.\n\nVielleicht braucht Ihre Tochter Hilfe. Zum Beispiel:\n- Therapie\n- Eine Brille\n- Hilfe im Unterricht\n\nDiese Hilfe gibt es nach dem Gesetz für besondere Unterstützung.\n\nBeobachten Sie Ihre Tochter. Prüfen Sie:\n- Wie geht es ihr in der Schule?\n- Wie geht es ihr sonst?\n- Wie fühlt sie sich?\n- Wie benimmt sie sich?\n\nSprechen Sie mit dem Schulberater. Erzählen Sie von Ihren Beobachtungen.",
+    "tool_critic": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "complexity": 0.950578510761261,
+      "wiener_sachtextformel": 4.30157142857143,
+      "avg_sentence_length_words": 6.222222222222222
+     }
+    },
+    "faithfulness": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "faithfulness": 1.0
+     }
+    },
+    "rule_critic": {
+     "passed": false,
+     "violations": [
+      {
+       "rule": 2,
+       "quote": "Therapie",
+       "fix": "Verwende ein kürzeres Wort, z. B. \"Behandlung\"."
+      },
+      {
+       "rule": 3,
+       "quote": "Therapie",
+       "fix": "Ersetze das Fachwort durch ein allgemeinverständliches Wort, z. B. \"Behandlung\"."
+      },
+      {
+       "rule": 3,
+       "quote": "Unterstützung",
+       "fix": "Ersetze das Fachwort durch ein einfaches Wort, z. B. \"Hilfe\"."
+      },
+      {
+       "rule": 5,
+       "quote": "Sie beantragen eine Bewertung.",
+       "fix": "Formuliere aktiv und nominalfrei, z. B. \"Sie lassen Ihre Tochter bewerten.\""
+      },
+      {
+       "rule": 2,
+       "quote": "Unterstützung",
+       "fix": "Verwende ein kürzeres Wort, z. B. \"Hilfe\"."
+      }
+     ],
+     "content_issues": [
+      {
+       "type": "weggelassen",
+       "detail": "Die Frage \"Hat meine Tochter eine psychische Störung?\" fehlt im vereinfachten Text."
+      },
+      {
+       "type": "verändert",
+       "detail": "Der Verweis auf \"Abschnitt 504\" wurde zu \"nach dem Gesetz für besondere Unterstützung\" geändert, wodurch ein genauer Hinweis aus dem Original verloren ging."
+      }
+     ]
+    },
+    "feedback": [
+     "Regel 2 verletzt bei „Therapie“ — Verwende ein kürzeres Wort, z. B. \"Behandlung\".",
+     "Regel 3 verletzt bei „Therapie“ — Ersetze das Fachwort durch ein allgemeinverständliches Wort, z. B. \"Behandlung\".",
+     "Regel 3 verletzt bei „Unterstützung“ — Ersetze das Fachwort durch ein einfaches Wort, z. B. \"Hilfe\".",
+     "Regel 5 verletzt bei „Sie beantragen eine Bewertung.“ — Formuliere aktiv und nominalfrei, z. B. \"Sie lassen Ihre Tochter bewerten.\"",
+     "Regel 2 verletzt bei „Unterstützung“ — Verwende ein kürzeres Wort, z. B. \"Hilfe\".",
+     "Inhalt weggelassen: Die Frage \"Hat meine Tochter eine psychische Störung?\" fehlt im vereinfachten Text.",
+     "Inhalt verändert: Der Verweis auf \"Abschnitt 504\" wurde zu \"nach dem Gesetz für besondere Unterstützung\" geändert, wodurch ein genauer Hinweis aus dem Original verloren ging."
+    ]
+   },
+   {
+    "round": 3,
+    "draft": "Ihre Tochter ist in der Grundschule. Sie kann nicht gut malen. Sie vermischt Wörter beim Schreiben. Oder sie überspringt Zeilen. Das kann ein Lernproblem sein.\n\nWenden Sie sich an den Schulberater. Sie lassen Ihre Tochter bewerten. Der Schulberater prüft Ihre Tochter. Er sagt, was Ihre Tochter braucht.\n\nVielleicht braucht Ihre Tochter Hilfe. Zum Beispiel:\n- Behandlung\n- Eine Brille\n- Hilfe im Unterricht\n\nDiese Hilfe gibt es nach Abschnitt 504.\n\nBeobachten Sie Ihre Tochter. Prüfen Sie:\n- Wie geht es ihr in der Schule?\n- Wie geht es ihr sonst?\n- Wie fühlt sie sich?\n- Wie benimmt sie sich?\n\nSprechen Sie mit dem Schulberater. Erzählen Sie von Ihren Beobachtungen.\n\nHat Ihre Tochter eine psychische Störung?",
+    "tool_critic": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "complexity": 0.9475306272506714,
+      "wiener_sachtextformel": 4.014200000000001,
+      "avg_sentence_length_words": 6.105263157894737
+     }
+    },
+    "faithfulness": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "faithfulness": 1.0
+     }
+    },
+    "rule_critic": {
+     "passed": false,
+     "violations": [
+      {
+       "rule": 1,
+       "quote": "Übungstherapie",
+       "fix": "Verwende das einfache Wort \"Übung\""
+      },
+      {
+       "rule": 3,
+       "quote": "psychische Störung",
+       "fix": "Ersetze durch \"psychische Probleme\""
+      },
+      {
+       "rule": 5,
+       "quote": "Bitten Sie den Berater, Ihre Tochter zu prüfen.",
+       "fix": "Formuliere aktiv, z. B. \"Bitten Sie den Berater, Ihre Tochter zu untersuchen\""
+      },
+      {
+       "rule": 2,
+       "quote": "Grundschule",
+       "fix": "Verwende das kürzere Wort \"Schule\""
+      },
+      {
+       "rule": 7,
+       "quote": "nach dem Gesetz 504",
+       "fix": "Formuliere ohne Genitiv, z. B. \"nach Abschnitt 504\""
+      }
+     ],
+     "content_issues": [
+      {
+       "type": "hinzugefügt",
+       "detail": "Der Satz \"Fragen Sie, ob Ihre Tochter eine psychische Störung hat.\" wurde hinzugefügt, war im Original nicht explizit."
+      }
+     ]
+    },
+    "feedback": [
+     "Regel 1 verletzt bei „Übungstherapie“ — Verwende das einfache Wort \"Übung\"",
+     "Regel 3 verletzt bei „psychische Störung“ — Ersetze durch \"psychische Probleme\"",
+     "Regel 5 verletzt bei „Bitten Sie den Berater, Ihre Tochter zu prüfen.“ — Formuliere aktiv, z. B. \"Bitten Sie den Berater, Ihre Tochter zu untersuchen\"",
+     "Regel 2 verletzt bei „Grundschule“ — Verwende das kürzere Wort \"Schule\"",
+     "Regel 7 verletzt bei „nach dem Gesetz 504“ — Formuliere ohne Genitiv, z. B. \"nach Abschnitt 504\"",
+     "Inhalt hinzugefügt: Der Satz \"Fragen Sie, ob Ihre Tochter eine psychische Störung hat.\" wurde hinzugefügt, war im Original nicht explizit."
+    ]
+   }
+  ]
+ },
+ "13868": {
+  "final": "Ihre Lage ist schwierig. Ich denke an zwei Dinge. Die Dinge können Ihr Unbehagen mit anderen Menschen machen.\n\nDas erste ist die Krankheit von Ihrem Sohn. Er hat Autismus. Viele Eltern fühlen sich mit der Krankheit allein. Sie fühlen sich hilflos. Es gibt viele Therapien. Die Therapien sind schwer zu verstehen. Sie können sich Zeit nehmen. Sie können über die Krankheit nachdenken. Sie können zu einer Beratung gehen. Sie können über Ihre Gefühle reden. Manche Eltern fühlen sich verloren. Sie haben alles für ihr Kind getan. Andere Eltern fühlen sich schuldig. Sie können mit einem Berater über Ihre Gefühle reden. Sie können mit anderen Eltern reden. Sie finden eine Liste von Hilfegruppen. Die Liste ist auf www.autismspeaks.org. Die Gruppen helfen Ihnen. Sie können mit anderen Eltern reden. Sie können sich austauschen.\n\nDas zweite ist die missbräuchliche Beziehung. Die Beziehung war nicht gut. Sie fühlen sich unsicher. Sie können lernen, wieder zu vertrauen. Sie haben ein schlimmes Erlebnis. Das Erlebnis macht Ihnen Angst. Sie können mit einem Berater reden. Das hilft Ihnen. Sie können wieder gute Beziehungen haben. Sie können wieder Nähe zu anderen Menschen haben.",
+  "final_round": 2,
+  "first_draft": "Ihre Lage ist schwierig. Ich denke an zwei Dinge. Die Dinge können Ihr Unwohlsein mit anderen Menschen machen.\n\nDas erste ist die Diagnose von Ihrem Sohn. Er hat Autismus. Viele Eltern fühlen sich mit der Diagnose allein. Sie fühlen sich hilflos. Es gibt viele Behandlungen. Die Behandlungen sind schwer zu verstehen. Sie können sich Zeit nehmen. Sie können über die Diagnose nachdenken. Sie können zu einer Beratung gehen. Sie können über Ihre Gefühle reden. Manche Eltern fühlen sich verloren. Sie haben alles für ihr Kind getan. Andere Eltern fühlen sich schuldig. Sie können mit einem Therapeuten über Ihre Gefühle reden. Sie können mit anderen Eltern reden. Sie finden eine Liste von Selbsthilfegruppen. Die Liste ist auf www.autismspeaks.org.\n\nDas zweite ist die Beziehung. Sie war nicht gut. Sie war schlimm. Das macht Ihnen Angst. Sie trauen anderen Menschen nicht. Sie können mit einem Therapeuten reden. Das hilft Ihnen. Sie können wieder vertrauen. Sie können wieder gute Beziehungen haben.",
+  "rounds": 3,
+  "converged": false,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Ihre Lage ist schwierig. Ich denke an zwei Dinge. Die Dinge können Ihr Unwohlsein mit anderen Menschen machen.\n\nDas erste ist die Diagnose von Ihrem Sohn. Er hat Autismus. Viele Eltern fühlen sich mit der Diagnose allein. Sie fühlen sich hilflos. Es gibt viele Behandlungen. Die Behandlungen sind schwer zu verstehen. Sie können sich Zeit nehmen. Sie können über die Diagnose nachdenken. Sie können zu einer Beratung gehen. Sie können über Ihre Gefühle reden. Manche Eltern fühlen sich verloren. Sie haben alles für ihr Kind getan. Andere Eltern fühlen sich schuldig. Sie können mit einem Therapeuten über Ihre Gefühle reden. Sie können mit anderen Eltern reden. Sie finden eine Liste von Selbsthilfegruppen. Die Liste ist auf www.autismspeaks.org.\n\nDas zweite ist die Beziehung. Sie war nicht gut. Sie war schlimm. Das macht Ihnen Angst. Sie trauen anderen Menschen nicht. Sie können mit einem Therapeuten reden. Das hilft Ihnen. Sie können wieder vertrauen. Sie können wieder gute Beziehungen haben.",
+    "tool_critic": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "complexity": 0.9606484770774841,
+      "wiener_sachtextformel": 3.884262640017571,
+      "avg_sentence_length_words": 5.413793103448276
+     }
+    },
+    "faithfulness": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "faithfulness": 0.6206896551724138
+     }
+    },
+    "rule_critic": {
+     "passed": false,
+     "violations": [
+      {
+       "rule": 2,
+       "quote": "Selbsthilfegruppen",
+       "fix": "Verwende das kürzere Wort „Selbsthilfegruppe“ oder „Gruppe“."
+      },
+      {
+       "rule": 3,
+       "quote": "Diagnose",
+       "fix": "Ersetze das Fachwort durch ein einfaches Wort wie „Erkrankung“ oder „Krankheit“."
+      },
+      {
+       "rule": 3,
+       "quote": "Behandlungen",
+       "fix": "Ersetze das Fachwort durch ein einfaches Wort wie „Hilfe“ oder „Therapien“."
+      },
+      {
+       "rule": 14,
+       "quote": "Sie war nicht gut. Sie war schlimm.",
+       "fix": "Formuliere positiv, z. B. „Die Beziehung war schwierig.“"
+      },
+      {
+       "rule": 2,
+       "quote": "Therapeuten",
+       "fix": "Verwende das kürzere Wort „Berater“ oder „Helfer“."
+      }
+     ],
+     "content_issues": [
+      {
+       "type": "weggelassen",
+       "detail": "Das Trauma aus der missbräuchlichen Beziehung wird nicht erwähnt."
+      },
+      {
+       "type": "weggelassen",
+       "detail": "Der Aspekt der Intimität und des Vertrauensaufbaus in Beziehungen fehlt."
+      },
+      {
+       "type": "weggelassen",
+       "detail": "Die Selbsthilfegruppen werden nicht als Möglichkeit zum Austausch mit anderen Eltern beschrieben."
+      }
+     ]
+    },
+    "feedback": [
+     "Regel 2 verletzt bei „Selbsthilfegruppen“ — Verwende das kürzere Wort „Selbsthilfegruppe“ oder „Gruppe“.",
+     "Regel 3 verletzt bei „Diagnose“ — Ersetze das Fachwort durch ein einfaches Wort wie „Erkrankung“ oder „Krankheit“.",
+     "Regel 3 verletzt bei „Behandlungen“ — Ersetze das Fachwort durch ein einfaches Wort wie „Hilfe“ oder „Therapien“.",
+     "Regel 14 verletzt bei „Sie war nicht gut. Sie war schlimm.“ — Formuliere positiv, z. B. „Die Beziehung war schwierig.“",
+     "Regel 2 verletzt bei „Therapeuten“ — Verwende das kürzere Wort „Berater“ oder „Helfer“.",
+     "Inhalt weggelassen: Das Trauma aus der missbräuchlichen Beziehung wird nicht erwähnt.",
+     "Inhalt weggelassen: Der Aspekt der Intimität und des Vertrauensaufbaus in Beziehungen fehlt.",
+     "Inhalt weggelassen: Die Selbsthilfegruppen werden nicht als Möglichkeit zum Austausch mit anderen Eltern beschrieben."
+    ]
+   },
+   {
+    "round": 1,
+    "draft": "Ihre Lage ist schwierig. Ich denke an zwei Dinge. Die Dinge können Ihr Unwohlsein mit anderen Menschen machen.\n\nDas erste ist die Krankheit von Ihrem Sohn. Er hat Autismus. Viele Eltern fühlen sich mit der Krankheit allein. Sie fühlen sich hilflos. Es gibt viele Therapien. Die Therapien sind schwer zu verstehen. Sie können sich Zeit nehmen. Sie können über die Krankheit nachdenken. Sie können zu einer Beratung gehen. Sie können über Ihre Gefühle reden. Manche Eltern fühlen sich verloren. Sie haben alles für ihr Kind getan. Andere Eltern fühlen sich schuldig. Sie können mit einem Berater über Ihre Gefühle reden. Sie können mit anderen Eltern reden. Sie finden eine Liste von Selbsthilfegruppen. Die Liste ist auf www.autismspeaks.org. Die Gruppen helfen Ihnen. Sie können mit anderen Eltern reden. Sie können sich austauschen.\n\nDas zweite ist die Beziehung. Die Beziehung war schwierig. Das macht Ihnen Angst. Sie trauen anderen Menschen nicht. Sie haben ein Trauma. Das Trauma macht Ihnen Angst. Sie können mit einem Berater reden. Das hilft Ihnen. Sie können wieder vertrauen. Sie können wieder gute Beziehungen haben. Sie können wieder Nähe zu anderen Menschen haben.",
+    "tool_critic": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "complexity": 0.962832510471344,
+      "wiener_sachtextformel": 3.707034976152624,
+      "avg_sentence_length_words": 5.4411764705882355
+     }
+    },
+    "faithfulness": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "faithfulness": 0.6470588235294118
+     }
+    },
+    "rule_critic": {
+     "passed": false,
+     "violations": [
+      {
+       "rule": 1,
+       "quote": "Unwohlsein",
+       "fix": "Ersetze \"Unwohlsein\" durch ein einfacheres Wort, z. B. \"Unbehagen\"."
+      },
+      {
+       "rule": 2,
+       "quote": "Selbsthilfegruppen",
+       "fix": "Ersetze das lange Wort durch ein kürzeres, z. B. \"Hilfegruppen\"."
+      },
+      {
+       "rule": 3,
+       "quote": "Trauma",
+       "fix": "Ersetze das Fachwort durch ein einfaches Wort, z. B. \"schlimmes Erlebnis\"."
+      },
+      {
+       "rule": 14,
+       "quote": "Das macht Ihnen Angst. Sie trauen anderen Menschen nicht. Das Trauma macht Ihnen Angst.",
+       "fix": "Formuliere die Sätze positiver, z. B. \"Sie fühlen sich unsicher. Sie können lernen, wieder zu vertrauen.\""
+      },
+      {
+       "rule": 1,
+       "quote": "Die Beziehung war schwierig.",
+       "fix": "Ersetze das ungenaue Wort durch das genaue Fachwort \"missbräuchliche Beziehung\"."
+      }
+     ],
+     "content_issues": [
+      {
+       "type": "verändert",
+       "detail": "Die ursprüngliche Formulierung \"missbräuchliche Beziehung\" wurde zu \"schwierige Beziehung\" geändert, wodurch die Art des Erlebten nicht mehr korrekt wiedergegeben wird."
+      }
+     ]
+    },
+    "feedback": [
+     "Regel 1 verletzt bei „Unwohlsein“ — Ersetze \"Unwohlsein\" durch ein einfacheres Wort, z. B. \"Unbehagen\".",
+     "Regel 2 verletzt bei „Selbsthilfegruppen“ — Ersetze das lange Wort durch ein kürzeres, z. B. \"Hilfegruppen\".",
+     "Regel 3 verletzt bei „Trauma“ — Ersetze das Fachwort durch ein einfaches Wort, z. B. \"schlimmes Erlebnis\".",
+     "Regel 14 verletzt bei „Das macht Ihnen Angst. Sie trauen anderen Menschen nicht. Das Trauma macht Ihnen“ — Formuliere die Sätze positiver, z. B. \"Sie fühlen sich unsicher. Sie können lernen, wieder zu vertrauen.\"",
+     "Regel 1 verletzt bei „Die Beziehung war schwierig.“ — Ersetze das ungenaue Wort durch das genaue Fachwort \"missbräuchliche Beziehung\".",
+     "Inhalt verändert: Die ursprüngliche Formulierung \"missbräuchliche Beziehung\" wurde zu \"schwierige Beziehung\" geändert, wodurch die Art des Erlebten nicht mehr korrekt wiedergegeben wird."
+    ]
+   },
+   {
+    "round": 2,
+    "draft": "Ihre Lage ist schwierig. Ich denke an zwei Dinge. Die Dinge können Ihr Unbehagen mit anderen Menschen machen.\n\nDas erste ist die Krankheit von Ihrem Sohn. Er hat Autismus. Viele Eltern fühlen sich mit der Krankheit allein. Sie fühlen sich hilflos. Es gibt viele Therapien. Die Therapien sind schwer zu verstehen. Sie können sich Zeit nehmen. Sie können über die Krankheit nachdenken. Sie können zu einer Beratung gehen. Sie können über Ihre Gefühle reden. Manche Eltern fühlen sich verloren. Sie haben alles für ihr Kind getan. Andere Eltern fühlen sich schuldig. Sie können mit einem Berater über Ihre Gefühle reden. Sie können mit anderen Eltern reden. Sie finden eine Liste von Hilfegruppen. Die Liste ist auf www.autismspeaks.org. Die Gruppen helfen Ihnen. Sie können mit anderen Eltern reden. Sie können sich austauschen.\n\nDas zweite ist die missbräuchliche Beziehung. Die Beziehung war nicht gut. Sie fühlen sich unsicher. Sie können lernen, wieder zu vertrauen. Sie haben ein schlimmes Erlebnis. Das Erlebnis macht Ihnen Angst. Sie können mit einem Berater reden. Das hilft Ihnen. Sie können wieder gute Beziehungen haben. Sie können wieder Nähe zu anderen Menschen haben.",
+    "tool_critic": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "complexity": 0.962295413017273,
+      "wiener_sachtextformel": 4.188603603603605,
+      "avg_sentence_length_words": 5.606060606060606
+     }
+    },
+    "faithfulness": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "faithfulness": 0.696969696969697
+     }
+    },
+    "rule_critic": {
+     "passed": false,
+     "violations": [
+      {
+       "rule": 1,
+       "quote": "missbräuchliche Beziehung",
+       "fix": "Verwende ein einfacheres Wort, z. B. \"schlechte Beziehung\"."
+      },
+      {
+       "rule": 5,
+       "quote": "Sie können lernen, wieder zu vertrauen.",
+       "fix": "Teile den Satz: \"Sie können lernen. Sie können wieder vertrauen.\""
+      },
+      {
+       "rule": 9,
+       "quote": "Sie können lernen, wieder zu vertrauen.",
+       "fix": "Formuliere nur eine Aussage pro Satz, z. B. \"Sie können lernen. Sie können wieder vertrauen.\""
+      },
+      {
+       "rule": 13,
+       "quote": "Sie können mit einem Berater ... / Sie können zu einer Beratung gehen",
+       "fix": "Verwende für dieselbe Person immer das gleiche Wort, z. B. nur \"Berater\" oder nur \"Beratung\"."
+      },
+      {
+       "rule": 1,
+       "quote": "schlimmes Erlebnis",
+       "fix": "Verwende ein einfacheres Wort, z. B. \"schweres Erlebnis\"."
+      }
+     ],
+     "content_issues": []
+    },
+    "feedback": [
+     "Regel 1 verletzt bei „missbräuchliche Beziehung“ — Verwende ein einfacheres Wort, z. B. \"schlechte Beziehung\".",
+     "Regel 5 verletzt bei „Sie können lernen, wieder zu vertrauen.“ — Teile den Satz: \"Sie können lernen. Sie können wieder vertrauen.\"",
+     "Regel 9 verletzt bei „Sie können lernen, wieder zu vertrauen.“ — Formuliere nur eine Aussage pro Satz, z. B. \"Sie können lernen. Sie können wieder vertrauen.\"",
+     "Regel 13 verletzt bei „Sie können mit einem Berater ... / Sie können zu einer Beratung gehen“ — Verwende für dieselbe Person immer das gleiche Wort, z. B. nur \"Berater\" oder nur \"Beratung\".",
+     "Regel 1 verletzt bei „schlimmes Erlebnis“ — Verwende ein einfacheres Wort, z. B. \"schweres Erlebnis\"."
+    ]
+   },
+   {
+    "round": 3,
+    "draft": "Ihre Lage ist schwierig. Ich denke an zwei Dinge. Die Dinge können Ihr Unbehagen mit anderen Menschen machen.\n\nDas erste ist die Krankheit von Ihrem Sohn. Er hat Autismus. Viele Eltern fühlen sich mit der Krankheit allein. Sie fühlen sich hilflos. Es gibt viele Therapien. Die Therapien sind schwer zu verstehen. Sie können sich Zeit nehmen. Sie können über die Krankheit nachdenken. Sie können zu einem Berater gehen. Sie können über Ihre Gefühle reden. Manche Eltern fühlen sich verloren. Sie haben alles für ihr Kind getan. Andere Eltern fühlen sich schuldig. Sie können mit einem Berater über Ihre Gefühle reden. Sie können mit anderen Eltern reden. Sie finden eine Liste von Hilfegruppen. Die Liste ist auf www.autismspeaks.org. Die Gruppen helfen Ihnen. Sie können mit anderen Eltern reden. Sie können sich austauschen.\n\nDas zweite ist die schlechte Beziehung. Die Beziehung war nicht gut. Sie fühlen sich unsicher. Sie können lernen. Sie können wieder vertrauen. Sie haben ein schweres Erlebnis. Das Erlebnis macht Ihnen Angst. Sie können mit einem Berater reden. Das hilft Ihnen. Sie können wieder gute Beziehungen haben. Sie können wieder Nähe zu anderen Menschen haben.",
+    "tool_critic": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "complexity": 0.9560697078704834,
+      "wiener_sachtextformel": 4.039736116382037,
+      "avg_sentence_length_words": 5.470588235294118
+     }
+    },
+    "faithfulness": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "faithfulness": 0.6764705882352942
+     }
+    },
+    "rule_critic": {
+     "passed": false,
+     "violations": [
+      {
+       "rule": 1,
+       "quote": "Ihr Unbehagen",
+       "fix": "Ersetze \"Unbehagen\" durch das einfachere Wort \"Unwohlsein\"."
+      },
+      {
+       "rule": 2,
+       "quote": "Ihr Unbehagen",
+       "fix": "Verwende ein kürzeres Wort, z. B. \"Unwohlsein\"."
+      },
+      {
+       "rule": 14,
+       "quote": "schlechte Beziehung",
+       "fix": "Formuliere positiv, z. B. \"schwierige Beziehung\"."
+      }
+     ],
+     "content_issues": [
+      {
+       "type": "weggelassen",
+       "detail": "Der Begriff \"Trauma\" aus dem Originaltext fehlt im vereinfachten Text."
+      },
+      {
+       "type": "weggelassen",
+       "detail": "Der Hinweis auf \"intime Beziehungen\" (Nähe zu anderen Menschen) wird nicht explizit genannt."
+      },
+      {
+       "type": "verändert",
+       "detail": "Im Originaltext wird von einem \"Therapeuten\" gesprochen, im vereinfachten Text wird \"Berater\" verwendet."
+      }
+     ]
+    },
+    "feedback": [
+     "Regel 1 verletzt bei „Ihr Unbehagen“ — Ersetze \"Unbehagen\" durch das einfachere Wort \"Unwohlsein\".",
+     "Regel 2 verletzt bei „Ihr Unbehagen“ — Verwende ein kürzeres Wort, z. B. \"Unwohlsein\".",
+     "Regel 14 verletzt bei „schlechte Beziehung“ — Formuliere positiv, z. B. \"schwierige Beziehung\".",
+     "Inhalt weggelassen: Der Begriff \"Trauma\" aus dem Originaltext fehlt im vereinfachten Text.",
+     "Inhalt weggelassen: Der Hinweis auf \"intime Beziehungen\" (Nähe zu anderen Menschen) wird nicht explizit genannt.",
+     "Inhalt verändert: Im Originaltext wird von einem \"Therapeuten\" gesprochen, im vereinfachten Text wird \"Berater\" verwendet."
+    ]
+   }
+  ]
+ },
+ "13562": {
+  "final": "Rückenschmerzen haben oft diese Ursachen:\n\n- Probleme an der L4-L5 Wirbel.\n- Probleme an den Nieren.\n- Knochensporne.\n- Versteifte Bandscheiben.\n- Bandscheibenvorfälle.\n\nDiese Probleme entstehen oft so:\n\n- Das Bindegewebe ist schwach.\n- Es gibt Kalzium-Ablagerungen.\n- Es gibt saure Bereiche.\n\nDie Depression geht weg. Das passiert, wenn die Schmerzen weggehen. Das passiert von alleine. Medikamente helfen nicht. Sie machen die Schmerzen länger. Sie machen die Schmerzen schlimmer. Sie lösen das Problem nicht.\n\nDenken Sie daran:\n\n- Schulmediziner unterdrücken die Schmerzen.\n- Naturheilkundler heilen die Schmerzen.",
+  "final_round": 0,
+  "first_draft": "Rückenschmerzen haben oft diese Ursachen:\n\n- Probleme an der L4-L5 Wirbel.\n- Probleme an den Nieren.\n- Knochensporne.\n- Versteifte Bandscheiben.\n- Bandscheibenvorfälle.\n\nDiese Probleme entstehen oft so:\n\n- Das Bindegewebe ist schwach.\n- Es gibt Kalzium-Ablagerungen.\n- Es gibt saure Bereiche.\n\nDie Depression geht weg. Das passiert, wenn die Schmerzen weggehen. Das passiert von alleine. Medikamente helfen nicht. Sie machen die Schmerzen länger. Sie machen die Schmerzen schlimmer. Sie lösen das Problem nicht.\n\nDenken Sie daran:\n\n- Schulmediziner unterdrücken die Schmerzen.\n- Naturheilkundler heilen die Schmerzen.",
+  "rounds": 3,
+  "converged": false,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Rückenschmerzen haben oft diese Ursachen:\n\n- Probleme an der L4-L5 Wirbel.\n- Probleme an den Nieren.\n- Knochensporne.\n- Versteifte Bandscheiben.\n- Bandscheibenvorfälle.\n\nDiese Probleme entstehen oft so:\n\n- Das Bindegewebe ist schwach.\n- Es gibt Kalzium-Ablagerungen.\n- Es gibt saure Bereiche.\n\nDie Depression geht weg. Das passiert, wenn die Schmerzen weggehen. Das passiert von alleine. Medikamente helfen nicht. Sie machen die Schmerzen länger. Sie machen die Schmerzen schlimmer. Sie lösen das Problem nicht.\n\nDenken Sie daran:\n\n- Schulmediziner unterdrücken die Schmerzen.\n- Naturheilkundler heilen die Schmerzen.",
+    "tool_critic": {
+     "passed": false,
+     "violations": [
+      "Text ist noch zu komplex (Komplexitäts-Score 1.0, Ziel ≤ 1.0). Verwende einfachere Wörter und kürzere Sätze.",
+      "Lesbarkeitsniveau zu hoch (Wiener Sachtextformel 8.7, Ziel ≤ 5.0)."
+     ],
+     "metrics": {
+      "complexity": 0.977071225643158,
+      "wiener_sachtextformel": 8.679924675324674,
+      "avg_sentence_length_words": 5.117647058823529
+     }
+    },
+    "faithfulness": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "faithfulness": 0.7647058823529411
+     }
+    },
+    "rule_critic": {
+     "passed": false,
+     "violations": [
+      {
+       "rule": 1,
+       "quote": "Niedergeschlagenheit",
+       "fix": "Verwende das einfachere Wort \"Traurigkeit\"."
+      },
+      {
+       "rule": 3,
+       "quote": "Knochenwucherungen",
+       "fix": "Ersetze das Fachwort durch das einfachere \"Knochenwucherungen\" → \"Knochenwucherungen\" (z. B. \"Knochenwucherungen\" → \"Knochenwucherungen\")."
+      },
+      {
+       "rule": 5,
+       "quote": "Der Bereich zwischen den Wirbeln L4 und L5 ist betroffen.",
+       "fix": "Formuliere aktiv: \"Der Bereich zwischen den Wirbeln L4 und L5 kann Schmerzen geben.\""
+      },
+      {
+       "rule": 6,
+       "quote": "Der Bereich zwischen den Wirbeln L4 und L5 ist betroffen.",
+       "fix": "Vermeide Passiv, siehe Regel 5‑Fix."
+      },
+      {
+       "rule": 14,
+       "quote": "Medikamente machen den Schmerz länger. Sie vertiefen den Schmerz. Sie lösen das Problem nicht.",
+       "fix": "Formuliere positiv: \"Medikamente helfen nicht, den Schmerz zu beenden.\""
+      }
+     ],
+     "content_issues": []
+    },
+    "feedback": [
+     "Text ist noch zu komplex (Komplexitäts-Score 1.0, Ziel ≤ 1.0). Verwende einfachere Wörter und kürzere Sätze.",
+     "Lesbarkeitsniveau zu hoch (Wiener Sachtextformel 8.7, Ziel ≤ 5.0).",
+     "Regel 1 verletzt bei „Niedergeschlagenheit“ — Verwende das einfachere Wort \"Traurigkeit\".",
+     "Regel 3 verletzt bei „Knochenwucherungen“ — Ersetze das Fachwort durch das einfachere \"Knochenwucherungen\" → \"Knochenwucherungen\" (z. B. \"Knochenwucherungen\" → \"Knochenwucherungen\").",
+     "Regel 5 verletzt bei „Der Bereich zwischen den Wirbeln L4 und L5 ist betroffen.“ — Formuliere aktiv: \"Der Bereich zwischen den Wirbeln L4 und L5 kann Schmerzen geben.\"",
+     "Regel 6 verletzt bei „Der Bereich zwischen den Wirbeln L4 und L5 ist betroffen.“ — Vermeide Passiv, siehe Regel 5‑Fix.",
+     "Regel 14 verletzt bei „Medikamente machen den Schmerz länger. Sie vertiefen den Schmerz. Sie lösen das “ — Formuliere positiv: \"Medikamente helfen nicht, den Schmerz zu beenden.\""
+    ]
+   },
+   {
+    "round": 1,
+    "draft": "Rückenschmerzen haben oft diese Ursachen:\n\n- Der Bereich zwischen den Wirbeln L4 und L5 kann Schmerzen geben.\n- Die Nieren können Schmerzen geben.\n- Knochenwucherungen können Schmerzen geben.\n- Versteifte Bandscheiben können Schmerzen geben.\n- Bandscheibenvorfälle können Schmerzen geben.\n\nDiese Probleme entstehen oft so:\n\n- Das Bindegewebe ist schwach.\n- Es gibt Kalzium-Ablagerungen.\n- Es gibt saure Bereiche.\n\nDie Traurigkeit geht weg. Das passiert, wenn die Schmerzen weggehen. Das passiert von alleine. Medikamente helfen nicht. Sie beenden die Schmerzen nicht. Sie machen die Schmerzen schlimmer. Sie lösen das Problem nicht.\n\nDenken Sie daran:\n\n- Ärzte von der Schulmedizin unterdrücken die Schmerzen.\n- Ärzte von der Naturheilkunde heilen die Schmerzen.",
+    "tool_critic": {
+     "passed": false,
+     "violations": [
+      "Text ist noch zu komplex (Komplexitäts-Score 1.0, Ziel ≤ 1.0). Verwende einfachere Wörter und kürzere Sätze.",
+      "Lesbarkeitsniveau zu hoch (Wiener Sachtextformel 7.3, Ziel ≤ 5.0)."
+     ],
+     "metrics": {
+      "complexity": 0.9803733825683594,
+      "wiener_sachtextformel": 7.305461794414738,
+      "avg_sentence_length_words": 6.411764705882353
+     }
+    },
+    "faithfulness": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "faithfulness": 0.7647058823529411
+     }
+    },
+    "rule_critic": {
+     "passed": false,
+     "violations": [
+      {
+       "rule": 2,
+       "quote": "Kalzium-Ablagerungen",
+       "fix": "Verwende ein kürzeres Wort, z. B. „Kalzium“ oder „Kalkablagerungen“."
+      },
+      {
+       "rule": 3,
+       "quote": "Bindegewebe",
+       "fix": "Ersetze das Fachwort durch ein einfaches Wort, z. B. „Gewebe“."
+      },
+      {
+       "rule": 3,
+       "quote": "Bandscheiben, Bandscheibenvorfälle",
+       "fix": "Ersetze die Fachbegriffe durch allgemein verständliche Wörter, z. B. „Rückenpolster“ und „Rückenpolster‑Probleme“."
+      },
+      {
+       "rule": 14,
+       "quote": "Medikamente helfen nicht. Sie beenden die Schmerzen nicht. Sie machen die Schmerzen schlimmer.",
+       "fix": "Formuliere positiv, z. B. „Medikamente können die Schmerzen nicht lindern. Es gibt andere Wege, die Schmerzen zu verringern.“"
+      },
+      {
+       "rule": 1,
+       "quote": "unterdrücken",
+       "fix": "Verwende ein einfacheres Wort, z. B. „unterdrücken“ → „unterdrücken“ durch „unterdrücken“ ersetzen durch „unterdrücken“ → „unterdrücken“ durch „unterdrücken“ (z. B. „verhindern“)."
+      }
+     ],
+     "content_issues": [
+      {
+       "type": "verändert",
+       "detail": "„Die Nieren können Schmerzen geben.“ – im Original ist von der „Nierenzone“ die Rede, nicht von den Nieren selbst."
+      },
+      {
+       "type": "weggelassen",
+       "detail": "Das Wort „chronische“ (aus „chronische Schmerzen im Rücken“) fehlt im vereinfachten Text."
+      }
+     ]
+    },
+    "feedback": [
+     "Text ist noch zu komplex (Komplexitäts-Score 1.0, Ziel ≤ 1.0). Verwende einfachere Wörter und kürzere Sätze.",
+     "Lesbarkeitsniveau zu hoch (Wiener Sachtextformel 7.3, Ziel ≤ 5.0).",
+     "Regel 2 verletzt bei „Kalzium-Ablagerungen“ — Verwende ein kürzeres Wort, z. B. „Kalzium“ oder „Kalkablagerungen“.",
+     "Regel 3 verletzt bei „Bindegewebe“ — Ersetze das Fachwort durch ein einfaches Wort, z. B. „Gewebe“.",
+     "Regel 3 verletzt bei „Bandscheiben, Bandscheibenvorfälle“ — Ersetze die Fachbegriffe durch allgemein verständliche Wörter, z. B. „Rückenpolster“ und „Rückenpolster‑Probleme“.",
+     "Regel 14 verletzt bei „Medikamente helfen nicht. Sie beenden die Schmerzen nicht. Sie machen die Schmer“ — Formuliere positiv, z. B. „Medikamente können die Schmerzen nicht lindern. Es gibt andere Wege, die Schmerzen zu verringern.“",
+     "Regel 1 verletzt bei „unterdrücken“ — Verwende ein einfacheres Wort, z. B. „unterdrücken“ → „unterdrücken“ durch „unterdrücken“ ersetzen durch „unterdrücken“ → „unterdrücken“ durch „unterdrücken“ (z. B. „verhindern“).",
+     "Inhalt verändert: „Die Nieren können Schmerzen geben.“ – im Original ist von der „Nierenzone“ die Rede, nicht von den Nieren selbst.",
+     "Inhalt weggelassen: Das Wort „chronische“ (aus „chronische Schmerzen im Rücken“) fehlt im vereinfachten Text."
+    ]
+   },
+   {
+    "round": 2,
+    "draft": "Rückenschmerzen haben oft diese Ursachen:\n\n- Der Bereich zwischen den Wirbeln L4 und L5 kann Schmerzen geben.\n- Die Nieren-Zone kann Schmerzen geben.\n- Knochen-Wucherungen können Schmerzen geben.\n- Versteifte Rückenpolster können Schmerzen geben.\n- Rückenpolster-Probleme können Schmerzen geben.\n\nDiese Probleme entstehen oft so:\n\n- Das Gewebe ist schwach.\n- Es gibt Kalk.\n- Es gibt saure Stellen.\n\nDie Traurigkeit geht weg. Das passiert, wenn die Schmerzen weggehen. Das passiert von alleine. Medikamente können die Schmerzen nicht lindern. Es gibt andere Wege, die Schmerzen zu verringern.\n\nDenken Sie daran:\n\n- Ärzte von der Schulmedizin verhindern die Schmerzen.\n- Ärzte von der Naturheilkunde heilen die Schmerzen.\n\nChronische Schmerzen sind oft im Rücken.",
+    "tool_critic": {
+     "passed": false,
+     "violations": [
+      "Text ist noch zu komplex (Komplexitäts-Score 1.0, Ziel ≤ 1.0). Verwende einfachere Wörter und kürzere Sätze.",
+      "Lesbarkeitsniveau zu hoch (Wiener Sachtextformel 7.4, Ziel ≤ 5.0)."
+     ],
+     "metrics": {
+      "complexity": 0.9794151782989502,
+      "wiener_sachtextformel": 7.3713410891089115,
+      "avg_sentence_length_words": 6.9375
+     }
+    },
+    "faithfulness": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "faithfulness": 0.8125
+     }
+    },
+    "rule_critic": {
+     "passed": false,
+     "violations": [
+      {
+       "rule": 2,
+       "quote": "Versteifte Rückenpolster können Schmerzen geben.",
+       "fix": "Versteifte Bandscheiben können Schmerzen geben."
+      },
+      {
+       "rule": 14,
+       "quote": "Medikamente können die Schmerzen nicht lindern.",
+       "fix": "Medikamente helfen nicht, aber andere Wege können die Schmerzen verringern."
+      },
+      {
+       "rule": 3,
+       "quote": "Ärzte von der Schulmedizin verhindern die Schmerzen.",
+       "fix": "Ärzte von der normalen Medizin verhindern die Schmerzen."
+      },
+      {
+       "rule": 2,
+       "quote": "Knochen-Wucherungen können Schmerzen geben.",
+       "fix": "Knochen können Schmerzen geben."
+      },
+      {
+       "rule": 3,
+       "quote": "Ärzte von der Naturheilkunde heilen die Schmerzen.",
+       "fix": "Ärzte von der alternativen Medizin heilen die Schmerzen."
+      }
+     ],
+     "content_issues": [
+      {
+       "type": "weggelassen",
+       "detail": "Der Begriff \"Bandscheibenvorfälle\" (Bandscheibenprolaps) fehlt."
+      },
+      {
+       "type": "hinzugefügt",
+       "detail": "Impliziert, dass die Traurigkeit (Depression) von alleine verschwindet, obwohl das Original sagt, sie verschwindet nur, wenn die Schmerzen natürlich gelindert werden."
+      },
+      {
+       "type": "verändert",
+       "detail": "Die Aussage zu Medikamenten ist geändert: Original sagt, sie verlängern und vertiefen den Schmerz, vereinfachter Text sagt nur, sie lindern nicht."
+      }
+     ]
+    },
+    "feedback": [
+     "Text ist noch zu komplex (Komplexitäts-Score 1.0, Ziel ≤ 1.0). Verwende einfachere Wörter und kürzere Sätze.",
+     "Lesbarkeitsniveau zu hoch (Wiener Sachtextformel 7.4, Ziel ≤ 5.0).",
+     "Regel 2 verletzt bei „Versteifte Rückenpolster können Schmerzen geben.“ — Versteifte Bandscheiben können Schmerzen geben.",
+     "Regel 14 verletzt bei „Medikamente können die Schmerzen nicht lindern.“ — Medikamente helfen nicht, aber andere Wege können die Schmerzen verringern.",
+     "Regel 3 verletzt bei „Ärzte von der Schulmedizin verhindern die Schmerzen.“ — Ärzte von der normalen Medizin verhindern die Schmerzen.",
+     "Regel 2 verletzt bei „Knochen-Wucherungen können Schmerzen geben.“ — Knochen können Schmerzen geben.",
+     "Regel 3 verletzt bei „Ärzte von der Naturheilkunde heilen die Schmerzen.“ — Ärzte von der alternativen Medizin heilen die Schmerzen.",
+     "Inhalt weggelassen: Der Begriff \"Bandscheibenvorfälle\" (Bandscheibenprolaps) fehlt.",
+     "Inhalt hinzugefügt: Impliziert, dass die Traurigkeit (Depression) von alleine verschwindet, obwohl das Original sagt, sie verschwindet nur, wenn die Schmerzen natürlich gelindert werden.",
+     "Inhalt verändert: Die Aussage zu Medikamenten ist geändert: Original sagt, sie verlängern und vertiefen den Schmerz, vereinfachter Text sagt nur, sie lindern nicht."
+    ]
+   },
+   {
+    "round": 3,
+    "draft": "Rückenschmerzen haben oft diese Ursachen:\n\n- Der Bereich zwischen den Wirbeln L4 und L5 kann Schmerzen geben.\n- Die Nieren-Zone kann Schmerzen geben.\n- Knochen können Schmerzen geben.\n- Versteifte Bandscheiben können Schmerzen geben.\n- Bandscheiben können Schmerzen geben.\n\nDiese Probleme entstehen oft so:\n\n- Das Gewebe ist schwach.\n- Es gibt Kalk.\n- Es gibt saure Stellen.\n\nDie Traurigkeit geht weg. Das passiert, wenn die Schmerzen weggehen. Das passiert von alleine. Medikamente helfen nicht. Sie machen die Schmerzen schlimmer. Es gibt andere Wege, die Schmerzen zu verringern.\n\nDenken Sie daran:\n\n- Ärzte von der normalen Medizin verhindern die Schmerzen.\n- Ärzte von der alternativen Medizin heilen die Schmerzen.\n\nChronische Schmerzen sind oft im Rücken.",
+    "tool_critic": {
+     "passed": false,
+     "violations": [
+      "Text ist noch zu komplex (Komplexitäts-Score 1.0, Ziel ≤ 1.0). Verwende einfachere Wörter und kürzere Sätze.",
+      "Lesbarkeitsniveau zu hoch (Wiener Sachtextformel 7.5, Ziel ≤ 5.0)."
+     ],
+     "metrics": {
+      "complexity": 0.979379415512085,
+      "wiener_sachtextformel": 7.474848739495799,
+      "avg_sentence_length_words": 6.764705882352941
+     }
+    },
+    "faithfulness": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "faithfulness": 0.7647058823529411
+     }
+    },
+    "rule_critic": {
+     "passed": false,
+     "violations": [
+      {
+       "rule": 1,
+       "quote": "Der Bereich zwischen den Wirbeln L4 und L5 kann Schmerzen geben.",
+       "fix": "Verwende ein einfaches Wort wie „Rückenwirbel“ statt „Wirbeln“."
+      },
+      {
+       "rule": 2,
+       "quote": "Versteifte Bandscheiben können Schmerzen geben.",
+       "fix": "Ersetze das lange Wort „Versteifte“ durch ein kürzeres Wort, z. B. „steife“."
+      },
+      {
+       "rule": 3,
+       "quote": "Die Nieren‑Zone kann Schmerzen geben.",
+       "fix": "Vermeide das Fachwort „Nieren‑Zone“ und nutze ein einfaches Wort wie „Nierenbereich“."
+      },
+      {
+       "rule": 14,
+       "quote": "Medikamente helfen nicht. Sie machen die Schmerzen schlimmer.",
+       "fix": "Formuliere positiv, z. B. „Medikamente können die Schmerzen verstärken. Andere Wege können helfen.“"
+      },
+      {
+       "rule": 3,
+       "quote": "Das Gewebe ist schwach.",
+       "fix": "Ersetze das Fachwort „Gewebe“ durch ein einfaches Wort wie „Körperteil“ oder „Haut“."
+      }
+     ],
+     "content_issues": [
+      {
+       "type": "weggelassen",
+       "detail": "Der vereinfachte Text nennt nicht „Knochensporne“ und „Bandscheibenvorfälle“ sowie die genaue Ursache „Bindegewebsschwäche“."
+      }
+     ]
+    },
+    "feedback": [
+     "Text ist noch zu komplex (Komplexitäts-Score 1.0, Ziel ≤ 1.0). Verwende einfachere Wörter und kürzere Sätze.",
+     "Lesbarkeitsniveau zu hoch (Wiener Sachtextformel 7.5, Ziel ≤ 5.0).",
+     "Regel 1 verletzt bei „Der Bereich zwischen den Wirbeln L4 und L5 kann Schmerzen geben.“ — Verwende ein einfaches Wort wie „Rückenwirbel“ statt „Wirbeln“.",
+     "Regel 2 verletzt bei „Versteifte Bandscheiben können Schmerzen geben.“ — Ersetze das lange Wort „Versteifte“ durch ein kürzeres Wort, z. B. „steife“.",
+     "Regel 3 verletzt bei „Die Nieren‑Zone kann Schmerzen geben.“ — Vermeide das Fachwort „Nieren‑Zone“ und nutze ein einfaches Wort wie „Nierenbereich“.",
+     "Regel 14 verletzt bei „Medikamente helfen nicht. Sie machen die Schmerzen schlimmer.“ — Formuliere positiv, z. B. „Medikamente können die Schmerzen verstärken. Andere Wege können helfen.“",
+     "Regel 3 verletzt bei „Das Gewebe ist schwach.“ — Ersetze das Fachwort „Gewebe“ durch ein einfaches Wort wie „Körperteil“ oder „Haut“.",
+     "Inhalt weggelassen: Der vereinfachte Text nennt nicht „Knochensporne“ und „Bandscheibenvorfälle“ sowie die genaue Ursache „Bindegewebsschwäche“."
+    ]
+   }
+  ]
+ },
+ "14120": {
+  "final": "Du kannst an einem Bewegungs-Kurs teilnehmen. Du bist dort ein Schüler. Die Lehrkraft sieht dich nicht als Mädchen mit einem bestimmten Gewicht. Du kannst zum Beispiel Pilates, Yoga, Aerobic, Heben oder Tanz machen. Die Kleidung ist dort oft eng. Sie zeigt mehr vom Körper als normale Kleidung. Du bist dort ein Schüler. Niemand macht dir wegen deinem Gewicht Probleme. Vielleicht hilft dir das. Du kannst dich dann so annehmen, wie die Lehrkraft dich annimmt.",
+  "final_round": 1,
+  "first_draft": "Du kannst an einem Bewegungskurs teilnehmen. Du bist dort ein Schüler. Die Lehrkraft sieht dich nicht als Mädchen mit einem bestimmten Gewicht. Du kannst zum Beispiel Pilates, Yoga, Aerobic, Gewichtheben oder Tanz machen. Die Kleidung ist dort oft eng. Sie zeigt mehr vom Körper als normale Kleidung. Du bist dort ein Schüler. Niemand macht dir wegen deinem Gewicht Probleme. Vielleicht hilft dir das. Du kannst dich dann so annehmen, wie die Lehrkraft dich annimmt.",
+  "rounds": 1,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Du kannst an einem Bewegungskurs teilnehmen. Du bist dort ein Schüler. Die Lehrkraft sieht dich nicht als Mädchen mit einem bestimmten Gewicht. Du kannst zum Beispiel Pilates, Yoga, Aerobic, Gewichtheben oder Tanz machen. Die Kleidung ist dort oft eng. Sie zeigt mehr vom Körper als normale Kleidung. Du bist dort ein Schüler. Niemand macht dir wegen deinem Gewicht Probleme. Vielleicht hilft dir das. Du kannst dich dann so annehmen, wie die Lehrkraft dich annimmt.",
+    "tool_critic": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "complexity": 0.9632323980331421,
+      "wiener_sachtextformel": 4.583090810810811,
+      "avg_sentence_length_words": 7.4
+     }
+    },
+    "faithfulness": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "faithfulness": 0.9
+     }
+    },
+    "rule_critic": {
+     "passed": false,
+     "violations": [
+      {
+       "rule": 2,
+       "quote": "Bewegungskurs",
+       "fix": "Kurs verwenden"
+      },
+      {
+       "rule": 2,
+       "quote": "Gewichtheben",
+       "fix": "Heben verwenden"
+      }
+     ],
+     "content_issues": []
+    },
+    "feedback": [
+     "Regel 2 verletzt bei „Bewegungskurs“ — Kurs verwenden",
+     "Regel 2 verletzt bei „Gewichtheben“ — Heben verwenden"
+    ]
+   },
+   {
+    "round": 1,
+    "draft": "Du kannst an einem Bewegungs-Kurs teilnehmen. Du bist dort ein Schüler. Die Lehrkraft sieht dich nicht als Mädchen mit einem bestimmten Gewicht. Du kannst zum Beispiel Pilates, Yoga, Aerobic, Heben oder Tanz machen. Die Kleidung ist dort oft eng. Sie zeigt mehr vom Körper als normale Kleidung. Du bist dort ein Schüler. Niemand macht dir wegen deinem Gewicht Probleme. Vielleicht hilft dir das. Du kannst dich dann so annehmen, wie die Lehrkraft dich annimmt.",
+    "tool_critic": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "complexity": 0.9637830853462219,
+      "wiener_sachtextformel": 4.146334054054054,
+      "avg_sentence_length_words": 7.4
+     }
+    },
+    "faithfulness": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "faithfulness": 0.9
+     }
+    },
+    "rule_critic": {
+     "passed": true,
+     "violations": [],
+     "content_issues": []
+    },
+    "feedback": []
+   }
+  ]
+ },
+ "14006": {
+  "final": "Das ist ein wichtiges Problem. Man muss das prüfen.\n\nEs ist gut, mit dem Arzt zu reden. Der Arzt kennt das Kind gut.\n\nKinder verhalten sich manchmal anders. Das kann sein, wenn etwas passiert. Die Kinder können das nicht steuern.\n\nZum Beispiel:\n\n- Ein Haustier stirbt.\n- Die Familie zieht um.\n- Jemand aus der Familie stirbt.\n- Das Kind wird verletzt.\n- Das Kind wird missbraucht.\n- Andere schlimme Dinge passieren.\n\nSie haben noch nicht mit der Schule geredet. Sie können das jetzt tun.",
+  "final_round": 3,
+  "first_draft": "Das ist ein wichtiges Problem. Man muss das prüfen.\n\nEs ist gut, mit dem Kinderarzt zu reden. Der Arzt kennt das Kind gut.\n\nKinder verhalten sich manchmal anders. Das kann sein, wenn etwas passiert. Die Kinder haben keine Kontrolle über das, was passiert.\n\nZum Beispiel:\n\n- Ein Haustier stirbt.\n- Die Familie zieht um.\n- Jemand aus der Familie stirbt.\n- Das Kind wird missbraucht.\n\nSie haben noch nicht mit der Schule geredet. Das können Sie machen. Das ist ein guter Anfang.",
+  "rounds": 3,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Das ist ein wichtiges Problem. Man muss das prüfen.\n\nEs ist gut, mit dem Kinderarzt zu reden. Der Arzt kennt das Kind gut.\n\nKinder verhalten sich manchmal anders. Das kann sein, wenn etwas passiert. Die Kinder haben keine Kontrolle über das, was passiert.\n\nZum Beispiel:\n\n- Ein Haustier stirbt.\n- Die Familie zieht um.\n- Jemand aus der Familie stirbt.\n- Das Kind wird missbraucht.\n\nSie haben noch nicht mit der Schule geredet. Das können Sie machen. Das ist ein guter Anfang.",
+    "tool_critic": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "complexity": 0.9430963397026062,
+      "wiener_sachtextformel": 2.0667992673992677,
+      "avg_sentence_length_words": 5.857142857142857
+     }
+    },
+    "faithfulness": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "faithfulness": 0.8571428571428571
+     }
+    },
+    "rule_critic": {
+     "passed": false,
+     "violations": [
+      {
+       "rule": 9,
+       "quote": "Wenn Sie noch nicht mit der Schule geredet haben, können Sie das jetzt tun.",
+       "fix": "Teilen Sie den Satz in zwei Sätze: \"Sie haben noch nicht mit der Schule geredet. Sie können das jetzt tun.\""
+      }
+     ],
+     "content_issues": []
+    },
+    "feedback": [
+     "Regel 9 verletzt bei „Wenn Sie noch nicht mit der Schule geredet haben, können Sie das jetzt tun.“ — Teilen Sie den Satz in zwei Sätze: \"Sie haben noch nicht mit der Schule geredet. Sie können das jetzt tun.\""
+    ]
+   },
+   {
+    "round": 1,
+    "draft": "Das ist ein wichtiges Problem. Man muss das prüfen.\n\nEs ist gut, mit dem Kinderarzt zu reden. Der Arzt kennt das Kind gut.\n\nKinder verhalten sich manchmal anders. Das kann sein, wenn etwas passiert. Die Kinder haben keine Kontrolle über das, was passiert.\n\nZum Beispiel:\n\n- Ein Haustier stirbt.\n- Die Familie zieht um.\n- Jemand aus der Familie stirbt.\n- Das Kind wird missbraucht.\n\nSie haben noch nicht mit der Schule geredet. Sie können das jetzt tun.",
+    "tool_critic": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "complexity": 0.9435733556747437,
+      "wiener_sachtextformel": 2.2398619542619547,
+      "avg_sentence_length_words": 6.0
+     }
+    },
+    "faithfulness": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "faithfulness": 0.7692307692307693
+     }
+    },
+    "rule_critic": {
+     "passed": false,
+     "violations": [
+      {
+       "rule": 13,
+       "quote": "Der Arzt kennt das Kind gut.",
+       "fix": "Verwende durchgehend das gleiche Wort: \"Der Kinderarzt kennt das Kind gut.\""
+      },
+      {
+       "rule": 2,
+       "quote": "misshandelt",
+       "fix": "Ersetze durch ein kürzeres Wort, z. B. \"wird verletzt\"."
+      },
+      {
+       "rule": 1,
+       "quote": "misshandelt",
+       "fix": "Verwende ein einfacheres Wort, z. B. \"wird verletzt\"."
+      }
+     ],
+     "content_issues": []
+    },
+    "feedback": [
+     "Regel 13 verletzt bei „Der Arzt kennt das Kind gut.“ — Verwende durchgehend das gleiche Wort: \"Der Kinderarzt kennt das Kind gut.\"",
+     "Regel 2 verletzt bei „misshandelt“ — Ersetze durch ein kürzeres Wort, z. B. \"wird verletzt\".",
+     "Regel 1 verletzt bei „misshandelt“ — Verwende ein einfacheres Wort, z. B. \"wird verletzt\"."
+    ]
+   },
+   {
+    "round": 2,
+    "draft": "Das ist ein wichtiges Problem. Man muss das prüfen.\n\nEs ist gut, mit dem Kinderarzt zu reden. Der Kinderarzt kennt das Kind gut.\n\nKinder verhalten sich manchmal anders. Das kann sein, wenn etwas passiert. Die Kinder haben keine Kontrolle über das, was passiert.\n\nZum Beispiel:\n\n- Ein Haustier stirbt.\n- Die Familie zieht um.\n- Jemand aus der Familie stirbt.\n- Das Kind wird verletzt.\n\nSie haben noch nicht mit der Schule geredet. Sie können das jetzt tun.",
+    "tool_critic": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "complexity": 0.9433661699295044,
+      "wiener_sachtextformel": 2.7208079002078995,
+      "avg_sentence_length_words": 6.0
+     }
+    },
+    "faithfulness": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "faithfulness": 0.7692307692307693
+     }
+    },
+    "rule_critic": {
+     "passed": false,
+     "violations": [
+      {
+       "rule": 2,
+       "quote": "Der Kinderarzt kennt das Kind gut.",
+       "fix": "Ersetze \"Kinderarzt\" durch das kürzere Wort \"Arzt\"."
+      },
+      {
+       "rule": 5,
+       "quote": "Die Kinder haben keine Kontrolle über das, was passiert.",
+       "fix": "Formuliere nominale Wörter als Verben, z. B. \"Die Kinder können das nicht steuern.\""
+      }
+     ],
+     "content_issues": [
+      {
+       "type": "weggelassen",
+       "detail": "Schwere Ereignisse wie sexueller Missbrauch und weitere belastende Situationen aus dem Originaltext wurden nicht übernommen."
+      }
+     ]
+    },
+    "feedback": [
+     "Regel 2 verletzt bei „Der Kinderarzt kennt das Kind gut.“ — Ersetze \"Kinderarzt\" durch das kürzere Wort \"Arzt\".",
+     "Regel 5 verletzt bei „Die Kinder haben keine Kontrolle über das, was passiert.“ — Formuliere nominale Wörter als Verben, z. B. \"Die Kinder können das nicht steuern.\"",
+     "Inhalt weggelassen: Schwere Ereignisse wie sexueller Missbrauch und weitere belastende Situationen aus dem Originaltext wurden nicht übernommen."
+    ]
+   },
+   {
+    "round": 3,
+    "draft": "Das ist ein wichtiges Problem. Man muss das prüfen.\n\nEs ist gut, mit dem Arzt zu reden. Der Arzt kennt das Kind gut.\n\nKinder verhalten sich manchmal anders. Das kann sein, wenn etwas passiert. Die Kinder können das nicht steuern.\n\nZum Beispiel:\n\n- Ein Haustier stirbt.\n- Die Familie zieht um.\n- Jemand aus der Familie stirbt.\n- Das Kind wird verletzt.\n- Das Kind wird missbraucht.\n- Andere schlimme Dinge passieren.\n\nSie haben noch nicht mit der Schule geredet. Sie können das jetzt tun.",
+    "tool_critic": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "complexity": 0.9451194405555725,
+      "wiener_sachtextformel": 2.0717891983122367,
+      "avg_sentence_length_words": 5.666666666666667
+     }
+    },
+    "faithfulness": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "faithfulness": 0.6666666666666666
+     }
+    },
+    "rule_critic": {
+     "passed": true,
+     "violations": [],
+     "content_issues": []
+    },
+    "feedback": []
+   }
+  ]
+ },
+ "14500": {
+  "final": "Wenn Bedrohungen wie \"dich rausschmeißen\" oder \"Scheidung\" oft vorkommen, ist das schlecht für die Beziehung. Die Beziehung kann kaputt gehen. Wenn Sie Sorgen haben, können Sie das nicht sagen. Dann ist es schwer, eine gute Beziehung zu haben.\n\nSie haben Sorgen wegen einem anderen Mann. Sie vermeiden es, über die Beziehung zu reden. Sie sagen nicht, was Sie denken. Wenn Ihre Frau bereit ist, gehen Sie zu einer Beratung. Dort helfen Sie Ihnen. Wenn das nicht geht, gehen Sie allein zu einer Beratung.",
+  "final_round": 1,
+  "first_draft": "Wenn Drohungen wie \"dich rausschmeißen\" oder \"Scheidung\" oft vorkommen, ist das schlecht für die Beziehung. Die Beziehung kann kaputt gehen. Wenn Sie Sorgen haben, können Sie das nicht sagen. Dann ist es schwer, eine gute Beziehung zu haben.\n\nSie vermeiden es, über die Beziehung zu reden. Sie sagen nicht, was Sie denken. Wenn Ihre Frau bereit ist, gehen Sie zu einer Beratung. Dort helfen Sie Ihnen. Wenn das nicht geht, gehen Sie allein zu einer Beratung.",
+  "rounds": 1,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Wenn Drohungen wie \"dich rausschmeißen\" oder \"Scheidung\" oft vorkommen, ist das schlecht für die Beziehung. Die Beziehung kann kaputt gehen. Wenn Sie Sorgen haben, können Sie das nicht sagen. Dann ist es schwer, eine gute Beziehung zu haben.\n\nSie vermeiden es, über die Beziehung zu reden. Sie sagen nicht, was Sie denken. Wenn Ihre Frau bereit ist, gehen Sie zu einer Beratung. Dort helfen Sie Ihnen. Wenn das nicht geht, gehen Sie allein zu einer Beratung.",
+    "tool_critic": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "complexity": 0.9472751021385193,
+      "wiener_sachtextformel": 3.2377005847953217,
+      "avg_sentence_length_words": 8.444444444444445
+     }
+    },
+    "faithfulness": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "faithfulness": 0.8888888888888888
+     }
+    },
+    "rule_critic": {
+     "passed": false,
+     "violations": [
+      {
+       "rule": 13,
+       "quote": "Eheberatung",
+       "fix": "Verwende überall das Wort \"Beratung\""
+      },
+      {
+       "rule": 2,
+       "quote": "Eheberatung",
+       "fix": "Ersetze durch ein kürzeres Wort, z. B. \"Beratung\""
+      },
+      {
+       "rule": 1,
+       "quote": "Drohungen",
+       "fix": "Ersetze durch ein einfacheres Wort, z. B. \"Bedrohungen\""
+      }
+     ],
+     "content_issues": [
+      {
+       "type": "weggelassen",
+       "detail": "Der Einfluss eines anderen Mannes in der Beziehung wird nicht erwähnt"
+      },
+      {
+       "type": "weggelassen",
+       "detail": "Der Hinweis auf Vermeidung von Gesprächen über die Beziehung fehlt"
+      }
+     ]
+    },
+    "feedback": [
+     "Regel 13 verletzt bei „Eheberatung“ — Verwende überall das Wort \"Beratung\"",
+     "Regel 2 verletzt bei „Eheberatung“ — Ersetze durch ein kürzeres Wort, z. B. \"Beratung\"",
+     "Regel 1 verletzt bei „Drohungen“ — Ersetze durch ein einfacheres Wort, z. B. \"Bedrohungen\"",
+     "Inhalt weggelassen: Der Einfluss eines anderen Mannes in der Beziehung wird nicht erwähnt",
+     "Inhalt weggelassen: Der Hinweis auf Vermeidung von Gesprächen über die Beziehung fehlt"
+    ]
+   },
+   {
+    "round": 1,
+    "draft": "Wenn Bedrohungen wie \"dich rausschmeißen\" oder \"Scheidung\" oft vorkommen, ist das schlecht für die Beziehung. Die Beziehung kann kaputt gehen. Wenn Sie Sorgen haben, können Sie das nicht sagen. Dann ist es schwer, eine gute Beziehung zu haben.\n\nSie haben Sorgen wegen einem anderen Mann. Sie vermeiden es, über die Beziehung zu reden. Sie sagen nicht, was Sie denken. Wenn Ihre Frau bereit ist, gehen Sie zu einer Beratung. Dort helfen Sie Ihnen. Wenn das nicht geht, gehen Sie allein zu einer Beratung.",
+    "tool_critic": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "complexity": 0.9502205848693848,
+      "wiener_sachtextformel": 3.296374457831325,
+      "avg_sentence_length_words": 8.3
+     }
+    },
+    "faithfulness": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "faithfulness": 0.9
+     }
+    },
+    "rule_critic": {
+     "passed": true,
+     "violations": [],
+     "content_issues": []
+    },
+    "feedback": []
+   }
+  ]
+ },
+ "14740": {
+  "final": "Wenn du jemandem vergibst, fühlst du dich besser. Du verstehst, was schief gelaufen ist. Du weißt, wer Schuld hat. Du verstehst deine Gefühle. Dazu gehören Schmerz, Trauer, Ärger, Bedauern und Groll.\n\nVielleicht kannst du neue Wege gehen. Das gilt für die Beziehung. Vielleicht ist das im Moment nicht möglich. Das liegt daran, wie sich eine Person verhält.\n\nDu bist noch nicht fertig mit dem Prozess. Das ist gut. Du bist ehrlich zu dir selbst. Ich lobe dich dafür. Du bist auf dem richtigen Weg. Du fühlst dich befreit. Das passiert, wenn du eine Lösung hast. Du fühlst dich nicht vorher befreit.\n\nEs braucht Zeit. Du musst Geduld haben. Du musst alle Vorfälle genau anschauen. Das ist manchmal schwer. Es kann frustrierend sein. Mach weiter. Lern dich selbst besser kennen. Das ist gut für dich.",
+  "final_round": 1,
+  "first_draft": "Wenn du jemandem vergibst, fühlst du dich besser. Du verstehst, was schief gelaufen ist. Du weißt, wer Schuld hat. Du verstehst deine Gefühle. Dazu gehören Schmerz, Trauer und Ärger.\n\nVielleicht kannst du neue Wege in der Beziehung gehen. Vielleicht geht das nicht. Das liegt daran, wie sich eine Person verhält.\n\nDu bist noch nicht fertig mit dem Prozess. Das ist gut. Du bist ehrlich zu dir selbst. Du bist auf dem richtigen Weg. Du fühlst dich befreit, wenn du eine Lösung hast. Nicht vorher.\n\nEs braucht Zeit. Du musst Geduld haben. Du musst alle Vorfälle genau anschauen. Das ist manchmal schwer. Mach weiter. Lern dich selbst besser kennen. Das ist gut für dich.",
+  "rounds": 1,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Wenn du jemandem vergibst, fühlst du dich besser. Du verstehst, was schief gelaufen ist. Du weißt, wer Schuld hat. Du verstehst deine Gefühle. Dazu gehören Schmerz, Trauer und Ärger.\n\nVielleicht kannst du neue Wege in der Beziehung gehen. Vielleicht geht das nicht. Das liegt daran, wie sich eine Person verhält.\n\nDu bist noch nicht fertig mit dem Prozess. Das ist gut. Du bist ehrlich zu dir selbst. Du bist auf dem richtigen Weg. Du fühlst dich befreit, wenn du eine Lösung hast. Nicht vorher.\n\nEs braucht Zeit. Du musst Geduld haben. Du musst alle Vorfälle genau anschauen. Das ist manchmal schwer. Mach weiter. Lern dich selbst besser kennen. Das ist gut für dich.",
+    "tool_critic": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "complexity": 0.9372889995574951,
+      "wiener_sachtextformel": 1.643470796460178,
+      "avg_sentence_length_words": 5.380952380952381
+     }
+    },
+    "faithfulness": {
+     "passed": false,
+     "violations": [
+      "Der vereinfachte Text weicht inhaltlich zu stark vom Original ab (Faithfulness 0.33, Ziel ≥ 0.43). Stelle sicher, dass alle Kernaussagen des Originals erhalten bleiben — nicht kürzen, sondern vereinfachen."
+     ],
+     "metrics": {
+      "faithfulness": 0.3333333333333333
+     }
+    },
+    "rule_critic": {
+     "passed": false,
+     "violations": [
+      {
+       "rule": 9,
+       "quote": "Wenn du jemandem vergibst, fühlst du dich besser.",
+       "fix": "Teile in zwei Sätze: \"Wenn du jemandem vergibst. Du fühlst dich besser.\""
+      },
+      {
+       "rule": 9,
+       "quote": "Du fühlst dich befreit, wenn du eine Lösung hast.",
+       "fix": "Teile in zwei Sätze: \"Du fühlst dich befreit. Das passiert, wenn du eine Lösung hast.\""
+      },
+      {
+       "rule": 9,
+       "quote": "Nicht vorher.",
+       "fix": "Formuliere zu einem vollständigen Satz, z. B. \"Du fühlst dich nicht vorher befreit.\""
+      },
+      {
+       "rule": 14,
+       "quote": "Vielleicht geht das nicht.",
+       "fix": "Formuliere positiv, z. B. \"Vielleicht ist das im Moment nicht möglich.\""
+      },
+      {
+       "rule": 9,
+       "quote": "Vielleicht kannst du neue Wege in der Beziehung gehen.",
+       "fix": "Teile in zwei Sätze: \"Vielleicht kannst du neue Wege gehen. Das gilt für die Beziehung.\""
+      }
+     ],
+     "content_issues": [
+      {
+       "type": "weggelassen",
+       "detail": "Bedauern und Groll werden nicht erwähnt."
+      },
+      {
+       "type": "weggelassen",
+       "detail": "Motivation und Handlungen des eigenen Verhaltens fehlen."
+      },
+      {
+       "type": "weggelassen",
+       "detail": "Frustration beim Untersuchen der Vorfälle wird nicht genannt."
+      },
+      {
+       "type": "weggelassen",
+       "detail": "Lob für Ehrlichkeit wird weggelassen."
+      }
+     ]
+    },
+    "feedback": [
+     "Der vereinfachte Text weicht inhaltlich zu stark vom Original ab (Faithfulness 0.33, Ziel ≥ 0.43). Stelle sicher, dass alle Kernaussagen des Originals erhalten bleiben — nicht kürzen, sondern vereinfachen.",
+     "Regel 9 verletzt bei „Wenn du jemandem vergibst, fühlst du dich besser.“ — Teile in zwei Sätze: \"Wenn du jemandem vergibst. Du fühlst dich besser.\"",
+     "Regel 9 verletzt bei „Du fühlst dich befreit, wenn du eine Lösung hast.“ — Teile in zwei Sätze: \"Du fühlst dich befreit. Das passiert, wenn du eine Lösung hast.\"",
+     "Regel 9 verletzt bei „Nicht vorher.“ — Formuliere zu einem vollständigen Satz, z. B. \"Du fühlst dich nicht vorher befreit.\"",
+     "Regel 14 verletzt bei „Vielleicht geht das nicht.“ — Formuliere positiv, z. B. \"Vielleicht ist das im Moment nicht möglich.\"",
+     "Regel 9 verletzt bei „Vielleicht kannst du neue Wege in der Beziehung gehen.“ — Teile in zwei Sätze: \"Vielleicht kannst du neue Wege gehen. Das gilt für die Beziehung.\"",
+     "Inhalt weggelassen: Bedauern und Groll werden nicht erwähnt.",
+     "Inhalt weggelassen: Motivation und Handlungen des eigenen Verhaltens fehlen.",
+     "Inhalt weggelassen: Frustration beim Untersuchen der Vorfälle wird nicht genannt.",
+     "Inhalt weggelassen: Lob für Ehrlichkeit wird weggelassen."
+    ]
+   },
+   {
+    "round": 1,
+    "draft": "Wenn du jemandem vergibst, fühlst du dich besser. Du verstehst, was schief gelaufen ist. Du weißt, wer Schuld hat. Du verstehst deine Gefühle. Dazu gehören Schmerz, Trauer, Ärger, Bedauern und Groll.\n\nVielleicht kannst du neue Wege gehen. Das gilt für die Beziehung. Vielleicht ist das im Moment nicht möglich. Das liegt daran, wie sich eine Person verhält.\n\nDu bist noch nicht fertig mit dem Prozess. Das ist gut. Du bist ehrlich zu dir selbst. Ich lobe dich dafür. Du bist auf dem richtigen Weg. Du fühlst dich befreit. Das passiert, wenn du eine Lösung hast. Du fühlst dich nicht vorher befreit.\n\nEs braucht Zeit. Du musst Geduld haben. Du musst alle Vorfälle genau anschauen. Das ist manchmal schwer. Es kann frustrierend sein. Mach weiter. Lern dich selbst besser kennen. Das ist gut für dich.",
+    "tool_critic": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "complexity": 0.9502599835395813,
+      "wiener_sachtextformel": 1.7992796019900505,
+      "avg_sentence_length_words": 5.36
+     }
+    },
+    "faithfulness": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "faithfulness": 0.44
+     }
+    },
+    "rule_critic": {
+     "passed": true,
+     "violations": [],
+     "content_issues": []
+    },
+    "feedback": []
+   }
+  ]
+ },
+ "14468": {
+  "final": "Es gibt einen Unterschied zwischen dem, was du willst. Es gibt einen Unterschied zwischen dem, was du brauchst. Es gibt einen Unterschied zwischen dem, was du hast. Du kannst deine Wünsche und Bedürfnisse erkennen. Du kannst sie deinem Freund sagen. Das hilft in Gesprächen. Oft reden Paare nur über Probleme. Das macht es schwer, Lösungen zu finden. Ihr könnt zu einer Beratung gehen. Dort lernt ihr besser zu reden. Ihr findet Lösungen. Ihr findet wichtige Infos.\n\nDein Freund will nicht mit dir reden. Er will nicht nachgeben. Ihr streitet oft. Ihr wollt verschiedene Dinge. Du tust viel für ihn. Du kümmerst dich um ihn. Du beschützt ihn. Aber er vertraut dir nicht so stark. Wenn du etwas willst, das er nicht will, dann will er nicht nachgeben. Das ist nicht verhandelbar. Du weißt nicht, was du tun sollst. Manchmal ist er kühl. Das macht dich traurig. Das macht dich fertig.\n\nEs gibt einen Unterschied zwischen dem, was man will. Es gibt einen Unterschied zwischen dem, was man braucht. Es gibt einen Unterschied zwischen dem, was man hat. Du kannst deine Wünsche und Bedürfnisse erkennen. Du kannst sie deinem Freund sagen. Das hilft in Gesprächen. Oft reden Paare nur über Probleme. Das macht es schwer, Lösungen zu finden. Ihr könnt zu einer Beratung gehen. Dort lernt ihr besser zu reden. Ihr findet Lösungen. Ihr findet wichtige Infos. Ihr könnt die Hilfe von Paaren nutzen. Ihr lernt, besser zu reden. Ihr bekommt Hilfe bei wichtigen Infos. Ihr findet Lösungen.",
+  "final_round": 3,
+  "first_draft": "Es gibt einen Unterschied zwischen dem, was du willst, was du brauchst und was du hast. Du kannst deine Wünsche und Bedürfnisse erkennen. Du kannst sie deinem Freund sagen. Das hilft in Gesprächen. Oft reden Paare nur über Probleme. Das macht es schwer, Lösungen zu finden. Ihr könnt zu einer Paarberatung gehen. Dort lernt ihr, besser zu reden. Ihr lernt, Lösungen zu finden.\n\nMein Freund will nicht mit mir reden. Er will keine Kompromisse machen. Wir streiten oft. Wir wollen verschiedene Dinge. Ich tue viel für ihn. Ich kümmere mich um ihn. Ich beschütze ihn. Aber er vertraut mir nicht. Wenn ich etwas will, was er nicht will, will er nicht nachgeben. Das ist nicht verhandelbar. Ich weiß nicht, was ich tun soll. Er vertraut mir nicht. Manchmal ist er unfreundlich. Das macht mich traurig.\n\nEs gibt einen Unterschied zwischen dem, was man will, was man braucht und was man hat. Du kannst deine Wünsche und Bedürfnisse erkennen. Du kannst sie deinem Freund sagen. Das hilft in Gesprächen. Oft reden Paare nur über Probleme. Das macht es schwer, Lösungen zu finden. Ihr könnt zu einer Paarberatung gehen. Dort lernt ihr, besser zu reden. Ihr lernt, Lösungen zu finden.",
+  "rounds": 3,
+  "converged": false,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es gibt einen Unterschied zwischen dem, was du willst, was du brauchst und was du hast. Du kannst deine Wünsche und Bedürfnisse erkennen. Du kannst sie deinem Freund sagen. Das hilft in Gesprächen. Oft reden Paare nur über Probleme. Das macht es schwer, Lösungen zu finden. Ihr könnt zu einer Paarberatung gehen. Dort lernt ihr, besser zu reden. Ihr lernt, Lösungen zu finden.\n\nMein Freund will nicht mit mir reden. Er will keine Kompromisse machen. Wir streiten oft. Wir wollen verschiedene Dinge. Ich tue viel für ihn. Ich kümmere mich um ihn. Ich beschütze ihn. Aber er vertraut mir nicht. Wenn ich etwas will, was er nicht will, will er nicht nachgeben. Das ist nicht verhandelbar. Ich weiß nicht, was ich tun soll. Er vertraut mir nicht. Manchmal ist er unfreundlich. Das macht mich traurig.\n\nEs gibt einen Unterschied zwischen dem, was man will, was man braucht und was man hat. Du kannst deine Wünsche und Bedürfnisse erkennen. Du kannst sie deinem Freund sagen. Das hilft in Gesprächen. Oft reden Paare nur über Probleme. Das macht es schwer, Lösungen zu finden. Ihr könnt zu einer Paarberatung gehen. Dort lernt ihr, besser zu reden. Ihr lernt, Lösungen zu finden.",
+    "tool_critic": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "complexity": 0.9435900449752808,
+      "wiener_sachtextformel": 2.355358080808081,
+      "avg_sentence_length_words": 6.1875
+     }
+    },
+    "faithfulness": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "faithfulness": 1.0
+     }
+    },
+    "rule_critic": {
+     "passed": false,
+     "violations": [
+      {
+       "rule": 1,
+       "quote": "Kompromisse",
+       "fix": "Einfacheres Wort verwenden, z. B. „Einlenken“"
+      },
+      {
+       "rule": 2,
+       "quote": "Paarberatung",
+       "fix": "Kürzeres Wort verwenden, z. B. „Beratung“"
+      },
+      {
+       "rule": 14,
+       "quote": "Er vertraut dir nicht",
+       "fix": "Positiver formulieren, z. B. „Er vertraut dir wenig“"
+      },
+      {
+       "rule": 13,
+       "quote": "Du … Ihr …",
+       "fix": "Durchgehend dieselbe Anrede benutzen (z. B. nur „du“ oder nur „ihr“)"
+      }
+     ],
+     "content_issues": [
+      {
+       "type": "weggelassen",
+       "detail": "Hinweis auf Mediation von Paaren fehlt"
+      },
+      {
+       "type": "weggelassen",
+       "detail": "Erwähnung von Techniken der assertiven Kommunikation fehlt"
+      },
+      {
+       "type": "weggelassen",
+       "detail": "Informationen herausfiltern, die für die Lösung wichtig sind, wird nicht genannt"
+      }
+     ]
+    },
+    "feedback": [
+     "Regel 1 verletzt bei „Kompromisse“ — Einfacheres Wort verwenden, z. B. „Einlenken“",
+     "Regel 2 verletzt bei „Paarberatung“ — Kürzeres Wort verwenden, z. B. „Beratung“",
+     "Regel 14 verletzt bei „Er vertraut dir nicht“ — Positiver formulieren, z. B. „Er vertraut dir wenig“",
+     "Regel 13 verletzt bei „Du … Ihr …“ — Durchgehend dieselbe Anrede benutzen (z. B. nur „du“ oder nur „ihr“)",
+     "Inhalt weggelassen: Hinweis auf Mediation von Paaren fehlt",
+     "Inhalt weggelassen: Erwähnung von Techniken der assertiven Kommunikation fehlt",
+     "Inhalt weggelassen: Informationen herausfiltern, die für die Lösung wichtig sind, wird nicht genannt"
+    ]
+   },
+   {
+    "round": 1,
+    "draft": "Es gibt einen Unterschied zwischen dem, was du willst, was du brauchst und was du hast. Du kannst deine Wünsche und Bedürfnisse erkennen. Du kannst sie deinem Freund sagen. Das hilft in Gesprächen. Oft reden Paare nur über Probleme. Das macht es schwer, Lösungen zu finden. Ihr könnt zu einer Beratung gehen. Dort lernt ihr, besser zu reden. Ihr lernt, Lösungen zu finden. Ihr lernt, wichtige Informationen zu finden. Ihr lernt, besser zu reden. Ihr lernt, Lösungen zu finden.\n\nDein Freund will nicht mit dir reden. Er will nicht einlenken. Ihr streitet oft. Ihr wollt verschiedene Dinge. Du tust viel für ihn. Du kümmerst dich um ihn. Du beschützt ihn. Aber er vertraut dir wenig. Wenn du etwas willst, was er nicht will, will er nicht nachgeben. Das ist nicht verhandelbar. Du weißt nicht, was du tun sollst. Manchmal ist er unfreundlich. Das macht dich traurig.\n\nEs gibt einen Unterschied zwischen dem, was man will, was man braucht und was man hat. Du kannst deine Wünsche und Bedürfnisse erkennen. Du kannst sie deinem Freund sagen. Das hilft in Gesprächen. Oft reden Paare nur über Probleme. Das macht es schwer, Lösungen zu finden. Ihr könnt zu einer Beratung gehen. Dort lernt ihr, besser zu reden. Ihr lernt, Lösungen zu finden. Ihr lernt, wichtige Informationen zu finden. Ihr lernt, besser zu reden. Ihr lernt, Lösungen zu finden.",
+    "tool_critic": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "complexity": 0.9524667263031006,
+      "wiener_sachtextformel": 2.473756756756757,
+      "avg_sentence_length_words": 6.081081081081081
+     }
+    },
+    "faithfulness": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "faithfulness": 1.0
+     }
+    },
+    "rule_critic": {
+     "passed": false,
+     "violations": [
+      {
+       "rule": 2,
+       "quote": "wichtige Informationen zu finden",
+       "fix": "wichtige Infos zu finden"
+      },
+      {
+       "rule": 9,
+       "quote": "Es gibt einen Unterschied zwischen dem, was du willst, was du brauchst und was du hast.",
+       "fix": "Es gibt einen Unterschied zwischen dem, was du willst. Es gibt einen Unterschied zwischen dem, was du brauchst. Es gibt einen Unterschied zwischen dem, was du hast."
+      },
+      {
+       "rule": 1,
+       "quote": "verhandelbar",
+       "fix": "nachgiebig"
+      },
+      {
+       "rule": 5,
+       "quote": "Ihr lernt, Lösungen zu finden.",
+       "fix": "Ihr findet Lösungen."
+      },
+      {
+       "rule": 9,
+       "quote": "Ihr lernt, besser zu reden.",
+       "fix": "Ihr lernt, besser zu reden. (Ein Satz pro Aussage, keine Wiederholungen im selben Absatz.)"
+      }
+     ],
+     "content_issues": [
+      {
+       "type": "verändert",
+       "detail": "Original: 'Manchmal spüre ich seine Feindseligkeit und das macht mich fertig.' Simplified: 'Manchmal ist er unfreundlich. Das macht dich traurig.' Die emotionale Intensität und Perspektive wurden geändert."
+      }
+     ]
+    },
+    "feedback": [
+     "Regel 2 verletzt bei „wichtige Informationen zu finden“ — wichtige Infos zu finden",
+     "Regel 9 verletzt bei „Es gibt einen Unterschied zwischen dem, was du willst, was du brauchst und was d“ — Es gibt einen Unterschied zwischen dem, was du willst. Es gibt einen Unterschied zwischen dem, was du brauchst. Es gibt einen Unterschied zwischen dem, was du hast.",
+     "Regel 1 verletzt bei „verhandelbar“ — nachgiebig",
+     "Regel 5 verletzt bei „Ihr lernt, Lösungen zu finden.“ — Ihr findet Lösungen.",
+     "Regel 9 verletzt bei „Ihr lernt, besser zu reden.“ — Ihr lernt, besser zu reden. (Ein Satz pro Aussage, keine Wiederholungen im selben Absatz.)",
+     "Inhalt verändert: Original: 'Manchmal spüre ich seine Feindseligkeit und das macht mich fertig.' Simplified: 'Manchmal ist er unfreundlich. Das macht dich traurig.' Die emotionale Intensität und Perspektive wurden geändert."
+    ]
+   },
+   {
+    "round": 2,
+    "draft": "Es gibt einen Unterschied zwischen dem, was du willst. Es gibt einen Unterschied zwischen dem, was du brauchst. Es gibt einen Unterschied zwischen dem, was du hast. Du kannst deine Wünsche und Bedürfnisse erkennen. Du kannst sie deinem Freund sagen. Das hilft in Gesprächen. Oft reden Paare nur über Probleme. Das macht es schwer, Lösungen zu finden. Ihr könnt zu einer Beratung gehen. Dort lernt ihr, besser zu reden. Ihr findet Lösungen. Ihr findet wichtige Infos.\n\nDein Freund will nicht mit dir reden. Er will nicht nachgeben. Ihr streitet oft. Ihr wollt verschiedene Dinge. Du tust viel für ihn. Du kümmerst dich um ihn. Du beschützt ihn. Aber er vertraut dir wenig. Wenn du etwas willst, was er nicht will, will er nicht nachgeben. Das ist nicht nachgiebig. Du weißt nicht, was du tun sollst. Manchmal ist er unfreundlich. Das macht dich traurig. Das macht dich fertig.\n\nEs gibt einen Unterschied zwischen dem, was man will. Es gibt einen Unterschied zwischen dem, was man braucht. Es gibt einen Unterschied zwischen dem, was man hat. Du kannst deine Wünsche und Bedürfnisse erkennen. Du kannst sie deinem Freund sagen. Das hilft in Gesprächen. Oft reden Paare nur über Probleme. Das macht es schwer, Lösungen zu finden. Ihr könnt zu einer Beratung gehen. Dort lernt ihr, besser zu reden. Ihr findet Lösungen. Ihr findet wichtige Infos.",
+    "tool_critic": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "complexity": 0.9442101120948792,
+      "wiener_sachtextformel": 2.735751569506727,
+      "avg_sentence_length_words": 5.868421052631579
+     }
+    },
+    "faithfulness": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "faithfulness": 1.0
+     }
+    },
+    "rule_critic": {
+     "passed": false,
+     "violations": [
+      {
+       "rule": 1,
+       "quote": "Das ist nicht nachgiebig.",
+       "fix": "Verwende ein einfaches Wort wie „nachgeben“ statt „nachgiebig“."
+      },
+      {
+       "rule": 13,
+       "quote": "Er will nicht nachgeben. … Das ist nicht nachgiebig.",
+       "fix": "Nutze durchgehend dasselbe Wort, z. B. immer „nachgeben“."
+      },
+      {
+       "rule": 14,
+       "quote": "Er vertraut dir wenig. Manchmal ist er unfreundlich. Das macht dich traurig.",
+       "fix": "Formuliere positiver, z. B. „Er vertraut dir nicht so stark. Manchmal ist er kühl. Du fühlst dich traurig.“"
+      },
+      {
+       "rule": 9,
+       "quote": "Wenn du etwas willst, was er nicht will, will er nicht nachgeben.",
+       "fix": "Teile in zwei Sätze: „Wenn du etwas willst, das er nicht will, dann will er nicht nachgeben.“"
+      },
+      {
+       "rule": 5,
+       "quote": "Dort lernt ihr, besser zu reden.",
+       "fix": "Verwende Verbform ohne Nominalstil: „Dort lernt ihr besser zu reden.“"
+      }
+     ],
+     "content_issues": [
+      {
+       "type": "hinzugefügt",
+       "detail": "Der Satz „Das ist nicht nachgiebig.“ steht im vereinfachten Text, kommt aber im Original nicht vor."
+      },
+      {
+       "type": "verändert",
+       "detail": "Im Original heißt es „Das ist nicht verhandelbar.“ – im vereinfachten Text wurde das zu „Das ist nicht nachgiebig.“ geändert."
+      },
+      {
+       "type": "weggelassen",
+       "detail": "Erwähnung von „Mediation von Paaren“ und „assertive Kommunikation“ fehlt im vereinfachten Text."
+      }
+     ]
+    },
+    "feedback": [
+     "Regel 1 verletzt bei „Das ist nicht nachgiebig.“ — Verwende ein einfaches Wort wie „nachgeben“ statt „nachgiebig“.",
+     "Regel 13 verletzt bei „Er will nicht nachgeben. … Das ist nicht nachgiebig.“ — Nutze durchgehend dasselbe Wort, z. B. immer „nachgeben“.",
+     "Regel 14 verletzt bei „Er vertraut dir wenig. Manchmal ist er unfreundlich. Das macht dich traurig.“ — Formuliere positiver, z. B. „Er vertraut dir nicht so stark. Manchmal ist er kühl. Du fühlst dich traurig.“",
+     "Regel 9 verletzt bei „Wenn du etwas willst, was er nicht will, will er nicht nachgeben.“ — Teile in zwei Sätze: „Wenn du etwas willst, das er nicht will, dann will er nicht nachgeben.“",
+     "Regel 5 verletzt bei „Dort lernt ihr, besser zu reden.“ — Verwende Verbform ohne Nominalstil: „Dort lernt ihr besser zu reden.“",
+     "Inhalt hinzugefügt: Der Satz „Das ist nicht nachgiebig.“ steht im vereinfachten Text, kommt aber im Original nicht vor.",
+     "Inhalt verändert: Im Original heißt es „Das ist nicht verhandelbar.“ – im vereinfachten Text wurde das zu „Das ist nicht nachgiebig.“ geändert.",
+     "Inhalt weggelassen: Erwähnung von „Mediation von Paaren“ und „assertive Kommunikation“ fehlt im vereinfachten Text."
+    ]
+   },
+   {
+    "round": 3,
+    "draft": "Es gibt einen Unterschied zwischen dem, was du willst. Es gibt einen Unterschied zwischen dem, was du brauchst. Es gibt einen Unterschied zwischen dem, was du hast. Du kannst deine Wünsche und Bedürfnisse erkennen. Du kannst sie deinem Freund sagen. Das hilft in Gesprächen. Oft reden Paare nur über Probleme. Das macht es schwer, Lösungen zu finden. Ihr könnt zu einer Beratung gehen. Dort lernt ihr besser zu reden. Ihr findet Lösungen. Ihr findet wichtige Infos.\n\nDein Freund will nicht mit dir reden. Er will nicht nachgeben. Ihr streitet oft. Ihr wollt verschiedene Dinge. Du tust viel für ihn. Du kümmerst dich um ihn. Du beschützt ihn. Aber er vertraut dir nicht so stark. Wenn du etwas willst, das er nicht will, dann will er nicht nachgeben. Das ist nicht verhandelbar. Du weißt nicht, was du tun sollst. Manchmal ist er kühl. Das macht dich traurig. Das macht dich fertig.\n\nEs gibt einen Unterschied zwischen dem, was man will. Es gibt einen Unterschied zwischen dem, was man braucht. Es gibt einen Unterschied zwischen dem, was man hat. Du kannst deine Wünsche und Bedürfnisse erkennen. Du kannst sie deinem Freund sagen. Das hilft in Gesprächen. Oft reden Paare nur über Probleme. Das macht es schwer, Lösungen zu finden. Ihr könnt zu einer Beratung gehen. Dort lernt ihr besser zu reden. Ihr findet Lösungen. Ihr findet wichtige Infos. Ihr könnt die Hilfe von Paaren nutzen. Ihr lernt, besser zu reden. Ihr bekommt Hilfe bei wichtigen Infos. Ihr findet Lösungen.",
+    "tool_critic": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "complexity": 0.9431803226470947,
+      "wiener_sachtextformel": 2.4671211490264127,
+      "avg_sentence_length_words": 5.880952380952381
+     }
+    },
+    "faithfulness": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "faithfulness": 1.0
+     }
+    },
+    "rule_critic": {
+     "passed": false,
+     "violations": [
+      {
+       "rule": 12,
+       "quote": "Das macht dich fertig.",
+       "fix": "Verwende eine wörtliche Formulierung, z. B. „Das belastet dich sehr.“"
+      },
+      {
+       "rule": 2,
+       "quote": "wichtige Infos",
+       "fix": "Verwende kürzere Wörter, z. B. „wichtige Infos“ statt „wichtige Informationen“."
+      },
+      {
+       "rule": 5,
+       "quote": "Ihr könnt die Hilfe von Paaren nutzen.",
+       "fix": "Formuliere verbaler, z. B. „Ihr könnt Paare um Hilfe bitten.“"
+      }
+     ],
+     "content_issues": [
+      {
+       "type": "weggelassen",
+       "detail": "Der Hinweis auf die Mediation von Paaren und das Erlernen von Techniken der assertiven Kommunikation fehlt."
+      },
+      {
+       "type": "verändert",
+       "detail": "„Feindseligkeit“ wurde zu „kühl“ geändert, wodurch die Intensität der beschriebenen Haltung des Freundes abgeschwächt wird."
+      }
+     ]
+    },
+    "feedback": [
+     "Regel 12 verletzt bei „Das macht dich fertig.“ — Verwende eine wörtliche Formulierung, z. B. „Das belastet dich sehr.“",
+     "Regel 2 verletzt bei „wichtige Infos“ — Verwende kürzere Wörter, z. B. „wichtige Infos“ statt „wichtige Informationen“.",
+     "Regel 5 verletzt bei „Ihr könnt die Hilfe von Paaren nutzen.“ — Formuliere verbaler, z. B. „Ihr könnt Paare um Hilfe bitten.“",
+     "Inhalt weggelassen: Der Hinweis auf die Mediation von Paaren und das Erlernen von Techniken der assertiven Kommunikation fehlt.",
+     "Inhalt verändert: „Feindseligkeit“ wurde zu „kühl“ geändert, wodurch die Intensität der beschriebenen Haltung des Freundes abgeschwächt wird."
+    ]
+   }
+  ]
+ },
+ "14834": {
+  "final": "Beide Optionen sind gut.\n\nEine Einzelberatung hilft Ihnen. Sie hilft Ihnen mit den Stimmungsschwankungen. Die Stimmungsschwankungen gehören zu Ihrer Krankheit. Sie können in der Beratung über schlechte Gedanken reden. Sie finden Hilfen. Die Hilfen helfen Ihnen mit Beziehungsproblemen. Die Hilfen helfen Ihnen mit Problemen im Alltag.\n\nIhr Freund kann mit Ihnen zur Beratung gehen. Dann finden Sie die Gründe für die Trennung. Sie finden Hilfen. Die Hilfen helfen Ihnen. Sie helfen Ihnen, besser zu reden. Sie helfen Ihnen, Streit zu lösen.\n\nIch bin eine Beraterin. Ich arbeite in Texas. Ich arbeite in Puerto Rico. Ich sehe Klienten im Osten von Houston. Ich biete Beratung am Telefon an. Sie können mich anrufen. Die Nummer ist 787-466-5478.\n\nIch biete Einzelberatung an. Ich biete Paarberatung an. Ich biete Familienberatung an.",
+  "final_round": 2,
+  "first_draft": "Beide Optionen sind gut.\n\nEine Einzelberatung hilft Ihnen. Sie hilft Ihnen mit den Stimmungsschwankungen. Die Stimmungsschwankungen sind Teil der bipolaren Störung. Sie können in der Beratung über negative Gedanken reden. Sie finden Werkzeuge. Die Werkzeuge helfen Ihnen mit Beziehungsproblemen. Die Werkzeuge helfen Ihnen mit Problemen im Alltag.\n\nIhr Freund kann mit Ihnen zur Beratung gehen. Dann finden Sie die Gründe für die Trennung. Sie finden Werkzeuge. Die Werkzeuge helfen Ihnen. Sie helfen Ihnen, besser zu reden. Sie helfen Ihnen, Konflikte zu lösen.\n\nIch bin eine lizenzierte Beraterin. Ich arbeite in Texas. Ich arbeite in Puerto Rico. Ich sehe Klienten im Osten von Houston. Ich biete Beratung am Telefon an. Sie können mich anrufen. Die Nummer ist 787-466-5478.",
+  "rounds": 2,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Beide Optionen sind gut.\n\nEine Einzelberatung hilft Ihnen. Sie hilft Ihnen mit den Stimmungsschwankungen. Die Stimmungsschwankungen sind Teil der bipolaren Störung. Sie können in der Beratung über negative Gedanken reden. Sie finden Werkzeuge. Die Werkzeuge helfen Ihnen mit Beziehungsproblemen. Die Werkzeuge helfen Ihnen mit Problemen im Alltag.\n\nIhr Freund kann mit Ihnen zur Beratung gehen. Dann finden Sie die Gründe für die Trennung. Sie finden Werkzeuge. Die Werkzeuge helfen Ihnen. Sie helfen Ihnen, besser zu reden. Sie helfen Ihnen, Konflikte zu lösen.\n\nIch bin eine lizenzierte Beraterin. Ich arbeite in Texas. Ich arbeite in Puerto Rico. Ich sehe Klienten im Osten von Houston. Ich biete Beratung am Telefon an. Sie können mich anrufen. Die Nummer ist 787-466-5478.",
+    "tool_critic": {
+     "passed": false,
+     "violations": [
+      "Lesbarkeitsniveau zu hoch (Wiener Sachtextformel 6.2, Ziel ≤ 5.0)."
+     ],
+     "metrics": {
+      "complexity": 0.9578663110733032,
+      "wiener_sachtextformel": 6.227483028083028,
+      "avg_sentence_length_words": 5.571428571428571
+     }
+    },
+    "faithfulness": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "faithfulness": 0.5714285714285714
+     }
+    },
+    "rule_critic": {
+     "passed": false,
+     "violations": [
+      {
+       "rule": 3,
+       "quote": "Stimmungsschwankungen gehören zu bipolarer Störung.",
+       "fix": "Ersetze \"bipolarer Störung\" durch ein einfaches Wort wie \"Krankheit\" oder wiederhole \"Stimmungsschwankungen\"."
+      },
+      {
+       "rule": 12,
+       "quote": "Me siento como en una guerra conmigo misma.",
+       "fix": "Ersetze die Metapher durch einen einfachen Satz, z. B. \"Me siento muy confundida.\""
+      },
+      {
+       "rule": 13,
+       "quote": "Sie finden Werkzeuge. Die Werkzeuge helfen bei Beziehungsproblemen. Die Werkzeuge helfen im Alltag.",
+       "fix": "Verwende durchgehend das gleiche Wort, z. B. \"Werkzeug\" statt \"Werkzeuge\"."
+      }
+     ],
+     "content_issues": [
+      {
+       "type": "verändert",
+       "detail": "Der Ort wurde von \"West Houston\" zu \"Osten von Houston\" geändert."
+      },
+      {
+       "type": "weggelassen",
+       "detail": "Die Angaben zu Einzel‑, Paar‑ und Familientherapie wurden weggelassen."
+      }
+     ]
+    },
+    "feedback": [
+     "Lesbarkeitsniveau zu hoch (Wiener Sachtextformel 6.2, Ziel ≤ 5.0).",
+     "Regel 3 verletzt bei „Stimmungsschwankungen gehören zu bipolarer Störung.“ — Ersetze \"bipolarer Störung\" durch ein einfaches Wort wie \"Krankheit\" oder wiederhole \"Stimmungsschwankungen\".",
+     "Regel 12 verletzt bei „Me siento como en una guerra conmigo misma.“ — Ersetze die Metapher durch einen einfachen Satz, z. B. \"Me siento muy confundida.\"",
+     "Regel 13 verletzt bei „Sie finden Werkzeuge. Die Werkzeuge helfen bei Beziehungsproblemen. Die Werkzeug“ — Verwende durchgehend das gleiche Wort, z. B. \"Werkzeug\" statt \"Werkzeuge\".",
+     "Inhalt verändert: Der Ort wurde von \"West Houston\" zu \"Osten von Houston\" geändert.",
+     "Inhalt weggelassen: Die Angaben zu Einzel‑, Paar‑ und Familientherapie wurden weggelassen."
+    ]
+   },
+   {
+    "round": 1,
+    "draft": "Beide Optionen sind gut.\n\nEine Einzelberatung hilft Ihnen. Sie hilft Ihnen mit den Stimmungsschwankungen. Die Stimmungsschwankungen gehören zu Ihrer Krankheit. Sie können in der Beratung über negative Gedanken reden. Sie finden Hilfen. Die Hilfen helfen Ihnen mit Beziehungsproblemen. Die Hilfen helfen Ihnen mit Problemen im Alltag.\n\nIhr Freund kann mit Ihnen zur Beratung gehen. Dann finden Sie die Gründe für die Trennung. Sie finden Hilfen. Die Hilfen helfen Ihnen. Sie helfen Ihnen, besser zu reden. Sie helfen Ihnen, Konflikte zu lösen.\n\nIch bin eine lizenzierte Beraterin. Ich arbeite in Texas. Ich arbeite in Puerto Rico. Ich sehe Klienten im Westen von Houston. Ich biete Beratung am Telefon an. Sie können mich anrufen. Die Nummer ist 787-466-5478.\n\nIch biete Einzelberatung an. Ich biete Paarberatung an. Ich biete Familienberatung an.",
+    "tool_critic": {
+     "passed": false,
+     "violations": [
+      "Lesbarkeitsniveau zu hoch (Wiener Sachtextformel 5.1, Ziel ≤ 5.0)."
+     ],
+     "metrics": {
+      "complexity": 0.9513717293739319,
+      "wiener_sachtextformel": 5.0501708333333335,
+      "avg_sentence_length_words": 5.333333333333333
+     }
+    },
+    "faithfulness": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "faithfulness": 0.7083333333333334
+     }
+    },
+    "rule_critic": {
+     "passed": true,
+     "violations": [],
+     "content_issues": []
+    },
+    "feedback": [
+     "Lesbarkeitsniveau zu hoch (Wiener Sachtextformel 5.1, Ziel ≤ 5.0)."
+    ]
+   },
+   {
+    "round": 2,
+    "draft": "Beide Optionen sind gut.\n\nEine Einzelberatung hilft Ihnen. Sie hilft Ihnen mit den Stimmungsschwankungen. Die Stimmungsschwankungen gehören zu Ihrer Krankheit. Sie können in der Beratung über schlechte Gedanken reden. Sie finden Hilfen. Die Hilfen helfen Ihnen mit Beziehungsproblemen. Die Hilfen helfen Ihnen mit Problemen im Alltag.\n\nIhr Freund kann mit Ihnen zur Beratung gehen. Dann finden Sie die Gründe für die Trennung. Sie finden Hilfen. Die Hilfen helfen Ihnen. Sie helfen Ihnen, besser zu reden. Sie helfen Ihnen, Streit zu lösen.\n\nIch bin eine Beraterin. Ich arbeite in Texas. Ich arbeite in Puerto Rico. Ich sehe Klienten im Osten von Houston. Ich biete Beratung am Telefon an. Sie können mich anrufen. Die Nummer ist 787-466-5478.\n\nIch biete Einzelberatung an. Ich biete Paarberatung an. Ich biete Familienberatung an.",
+    "tool_critic": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "complexity": 0.9490834474563599,
+      "wiener_sachtextformel": 4.395750918635171,
+      "avg_sentence_length_words": 5.291666666666667
+     }
+    },
+    "faithfulness": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "faithfulness": 0.6666666666666666
+     }
+    },
+    "rule_critic": {
+     "passed": true,
+     "violations": [],
+     "content_issues": []
+    },
+    "feedback": []
+   }
+  ]
+ },
+ "177769": {
+  "final": "Es ist wichtig, auf deine Stimmung zu achten. Das gilt besonders, wenn du dich lange nicht gut fühlst.\n\nDu hast vielleicht schon mal schlechte Tage gehabt. Aber diese Tage sagen nicht viel aus. Wir müssen mehr über deine Gefühle wissen. Wir müssen auch mehr über deine Erlebnisse wissen. Dann können wir dir besser helfen.\n\nErzähl uns mehr über deine Gefühle. Erzähl uns mehr über deine Erlebnisse. Dann verstehen wir deine Lage besser. Dann können wir dir besser helfen.",
+  "final_round": 0,
+  "first_draft": "Es ist wichtig, auf deine Stimmung zu achten. Das gilt besonders, wenn du dich lange nicht gut fühlst.\n\nDu hast vielleicht schon mal schlechte Tage gehabt. Aber diese Tage sagen nicht viel aus. Wir müssen mehr über deine Gefühle wissen. Wir müssen auch mehr über deine Erlebnisse wissen. Dann können wir dir besser helfen.\n\nErzähl uns mehr über deine Gefühle. Erzähl uns mehr über deine Erlebnisse. Dann verstehen wir deine Lage besser. Dann können wir dir besser helfen.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es ist wichtig, auf deine Stimmung zu achten. Das gilt besonders, wenn du dich lange nicht gut fühlst.\n\nDu hast vielleicht schon mal schlechte Tage gehabt. Aber diese Tage sagen nicht viel aus. Wir müssen mehr über deine Gefühle wissen. Wir müssen auch mehr über deine Erlebnisse wissen. Dann können wir dir besser helfen.\n\nErzähl uns mehr über deine Gefühle. Erzähl uns mehr über deine Erlebnisse. Dann verstehen wir deine Lage besser. Dann können wir dir besser helfen.",
+    "tool_critic": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "complexity": 0.9445462822914124,
+      "wiener_sachtextformel": 1.743035897435898,
+      "avg_sentence_length_words": 7.090909090909091
+     }
+    },
+    "faithfulness": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "faithfulness": 0.7272727272727273
+     }
+    },
+    "rule_critic": {
+     "passed": true,
+     "violations": [],
+     "content_issues": []
+    },
+    "feedback": []
+   }
+  ]
+ },
+ "14984": {
+  "final": "Wenn Sie Kritik haben, sprechen Sie es an. Wählen Sie einen ruhigen Moment. Wählen Sie einen Moment, in dem Sie beide entspannt sind. Sie haben keinen Stress. Sie haben Spaß.\n\nSprechen Sie über ein Problem. Das Problem ist gerade passiert. Sie haben sich dabei unwohl gefühlt. Sagen Sie das. Sagen Sie zum Beispiel: \"Ich war verletzt.\" Oder: \"Ich war schockiert.\" Das ist alles. Warten Sie. Warten Sie auf eine Antwort.\n\nDie Antwort kann unterschiedlich sein. Bleiben Sie bei Ihrer Meinung. Erklären Sie Ihre Meinung nicht noch einmal. Das kann zu Streit führen. Sie können sagen: \"Ich habe das vielleicht falsch verstanden. Aber ich habe mich unwohl gefühlt.\"\n\nSo vermeiden Sie Streit. Viel Erfolg! Ich freue mich auf eine Rückmeldung.",
+  "final_round": 0,
+  "first_draft": "Wenn Sie Kritik haben, sprechen Sie es an. Wählen Sie einen ruhigen Moment. Wählen Sie einen Moment, in dem Sie beide entspannt sind. Sie haben keinen Stress. Sie haben Spaß.\n\nSprechen Sie über ein Problem. Das Problem ist gerade passiert. Sie haben sich dabei unwohl gefühlt. Sagen Sie das. Sagen Sie zum Beispiel: \"Ich war verletzt.\" Oder: \"Ich war schockiert.\" Das ist alles. Warten Sie. Warten Sie auf eine Antwort.\n\nDie Antwort kann unterschiedlich sein. Bleiben Sie bei Ihrer Meinung. Erklären Sie Ihre Meinung nicht noch einmal. Das kann zu Streit führen. Sie können sagen: \"Ich habe das vielleicht falsch verstanden. Aber ich habe mich unwohl gefühlt.\"\n\nSo vermeiden Sie Streit. Viel Erfolg! Ich freue mich auf eine Rückmeldung.",
+  "rounds": 3,
+  "converged": false,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Wenn Sie Kritik haben, sprechen Sie es an. Wählen Sie einen ruhigen Moment. Wählen Sie einen Moment, in dem Sie beide entspannt sind. Sie haben keinen Stress. Sie haben Spaß.\n\nSprechen Sie über ein Problem. Das Problem ist gerade passiert. Sie haben sich dabei unwohl gefühlt. Sagen Sie das. Sagen Sie zum Beispiel: \"Ich war verletzt.\" Oder: \"Ich war schockiert.\" Das ist alles. Warten Sie. Warten Sie auf eine Antwort.\n\nDie Antwort kann unterschiedlich sein. Bleiben Sie bei Ihrer Meinung. Erklären Sie Ihre Meinung nicht noch einmal. Das kann zu Streit führen. Sie können sagen: \"Ich habe das vielleicht falsch verstanden. Aber ich habe mich unwohl gefühlt.\"\n\nSo vermeiden Sie Streit. Viel Erfolg! Ich freue mich auf eine Rückmeldung.",
+    "tool_critic": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "complexity": 0.9515463709831238,
+      "wiener_sachtextformel": 1.931374229691877,
+      "avg_sentence_length_words": 5.95
+     }
+    },
+    "faithfulness": {
+     "passed": false,
+     "violations": [
+      "Der vereinfachte Text weicht inhaltlich zu stark vom Original ab (Faithfulness 0.35, Ziel ≥ 0.43). Stelle sicher, dass alle Kernaussagen des Originals erhalten bleiben — nicht kürzen, sondern vereinfachen."
+     ],
+     "metrics": {
+      "faithfulness": 0.34782608695652173
+     }
+    },
+    "rule_critic": {
+     "passed": true,
+     "violations": [],
+     "content_issues": []
+    },
+    "feedback": [
+     "Der vereinfachte Text weicht inhaltlich zu stark vom Original ab (Faithfulness 0.35, Ziel ≥ 0.43). Stelle sicher, dass alle Kernaussagen des Originals erhalten bleiben — nicht kürzen, sondern vereinfachen."
+    ]
+   },
+   {
+    "round": 1,
+    "draft": "Wenn Sie Kritik haben, sprechen Sie es an. Wählen Sie einen ruhigen Moment. Wählen Sie einen Moment, in dem Sie beide entspannt sind. Sie haben keinen Stress. Sie haben Spaß.\n\nSprechen Sie über ein Problem. Das Problem ist gerade passiert. Sie haben sich dabei unwohl gefühlt. Sagen Sie das. Sagen Sie zum Beispiel: \"Ich war verletzt.\" Oder: \"Ich war schockiert.\" Das ist alles. Warten Sie. Warten Sie auf eine Antwort.\n\nDie Antwort kann unterschiedlich sein. Bleiben Sie bei Ihrer Meinung. Erklären Sie Ihre Meinung nicht noch einmal. Das kann zu Streit führen. Sie können sagen: \"Ich habe das vielleicht falsch verstanden. Aber ich habe mich unwohl gefühlt.\"\n\nWenn Sie das sagen, gibt es weniger Streit. Viel Erfolg! Ich freue mich auf eine Rückmeldung.",
+    "tool_critic": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "complexity": 0.9515463709831238,
+      "wiener_sachtextformel": 1.8230134727061555,
+      "avg_sentence_length_words": 6.15
+     }
+    },
+    "faithfulness": {
+     "passed": false,
+     "violations": [
+      "Der vereinfachte Text weicht inhaltlich zu stark vom Original ab (Faithfulness 0.35, Ziel ≥ 0.43). Stelle sicher, dass alle Kernaussagen des Originals erhalten bleiben — nicht kürzen, sondern vereinfachen."
+     ],
+     "metrics": {
+      "faithfulness": 0.34782608695652173
+     }
+    },
+    "rule_critic": {
+     "passed": false,
+     "violations": [
+      {
+       "rule": 9,
+       "quote": "Sie können sagen: \"Ich habe das vielleicht falsch verstanden. Aber ich habe mich unwohl gefühlt.\"",
+       "fix": "Teile den Satz in zwei einzelne Sätze. Beispiel: \"Sie können sagen: Ich habe das vielleicht falsch verstanden. Ich habe mich unwohl gefühlt.\""
+      },
+      {
+       "rule": 1,
+       "quote": "Ich freue mich auf eine Rückmeldung.",
+       "fix": "Ersetze das Wort \"Rückmeldung\" durch ein einfacheres Wort, z. B. \"Antwort\"."
+      }
+     ],
+     "content_issues": [
+      {
+       "type": "weggelassen",
+       "detail": "Der Hinweis, einen nicht wertenden, reflektierenden Kommentar zu einem gerade erst aufgetretenen Ereignis zu geben, fehlt."
+      },
+      {
+       "type": "weggelassen",
+       "detail": "Der Hinweis, das Gespräch zu einem neutralen Zeitpunkt ohne aktuelle Stressfaktoren zu führen, ist nicht vollständig enthalten."
+      }
+     ]
+    },
+    "feedback": [
+     "Der vereinfachte Text weicht inhaltlich zu stark vom Original ab (Faithfulness 0.35, Ziel ≥ 0.43). Stelle sicher, dass alle Kernaussagen des Originals erhalten bleiben — nicht kürzen, sondern vereinfachen.",
+     "Regel 9 verletzt bei „Sie können sagen: \"Ich habe das vielleicht falsch verstanden. Aber ich habe mich“ — Teile den Satz in zwei einzelne Sätze. Beispiel: \"Sie können sagen: Ich habe das vielleicht falsch verstanden. Ich habe mich unwohl gefühlt.\"",
+     "Regel 1 verletzt bei „Ich freue mich auf eine Rückmeldung.“ — Ersetze das Wort \"Rückmeldung\" durch ein einfacheres Wort, z. B. \"Antwort\".",
+     "Inhalt weggelassen: Der Hinweis, einen nicht wertenden, reflektierenden Kommentar zu einem gerade erst aufgetretenen Ereignis zu geben, fehlt.",
+     "Inhalt weggelassen: Der Hinweis, das Gespräch zu einem neutralen Zeitpunkt ohne aktuelle Stressfaktoren zu führen, ist nicht vollständig enthalten."
+    ]
+   },
+   {
+    "round": 2,
+    "draft": "Wenn Sie Kritik haben, sprechen Sie es an. Wählen Sie einen ruhigen Moment. Wählen Sie einen Moment, in dem Sie beide entspannt sind. Sie haben keinen Stress. Sie haben Spaß.\n\nSprechen Sie über ein Problem. Das Problem ist gerade passiert. Sie haben sich dabei unwohl gefühlt. Sagen Sie das. Sagen Sie zum Beispiel: \"Ich war verletzt.\" Oder: \"Ich war schockiert.\" Das ist alles. Warten Sie. Warten Sie auf eine Antwort.\n\nDie Antwort kann unterschiedlich sein. Bleiben Sie bei Ihrer Meinung. Erklären Sie Ihre Meinung nicht noch einmal. Das kann zu Streit führen. Sie können sagen: \"Ich habe das vielleicht falsch verstanden.\" Sie können auch sagen: \"Ich habe mich unwohl gefühlt.\"\n\nWenn Sie das sagen, gibt es weniger Streit. Viel Erfolg! Ich freue mich auf eine Antwort.",
+    "tool_critic": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "complexity": 0.9515463709831238,
+      "wiener_sachtextformel": 1.6264539682539683,
+      "avg_sentence_length_words": 6.631578947368421
+     }
+    },
+    "faithfulness": {
+     "passed": false,
+     "violations": [
+      "Der vereinfachte Text weicht inhaltlich zu stark vom Original ab (Faithfulness 0.35, Ziel ≥ 0.43). Stelle sicher, dass alle Kernaussagen des Originals erhalten bleiben — nicht kürzen, sondern vereinfachen."
+     ],
+     "metrics": {
+      "faithfulness": 0.34782608695652173
+     }
+    },
+    "rule_critic": {
+     "passed": false,
+     "violations": [],
+     "content_issues": [
+      {
+       "type": "weggelassen",
+       "detail": "Der Hinweis, dass beide Personen Spaß haben sollten, fehlt im vereinfachten Text."
+      }
+     ]
+    },
+    "feedback": [
+     "Der vereinfachte Text weicht inhaltlich zu stark vom Original ab (Faithfulness 0.35, Ziel ≥ 0.43). Stelle sicher, dass alle Kernaussagen des Originals erhalten bleiben — nicht kürzen, sondern vereinfachen.",
+     "Inhalt weggelassen: Der Hinweis, dass beide Personen Spaß haben sollten, fehlt im vereinfachten Text."
+    ]
+   },
+   {
+    "round": 3,
+    "draft": "Wenn Sie Kritik haben, sprechen Sie es an. Wählen Sie einen ruhigen Moment. Wählen Sie einen Moment, in dem Sie beide entspannt sind. Sie haben keinen Stress. Sie haben Spaß.\n\nSprechen Sie über ein Problem. Das Problem ist gerade passiert. Sie haben sich dabei unwohl gefühlt. Sagen Sie das. Sagen Sie zum Beispiel: \"Ich war verletzt.\" Oder: \"Ich war schockiert.\" Das ist alles. Warten Sie. Warten Sie auf eine Antwort.\n\nDie Antwort kann unterschiedlich sein. Bleiben Sie bei Ihrer Meinung. Erklären Sie Ihre Meinung nicht noch einmal. Das kann zu Streit führen. Sie können sagen: \"Ich habe das vielleicht falsch verstanden.\" Sie können auch sagen: \"Ich habe mich unwohl gefühlt.\"\n\nWenn Sie das sagen, gibt es weniger Streit. Viel Erfolg! Ich freue mich auf eine Antwort.",
+    "tool_critic": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "complexity": 0.9515463709831238,
+      "wiener_sachtextformel": 1.6264539682539683,
+      "avg_sentence_length_words": 6.631578947368421
+     }
+    },
+    "faithfulness": {
+     "passed": false,
+     "violations": [
+      "Der vereinfachte Text weicht inhaltlich zu stark vom Original ab (Faithfulness 0.35, Ziel ≥ 0.43). Stelle sicher, dass alle Kernaussagen des Originals erhalten bleiben — nicht kürzen, sondern vereinfachen."
+     ],
+     "metrics": {
+      "faithfulness": 0.34782608695652173
+     }
+    },
+    "rule_critic": {
+     "passed": true,
+     "violations": [],
+     "content_issues": []
+    },
+    "feedback": [
+     "Der vereinfachte Text weicht inhaltlich zu stark vom Original ab (Faithfulness 0.35, Ziel ≥ 0.43). Stelle sicher, dass alle Kernaussagen des Originals erhalten bleiben — nicht kürzen, sondern vereinfachen."
+    ]
+   }
+  ]
+ },
+ "178089": {
+  "final": "Es ist klar, dass manche Themen starke Gefühle machen. Das ist normal. Es ist gut, dass du deine Gefühle merkst. Du willst auch einfühlsam sein. Du kannst deine Gefühle zeigen. Du kannst sie auch verarbeiten. Zum Beispiel:\n\n- Du kannst ein Tagebuch schreiben.\n- Du kannst mit jemandem reden. Wähle jemanden, dem du vertraust.\n- Du kannst etwas Beruhigendes tun. Zum Beispiel Meditation oder Sport.\n\nManchmal sind die Gefühle zu stark. Manchmal halten sie lange an. Dann kannst du Hilfe holen. Du kannst zu einer Beratung gehen. Die Beratung hilft dir. Sie hilft dir, mit den Gefühlen klar zu kommen.",
+  "final_round": 0,
+  "first_draft": "Es ist klar, dass manche Themen starke Gefühle machen. Das ist normal. Es ist gut, dass du deine Gefühle merkst. Du willst auch einfühlsam sein. Du kannst deine Gefühle zeigen. Du kannst sie auch verarbeiten. Zum Beispiel:\n\n- Du kannst ein Tagebuch schreiben.\n- Du kannst mit jemandem reden. Wähle jemanden, dem du vertraust.\n- Du kannst etwas Beruhigendes tun. Zum Beispiel Meditation oder Sport.\n\nManchmal sind die Gefühle zu stark. Manchmal halten sie lange an. Dann kannst du Hilfe holen. Du kannst zu einer Beratung gehen. Die Beratung hilft dir. Sie hilft dir, mit den Gefühlen klar zu kommen.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es ist klar, dass manche Themen starke Gefühle machen. Das ist normal. Es ist gut, dass du deine Gefühle merkst. Du willst auch einfühlsam sein. Du kannst deine Gefühle zeigen. Du kannst sie auch verarbeiten. Zum Beispiel:\n\n- Du kannst ein Tagebuch schreiben.\n- Du kannst mit jemandem reden. Wähle jemanden, dem du vertraust.\n- Du kannst etwas Beruhigendes tun. Zum Beispiel Meditation oder Sport.\n\nManchmal sind die Gefühle zu stark. Manchmal halten sie lange an. Dann kannst du Hilfe holen. Du kannst zu einer Beratung gehen. Die Beratung hilft dir. Sie hilft dir, mit den Gefühlen klar zu kommen.",
+    "tool_critic": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "complexity": 0.9624810814857483,
+      "wiener_sachtextformel": 3.5570647665251673,
+      "avg_sentence_length_words": 5.882352941176471
+     }
+    },
+    "faithfulness": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "faithfulness": 1.0
+     }
+    },
+    "rule_critic": {
+     "passed": true,
+     "violations": [],
+     "content_issues": []
+    },
+    "feedback": []
+   }
+  ]
+ },
+ "15086": {
+  "final": "Die Störung heißt bipolar. Sie hat viele Teile.\n\nVielleicht hat Ihre Tochter nur einmal Wut. Sie hat vielleicht gedacht: \"Meine Eltern verstehen mich nicht.\" Sie haben vielleicht zu ihr gesagt: \"Beruhige dich.\" Das hat ihr vielleicht nicht geholfen.\n\nBei der Störung gibt es auch Traurigkeit. Manchmal gibt es auch Wut. Manchmal handelt oder spricht sie ohne nachzudenken. Das kann ein Teil von der Störung sein. Aber das ist nicht alles.\n\nSie können Unterschiede bei der Stimmung von Ihrer Tochter beobachten. Sie können auch Muster beobachten. Muster sind zum Beispiel:\n\n- Wann ist sie traurig oder wütend?\n- Was macht sie traurig oder wütend?\n\nMuster helfen Ihnen. Sie helfen Ihnen zu verstehen. Sie helfen Ihnen zu verstehen, was los ist.",
+  "final_round": 0,
+  "first_draft": "Die Störung heißt bipolar. Sie hat viele Teile.\n\nVielleicht hat Ihre Tochter nur einmal Wut. Sie hat vielleicht gedacht: \"Meine Eltern verstehen mich nicht.\" Sie haben vielleicht zu ihr gesagt: \"Beruhige dich.\" Das hat ihr vielleicht nicht geholfen.\n\nBei der Störung gibt es auch Traurigkeit. Manchmal gibt es auch Wut. Manchmal handelt oder spricht sie ohne nachzudenken. Das kann ein Teil von der Störung sein. Aber das ist nicht alles.\n\nSie können Unterschiede bei der Stimmung von Ihrer Tochter beobachten. Sie können auch Muster beobachten. Muster sind zum Beispiel:\n\n- Wann ist sie traurig oder wütend?\n- Was macht sie traurig oder wütend?\n\nMuster helfen Ihnen. Sie helfen Ihnen zu verstehen. Sie helfen Ihnen zu verstehen, was los ist.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Die Störung heißt bipolar. Sie hat viele Teile.\n\nVielleicht hat Ihre Tochter nur einmal Wut. Sie hat vielleicht gedacht: \"Meine Eltern verstehen mich nicht.\" Sie haben vielleicht zu ihr gesagt: \"Beruhige dich.\" Das hat ihr vielleicht nicht geholfen.\n\nBei der Störung gibt es auch Traurigkeit. Manchmal gibt es auch Wut. Manchmal handelt oder spricht sie ohne nachzudenken. Das kann ein Teil von der Störung sein. Aber das ist nicht alles.\n\nSie können Unterschiede bei der Stimmung von Ihrer Tochter beobachten. Sie können auch Muster beobachten. Muster sind zum Beispiel:\n\n- Wann ist sie traurig oder wütend?\n- Was macht sie traurig oder wütend?\n\nMuster helfen Ihnen. Sie helfen Ihnen zu verstehen. Sie helfen Ihnen zu verstehen, was los ist.",
+    "tool_critic": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "complexity": 0.9586043953895569,
+      "wiener_sachtextformel": 3.429150427350428,
+      "avg_sentence_length_words": 7.4375
+     }
+    },
+    "faithfulness": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "faithfulness": 0.7222222222222222
+     }
+    },
+    "rule_critic": {
+     "passed": true,
+     "violations": [],
+     "content_issues": [],
+     "error": "no_json"
+    },
+    "feedback": []
+   }
+  ]
+ },
+ "14888": {
+  "final": "Ich freue mich. Du merkst, dass du besser leben kannst. Du hast keine schlechte Behandlung mehr. Schlechte Behandlung ist nicht gut. Sie kommt von Menschen, die dir nah sind. Sie sollen dich gut behandeln. Sie sollen dich beschützen. Sie sollen dir helfen. Aber sie tun dir weh. Sie sagen böse Sachen. Sie verhalten sich nicht freundlich. Sie denken nicht an dich. Du beginnst, an dir zu zweifeln. Du fragst dich, ob du falsch liegst. Du fragst dich, ob du das akzeptieren sollst. Du stellst dein Urteilsvermögen in Frage. Du stellst deine Rechte in Frage. Du stellst deine Meinungen in Frage. Du stellst deine Denkweise in Frage. Hör auf dein Gefühl im Bauch. Du weißt, was gut für dich ist. In dir ist ein Teil. Dieser Teil kennt die Wahrheit. Es ist schwer, ein Zusammenleben zu beenden. Du bist es gewohnt, mit jemandem zusammen zu sein. Du willst nicht allein sein. Du willst nicht mit anderen über die Trennung reden. Du willst nicht, dass andere dich beschuldigen. Du willst nicht, dass andere schlecht über dich denken. Aber das ist nicht wichtig. Hör auf dein Gefühl im Bauch. Hör auf dich selbst. Dein Inneres belügt dich nicht.",
+  "final_round": 2,
+  "first_draft": "Ich freue mich. Du merkst, dass du besser leben kannst. Du hast keinen Missbrauch mehr. Missbrauch ist schlimm. Er kommt von Menschen, die dir nah sind. Sie sollen dich gut behandeln. Sie sollen dich beschützen. Sie sollen dir helfen. Aber sie tun dir weh. Sie sagen böse Sachen. Sie sind gemein. Sie sind egoistisch. Sie machen dir Angst. Sie denken nicht an dich. Du beginnst, an dir zu zweifeln. Du fragst dich: \"Liege ich falsch?\" \"Soll ich das akzeptieren?\" Hör auf dein Bauchgefühl. Du weißt, was gut für dich ist. Es ist schwer, eine Beziehung zu beenden. Du bist es gewohnt, mit jemandem zusammen zu sein. Du willst nicht allein sein. Du willst nicht mit anderen über die Trennung reden. Du willst nicht, dass andere dich beschuldigen. Du willst nicht, dass andere schlecht über dich denken. Aber das ist nicht wichtig. Hör auf dein Herz. Hör auf dich selbst. Dein Inneres belügt dich nicht.",
+  "rounds": 3,
+  "converged": false,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Ich freue mich. Du merkst, dass du besser leben kannst. Du hast keinen Missbrauch mehr. Missbrauch ist schlimm. Er kommt von Menschen, die dir nah sind. Sie sollen dich gut behandeln. Sie sollen dich beschützen. Sie sollen dir helfen. Aber sie tun dir weh. Sie sagen böse Sachen. Sie sind gemein. Sie sind egoistisch. Sie machen dir Angst. Sie denken nicht an dich. Du beginnst, an dir zu zweifeln. Du fragst dich: \"Liege ich falsch?\" \"Soll ich das akzeptieren?\" Hör auf dein Bauchgefühl. Du weißt, was gut für dich ist. Es ist schwer, eine Beziehung zu beenden. Du bist es gewohnt, mit jemandem zusammen zu sein. Du willst nicht allein sein. Du willst nicht mit anderen über die Trennung reden. Du willst nicht, dass andere dich beschuldigen. Du willst nicht, dass andere schlecht über dich denken. Aber das ist nicht wichtig. Hör auf dein Herz. Hör auf dich selbst. Dein Inneres belügt dich nicht.",
+    "tool_critic": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "complexity": 0.9469534754753113,
+      "wiener_sachtextformel": 1.2254221227048823,
+      "avg_sentence_length_words": 5.703703703703703
+     }
+    },
+    "faithfulness": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "faithfulness": 0.5172413793103449
+     }
+    },
+    "rule_critic": {
+     "passed": false,
+     "violations": [
+      {
+       "rule": 14,
+       "quote": "Sie sind gemein. Sie sind egoistisch. Sie machen dir Angst.",
+       "fix": "Formuliere die Sätze positiver, z. B. „Sie verhalten sich nicht freundlich. Sie denken nicht an dich.“"
+      },
+      {
+       "rule": 13,
+       "quote": "Hör auf dein Bauchgefühl. … Hör auf dein Herz.",
+       "fix": "Verwende für das gleiche Konzept immer dasselbe Wort, z. B. nur „Bauchgefühl“ oder nur „Herz“."
+      },
+      {
+       "rule": 9,
+       "quote": "Du fragst dich: \"Liege ich falsch?\" \"Soll ich das akzeptieren?\"",
+       "fix": "Teile in zwei Sätze: „Du fragst dich, ob du falsch liegst. Du fragst dich, ob du das akzeptieren sollst.“"
+      },
+      {
+       "rule": 1,
+       "quote": "Missbrauch",
+       "fix": "Ersetze durch ein einfacheres Wort wie „schlechte Behandlung“."
+      },
+      {
+       "rule": 16,
+       "quote": "Du merkst, dass du besser leben kannst. Du hast keinen Missbrauch mehr.",
+       "fix": "Trenne die beiden Aussagen in einzelne Sätze, falls sie als ein langer Satz wahrgenommen werden."
+      }
+     ],
+     "content_issues": [
+      {
+       "type": "weggelassen",
+       "detail": "Die ursprüngliche Angabe, dass der Missbrauch \"verbaler und emotionaler\" Art ist, fehlt im vereinfachten Text."
+      }
+     ]
+    },
+    "feedback": [
+     "Regel 14 verletzt bei „Sie sind gemein. Sie sind egoistisch. Sie machen dir Angst.“ — Formuliere die Sätze positiver, z. B. „Sie verhalten sich nicht freundlich. Sie denken nicht an dich.“",
+     "Regel 13 verletzt bei „Hör auf dein Bauchgefühl. … Hör auf dein Herz.“ — Verwende für das gleiche Konzept immer dasselbe Wort, z. B. nur „Bauchgefühl“ oder nur „Herz“.",
+     "Regel 9 verletzt bei „Du fragst dich: \"Liege ich falsch?\" \"Soll ich das akzeptieren?\"“ — Teile in zwei Sätze: „Du fragst dich, ob du falsch liegst. Du fragst dich, ob du das akzeptieren sollst.“",
+     "Regel 1 verletzt bei „Missbrauch“ — Ersetze durch ein einfacheres Wort wie „schlechte Behandlung“.",
+     "Regel 16 verletzt bei „Du merkst, dass du besser leben kannst. Du hast keinen Missbrauch mehr.“ — Trenne die beiden Aussagen in einzelne Sätze, falls sie als ein langer Satz wahrgenommen werden.",
+     "Inhalt weggelassen: Die ursprüngliche Angabe, dass der Missbrauch \"verbaler und emotionaler\" Art ist, fehlt im vereinfachten Text."
+    ]
+   },
+   {
+    "round": 1,
+    "draft": "Ich freue mich. Du merkst, dass du besser leben kannst. Du hast keine schlechte Behandlung mehr. Schlechte Behandlung ist schlimm. Sie kommt von Menschen, die dir nah sind. Sie sollen dich gut behandeln. Sie sollen dich beschützen. Sie sollen dir helfen. Aber sie tun dir weh. Sie sagen böse Sachen. Sie verhalten sich nicht freundlich. Sie denken nicht an dich. Du beginnst, an dir zu zweifeln. Du fragst dich, ob du falsch liegst. Du fragst dich, ob du das akzeptieren sollst. Hör auf dein Bauchgefühl. Du weißt, was gut für dich ist. Es ist schwer, eine Beziehung zu beenden. Du bist es gewohnt, mit jemandem zusammen zu sein. Du willst nicht allein sein. Du willst nicht mit anderen über die Trennung reden. Du willst nicht, dass andere dich beschuldigen. Du willst nicht, dass andere schlecht über dich denken. Aber das ist nicht wichtig. Hör auf dein Bauchgefühl. Hör auf dich selbst. Dein Inneres belügt dich nicht.",
+    "tool_critic": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "complexity": 0.9590632915496826,
+      "wiener_sachtextformel": 1.971749572649573,
+      "avg_sentence_length_words": 5.777777777777778
+     }
+    },
+    "faithfulness": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "faithfulness": 0.48148148148148145
+     }
+    },
+    "rule_critic": {
+     "passed": false,
+     "violations": [
+      {
+       "rule": 2,
+       "quote": "Es ist schwer, eine Beziehung zu beenden.",
+       "fix": "Ersetze das Wort \"Beziehung\" durch ein kürzeres Wort, z. B. \"Zusammenleben\"."
+      },
+      {
+       "rule": 1,
+       "quote": "Hör auf dein Bauchgefühl.",
+       "fix": "Ersetze \"Bauchgefühl\" durch ein einfacheres Wort, z. B. \"Gefühl im Bauch\"."
+      },
+      {
+       "rule": 14,
+       "quote": "Schlechte Behandlung ist schlimm.",
+       "fix": "Formuliere positiv, z. B. \"Schlechte Behandlung ist nicht gut\"."
+      }
+     ],
+     "content_issues": [
+      {
+       "type": "weggelassen",
+       "detail": "Die detaillierte Beschreibung, dass die missbrauchte Person ihr Urteilsvermögen, ihre Rechte, Meinungen und Denkweise in Frage stellt, fehlt."
+      },
+      {
+       "type": "weggelassen",
+       "detail": "Der Hinweis, dass in jedem Menschen ein Teil ist, der die Wahrheit dessen kennt, was vor sich geht, wird nicht wiedergegeben."
+      },
+      {
+       "type": "weggelassen",
+       "detail": "Die Aussage, dass sekundäre Anliegen weniger wichtig sind als der innere Wahrheitsruf, wird nicht erwähnt."
+      }
+     ]
+    },
+    "feedback": [
+     "Regel 2 verletzt bei „Es ist schwer, eine Beziehung zu beenden.“ — Ersetze das Wort \"Beziehung\" durch ein kürzeres Wort, z. B. \"Zusammenleben\".",
+     "Regel 1 verletzt bei „Hör auf dein Bauchgefühl.“ — Ersetze \"Bauchgefühl\" durch ein einfacheres Wort, z. B. \"Gefühl im Bauch\".",
+     "Regel 14 verletzt bei „Schlechte Behandlung ist schlimm.“ — Formuliere positiv, z. B. \"Schlechte Behandlung ist nicht gut\".",
+     "Inhalt weggelassen: Die detaillierte Beschreibung, dass die missbrauchte Person ihr Urteilsvermögen, ihre Rechte, Meinungen und Denkweise in Frage stellt, fehlt.",
+     "Inhalt weggelassen: Der Hinweis, dass in jedem Menschen ein Teil ist, der die Wahrheit dessen kennt, was vor sich geht, wird nicht wiedergegeben.",
+     "Inhalt weggelassen: Die Aussage, dass sekundäre Anliegen weniger wichtig sind als der innere Wahrheitsruf, wird nicht erwähnt."
+    ]
+   },
+   {
+    "round": 2,
+    "draft": "Ich freue mich. Du merkst, dass du besser leben kannst. Du hast keine schlechte Behandlung mehr. Schlechte Behandlung ist nicht gut. Sie kommt von Menschen, die dir nah sind. Sie sollen dich gut behandeln. Sie sollen dich beschützen. Sie sollen dir helfen. Aber sie tun dir weh. Sie sagen böse Sachen. Sie verhalten sich nicht freundlich. Sie denken nicht an dich. Du beginnst, an dir zu zweifeln. Du fragst dich, ob du falsch liegst. Du fragst dich, ob du das akzeptieren sollst. Du stellst dein Urteilsvermögen in Frage. Du stellst deine Rechte in Frage. Du stellst deine Meinungen in Frage. Du stellst deine Denkweise in Frage. Hör auf dein Gefühl im Bauch. Du weißt, was gut für dich ist. In dir ist ein Teil. Dieser Teil kennt die Wahrheit. Es ist schwer, ein Zusammenleben zu beenden. Du bist es gewohnt, mit jemandem zusammen zu sein. Du willst nicht allein sein. Du willst nicht mit anderen über die Trennung reden. Du willst nicht, dass andere dich beschuldigen. Du willst nicht, dass andere schlecht über dich denken. Aber das ist nicht wichtig. Hör auf dein Gefühl im Bauch. Hör auf dich selbst. Dein Inneres belügt dich nicht.",
+    "tool_critic": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "complexity": 0.962841808795929,
+      "wiener_sachtextformel": 1.596589743589743,
+      "avg_sentence_length_words": 5.909090909090909
+     }
+    },
+    "faithfulness": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "faithfulness": 0.5757575757575758
+     }
+    },
+    "rule_critic": {
+     "passed": false,
+     "violations": [
+      {
+       "rule": 5,
+       "quote": "Es ist schwer, ein Zusammenleben zu beenden.",
+       "fix": "Ersetze das Nominalwort \"Zusammenleben\" durch die Verbform \"zusammen leben\"."
+      },
+      {
+       "rule": 2,
+       "quote": "Es ist schwer, ein Zusammenleben zu beenden.",
+       "fix": "Verwende ein kürzeres Wort, z. B. \"zusammen leben\" statt \"Zusammenleben\"."
+      }
+     ],
+     "content_issues": [
+      {
+       "type": "weggelassen",
+       "detail": "Im Original wird erwähnt, dass man \"Fragen dazu zu beantworten\" hat. Dieser Hinweis fehlt im vereinfachten Text."
+      },
+      {
+       "type": "weggelassen",
+       "detail": "Im Original wird von \"verbaler und emotionaler Missbrauch\" gesprochen. Der vereinfachte Text spricht nur von \"schlechter Behandlung\" und lässt die genaue Art des Missbrauchs weg."
+      }
+     ]
+    },
+    "feedback": [
+     "Regel 5 verletzt bei „Es ist schwer, ein Zusammenleben zu beenden.“ — Ersetze das Nominalwort \"Zusammenleben\" durch die Verbform \"zusammen leben\".",
+     "Regel 2 verletzt bei „Es ist schwer, ein Zusammenleben zu beenden.“ — Verwende ein kürzeres Wort, z. B. \"zusammen leben\" statt \"Zusammenleben\".",
+     "Inhalt weggelassen: Im Original wird erwähnt, dass man \"Fragen dazu zu beantworten\" hat. Dieser Hinweis fehlt im vereinfachten Text.",
+     "Inhalt weggelassen: Im Original wird von \"verbaler und emotionaler Missbrauch\" gesprochen. Der vereinfachte Text spricht nur von \"schlechter Behandlung\" und lässt die genaue Art des Missbrauchs weg."
+    ]
+   },
+   {
+    "round": 3,
+    "draft": "Ich freue mich. Du merkst, dass du besser leben kannst. Du hast keine böse Behandlung mehr. Das ist gut. Böse Behandlung kommt von Menschen, die dir nah sind. Sie sollen dich gut behandeln. Sie sollen dich beschützen. Sie sollen dir helfen. Aber sie tun dir weh. Sie sagen böse Sachen. Sie verhalten sich nicht freundlich. Sie denken nicht an dich. Du beginnst, an dir zu zweifeln. Du fragst dich, ob du falsch liegst. Du fragst dich, ob du das akzeptieren sollst. Du stellst dein Urteilsvermögen in Frage. Du stellst deine Rechte in Frage. Du stellst deine Meinungen in Frage. Du stellst deine Denkweise in Frage. Hör auf dein Gefühl im Bauch. Du weißt, was gut für dich ist. In dir ist ein Teil. Dieser Teil kennt die Wahrheit. Es ist schwer, mit jemandem zusammen zu leben. Du bist es gewohnt, mit jemandem zusammen zu sein. Du willst nicht allein sein. Du willst nicht mit anderen über die Trennung reden. Du willst nicht, dass andere dir Fragen dazu stellen. Du willst nicht, dass andere dich beschuldigen. Du willst nicht, dass andere schlecht über dich denken. Aber das ist nicht wichtig. Hör auf dein Gefühl im Bauch. Hör auf dich selbst. Dein Inneres belügt dich nicht.",
+    "tool_critic": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "complexity": 0.9631115198135376,
+      "wiener_sachtextformel": 1.5134941176470589,
+      "avg_sentence_length_words": 6.0
+     }
+    },
+    "faithfulness": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "faithfulness": 0.5882352941176471
+     }
+    },
+    "rule_critic": {
+     "passed": false,
+     "violations": [
+      {
+       "rule": 3,
+       "quote": "Du stellst dein Urteilsvermögen in Frage.",
+       "fix": "Ersetze \"Urteilsvermögen\" durch das einfachere Wort \"Urteil\"."
+      },
+      {
+       "rule": 12,
+       "quote": "Hör auf dein Gefühl im Bauch.",
+       "fix": "Verwende eine wörtliche Formulierung, z. B. \"Hör auf, was du tief in dir fühlst.\""
+      },
+      {
+       "rule": 14,
+       "quote": "Du willst nicht allein sein.",
+       "fix": "Formuliere positiv, z. B. \"Du möchtest lieber nicht allein sein.\" oder \"Du möchtest zusammen sein.\""
+      },
+      {
+       "rule": 2,
+       "quote": "Böse Behandlung",
+       "fix": "Verwende ein kürzeres, einfaches Wort, z. B. \"schlechte Behandlung\"."
+      },
+      {
+       "rule": 1,
+       "quote": "Du stellst deine Denkweise in Frage.",
+       "fix": "Ersetze \"Denkweise\" durch das einfachere Wort \"Denken\"."
+      }
+     ],
+     "content_issues": []
+    },
+    "feedback": [
+     "Regel 3 verletzt bei „Du stellst dein Urteilsvermögen in Frage.“ — Ersetze \"Urteilsvermögen\" durch das einfachere Wort \"Urteil\".",
+     "Regel 12 verletzt bei „Hör auf dein Gefühl im Bauch.“ — Verwende eine wörtliche Formulierung, z. B. \"Hör auf, was du tief in dir fühlst.\"",
+     "Regel 14 verletzt bei „Du willst nicht allein sein.“ — Formuliere positiv, z. B. \"Du möchtest lieber nicht allein sein.\" oder \"Du möchtest zusammen sein.\"",
+     "Regel 2 verletzt bei „Böse Behandlung“ — Verwende ein kürzeres, einfaches Wort, z. B. \"schlechte Behandlung\".",
+     "Regel 1 verletzt bei „Du stellst deine Denkweise in Frage.“ — Ersetze \"Denkweise\" durch das einfachere Wort \"Denken\"."
+    ]
+   }
+  ]
+ },
+ "178371": {
+  "final": "Manche Menschen haben Probleme.\nSie können nicht widerstehen.\nSie können nicht Nein sagen.\nDas ist oft so.\nBesonders wenn etwas stark mit etwas anderem verbunden ist.\n\nBei Ihnen ist das so:\nSie trinken Alkohol.\nDann nehmen Sie Kokain.\nDas ist oft der Grund.\nSie können sich nicht von dem Kokain fernhalten.\n\nEs kann helfen:\nSie denken über die Gründe nach.\nSie arbeiten an den Gründen.\nDann können Sie besser entscheiden.\nDann können Sie besser widerstehen.\n\nGibt es Gründe?\nGibt es Situationen?\nDie machen es Ihnen schwer?\nDann können Sie nicht widerstehen.",
+  "final_round": 0,
+  "first_draft": "Manche Menschen haben Probleme.\nSie können nicht widerstehen.\nSie können nicht Nein sagen.\nDas ist oft so.\nBesonders wenn etwas stark mit etwas anderem verbunden ist.\n\nBei Ihnen ist das so:\nSie trinken Alkohol.\nDann nehmen Sie Kokain.\nDas ist oft der Grund.\nSie können sich nicht von dem Kokain fernhalten.\n\nEs kann helfen:\nSie denken über die Gründe nach.\nSie arbeiten an den Gründen.\nDann können Sie besser entscheiden.\nDann können Sie besser widerstehen.\n\nGibt es Gründe?\nGibt es Situationen?\nDie machen es Ihnen schwer?\nDann können Sie nicht widerstehen.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Manche Menschen haben Probleme.\nSie können nicht widerstehen.\nSie können nicht Nein sagen.\nDas ist oft so.\nBesonders wenn etwas stark mit etwas anderem verbunden ist.\n\nBei Ihnen ist das so:\nSie trinken Alkohol.\nDann nehmen Sie Kokain.\nDas ist oft der Grund.\nSie können sich nicht von dem Kokain fernhalten.\n\nEs kann helfen:\nSie denken über die Gründe nach.\nSie arbeiten an den Gründen.\nDann können Sie besser entscheiden.\nDann können Sie besser widerstehen.\n\nGibt es Gründe?\nGibt es Situationen?\nDie machen es Ihnen schwer?\nDann können Sie nicht widerstehen.",
+    "tool_critic": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "complexity": 0.940168559551239,
+      "wiener_sachtextformel": 2.805066709760826,
+      "avg_sentence_length_words": 5.352941176470588
+     }
+    },
+    "faithfulness": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "faithfulness": 0.8823529411764706
+     }
+    },
+    "rule_critic": {
+     "passed": true,
+     "violations": [],
+     "content_issues": []
+    },
+    "feedback": []
+   }
+  ]
+ },
+ "179005": {
+  "final": "Du fühlst dich vielleicht etwas verlegen. Das ist normal. Du denkst über vergangene Dinge nach. Damals hast du dich verletzt gefühlt. Oder du warst von anderen abhängig.\n\nEs braucht Zeit. Zeit, um sich an einen neuen Ort zu gewöhnen. Zeit, um Freunde zu finden.\n\nDer Prozess ist nicht einfach. Aber er macht dich stärker. Du hast dich verändert. Du bist gewachsen. Das hilft dir. Du wirst unabhängiger.",
+  "final_round": 0,
+  "first_draft": "Du fühlst dich vielleicht etwas verlegen. Das ist normal. Du denkst über vergangene Dinge nach. Damals hast du dich verletzt gefühlt. Oder du warst von anderen abhängig.\n\nEs braucht Zeit. Zeit, um sich an einen neuen Ort zu gewöhnen. Zeit, um Freunde zu finden.\n\nDer Prozess ist nicht einfach. Aber er macht dich stärker. Du hast dich verändert. Du bist gewachsen. Das hilft dir. Du wirst unabhängiger.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Du fühlst dich vielleicht etwas verlegen. Das ist normal. Du denkst über vergangene Dinge nach. Damals hast du dich verletzt gefühlt. Oder du warst von anderen abhängig.\n\nEs braucht Zeit. Zeit, um sich an einen neuen Ort zu gewöhnen. Zeit, um Freunde zu finden.\n\nDer Prozess ist nicht einfach. Aber er macht dich stärker. Du hast dich verändert. Du bist gewachsen. Das hilft dir. Du wirst unabhängiger.",
+    "tool_critic": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "complexity": 0.9433050155639648,
+      "wiener_sachtextformel": 3.087857995735608,
+      "avg_sentence_length_words": 4.785714285714286
+     }
+    },
+    "faithfulness": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "faithfulness": 0.7857142857142857
+     }
+    },
+    "rule_critic": {
+     "passed": true,
+     "violations": [],
+     "content_issues": []
+    },
+    "feedback": []
+   }
+  ]
+ },
+ "178411": {
+  "final": "Es ist normal, dass Sie wütend sind. Sie können auch frustriert sein. Denken Sie an das Wohl von Ihren Kindern. Sie können Ihre Gefühle ansehen. Sie können Ihre Gefühle gut finden. Sie können Hilfe holen. Sie können einen Mediator fragen. Sie können einen Berater fragen. Der Mediator hilft Ihnen. Der Berater hilft Ihnen. Sie können dann gut reden. Sie können Absprachen machen. Sie können Absprachen über die Kinder machen. Sie können Absprachen über Geld machen. Sie können die Bedürfnisse von Ihren Kindern sehen. Sie können Ihre Gefühle sehen. Sie können als Team zusammenarbeiten.",
+  "final_round": 0,
+  "first_draft": "Es ist normal, dass Sie wütend sind. Sie können auch frustriert sein. Denken Sie an das Wohl von Ihren Kindern. Sie können Ihre Gefühle ansehen. Sie können Ihre Gefühle gut finden. Sie können Hilfe holen. Sie können einen Mediator fragen. Sie können einen Berater fragen. Der Mediator hilft Ihnen. Der Berater hilft Ihnen. Sie können dann gut reden. Sie können Absprachen machen. Sie können Absprachen über die Kinder machen. Sie können Absprachen über Geld machen. Sie können die Bedürfnisse von Ihren Kindern sehen. Sie können Ihre Gefühle sehen. Sie können als Team zusammenarbeiten.",
+  "rounds": 0,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es ist normal, dass Sie wütend sind. Sie können auch frustriert sein. Denken Sie an das Wohl von Ihren Kindern. Sie können Ihre Gefühle ansehen. Sie können Ihre Gefühle gut finden. Sie können Hilfe holen. Sie können einen Mediator fragen. Sie können einen Berater fragen. Der Mediator hilft Ihnen. Der Berater hilft Ihnen. Sie können dann gut reden. Sie können Absprachen machen. Sie können Absprachen über die Kinder machen. Sie können Absprachen über Geld machen. Sie können die Bedürfnisse von Ihren Kindern sehen. Sie können Ihre Gefühle sehen. Sie können als Team zusammenarbeiten.",
+    "tool_critic": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "complexity": 0.9433537125587463,
+      "wiener_sachtextformel": 3.499144718532575,
+      "avg_sentence_length_words": 5.470588235294118
+     }
+    },
+    "faithfulness": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "faithfulness": 1.0
+     }
+    },
+    "rule_critic": {
+     "passed": true,
+     "violations": [],
+     "content_issues": []
+    },
+    "feedback": []
+   }
+  ]
+ },
+ "178107": {
+  "final": "Es klingt, als haben Sie viel Stress und Angst. Das war so im Irak. Immer wieder gab es Mörserangriffe. Die Angriffe waren schwer vorher zu sagen. Am Anfang waren Sie immer aufmerksam. Aber das ging nicht lange so. Sie mussten einen Weg finden. Sie mussten mit der ständigen Gefahr leben. Sie haben versucht, die Situation zu schaffen. Sie haben versucht, zu überleben. Sie haben nicht versucht, die Situation zu kontrollieren. Sagen Sie, wie es Ihnen seit dem Irak geht.",
+  "final_round": 2,
+  "first_draft": "Es klingt, als hatten Sie viel Stress und Angst. Das war so im Irak. Immer wieder gab es Angriffe. Die Angriffe waren schwer vorher zu sagen. Am Anfang waren Sie immer aufmerksam. Aber das ging nicht lange so. Sie mussten einen Weg finden. Sie mussten mit der Gefahr leben. Sie haben versucht, die Lage zu überleben. Sie haben nicht versucht, alles zu kontrollieren. Erzählen Sie bitte: Wie geht es Ihnen seit dem Irak?",
+  "rounds": 2,
+  "converged": true,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Es klingt, als hatten Sie viel Stress und Angst. Das war so im Irak. Immer wieder gab es Angriffe. Die Angriffe waren schwer vorher zu sagen. Am Anfang waren Sie immer aufmerksam. Aber das ging nicht lange so. Sie mussten einen Weg finden. Sie mussten mit der Gefahr leben. Sie haben versucht, die Lage zu überleben. Sie haben nicht versucht, alles zu kontrollieren. Erzählen Sie bitte: Wie geht es Ihnen seit dem Irak?",
+    "tool_critic": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "complexity": 0.9516008496284485,
+      "wiener_sachtextformel": 1.6307643835616443,
+      "avg_sentence_length_words": 6.636363636363637
+     }
+    },
+    "faithfulness": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "faithfulness": 0.8181818181818182
+     }
+    },
+    "rule_critic": {
+     "passed": false,
+     "violations": [
+      {
+       "rule": 1,
+       "quote": "Bombenangriffe",
+       "fix": "Verwende das einfachere Wort \"Angriffe\"."
+      },
+      {
+       "rule": 14,
+       "quote": "Sie haben nicht alles kontrollieren wollen.",
+       "fix": "Formuliere positiv, z. B. \"Sie haben versucht, das Wichtigste zu bewältigen.\""
+      }
+     ],
+     "content_issues": []
+    },
+    "feedback": [
+     "Regel 1 verletzt bei „Bombenangriffe“ — Verwende das einfachere Wort \"Angriffe\".",
+     "Regel 14 verletzt bei „Sie haben nicht alles kontrollieren wollen.“ — Formuliere positiv, z. B. \"Sie haben versucht, das Wichtigste zu bewältigen.\""
+    ]
+   },
+   {
+    "round": 1,
+    "draft": "Es klingt, als hatten Sie viel Stress und Angst. Das war so im Irak. Immer wieder gab es Angriffe. Die Angriffe waren schwer vorher zu sagen. Am Anfang waren Sie immer aufmerksam. Aber das ging nicht lange so. Sie mussten einen Weg finden. Sie mussten mit der Gefahr leben. Sie haben versucht, das Wichtigste zu bewältigen. Erzählen Sie bitte: Wie geht es Ihnen seit dem Irak?",
+    "tool_critic": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "complexity": 0.9476621747016907,
+      "wiener_sachtextformel": 1.7248836363636366,
+      "avg_sentence_length_words": 6.6
+     }
+    },
+    "faithfulness": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "faithfulness": 0.8
+     }
+    },
+    "rule_critic": {
+     "passed": false,
+     "violations": [
+      {
+       "rule": 1,
+       "quote": "Sie haben versucht, das Wichtigste zu **bewältigen**.",
+       "fix": "Ersetzen Sie „bewältigen“ durch ein einfaches Wort wie „schaffen“."
+      },
+      {
+       "rule": 2,
+       "quote": "Sie haben versucht, das Wichtigste zu **bewältigen**.",
+       "fix": "Verwenden Sie kürzere Wörter, z. B. „schaffen“ statt „bewältigen“."
+      },
+      {
+       "rule": 9,
+       "quote": "Erzählen Sie bitte: **Wie geht es Ihnen seit dem Irak?**",
+       "fix": "Trennen Sie die Aufforderung und die Frage in zwei Sätze: „Erzählen Sie bitte, wie es Ihnen seit dem Irak geht.“"
+      },
+      {
+       "rule": 11,
+       "quote": "Es klingt, als **hatten** Sie viel Stress und Angst.",
+       "fix": "Verwenden Sie Präsens: „Es klingt, als haben Sie viel Stress und Angst.“"
+      },
+      {
+       "rule": 1,
+       "quote": "Erzählen Sie **bitte**",
+       "fix": "Verwenden Sie ein einfacheres Wort wie „sagen Sie“."
+      }
+     ],
+     "content_issues": [
+      {
+       "type": "weggelassen",
+       "detail": "Das Wort „Mörserangriffe“ aus dem Original fehlt."
+      },
+      {
+       "type": "verändert",
+       "detail": "„Sie haben versucht, das Wichtigste zu bewältigen.“ weicht von „Sie haben versucht, die Situation zu überleben, anstatt sie zu kontrollieren“ ab."
+      },
+      {
+       "type": "weggelassen",
+       "detail": "Der Hinweis auf die „ständige“ Gefahr und die „unvorhersehbaren und schwer zu erkennenden“ Angriffe ist nicht vollständig erhalten."
+      }
+     ]
+    },
+    "feedback": [
+     "Regel 1 verletzt bei „Sie haben versucht, das Wichtigste zu **bewältigen**.“ — Ersetzen Sie „bewältigen“ durch ein einfaches Wort wie „schaffen“.",
+     "Regel 2 verletzt bei „Sie haben versucht, das Wichtigste zu **bewältigen**.“ — Verwenden Sie kürzere Wörter, z. B. „schaffen“ statt „bewältigen“.",
+     "Regel 9 verletzt bei „Erzählen Sie bitte: **Wie geht es Ihnen seit dem Irak?**“ — Trennen Sie die Aufforderung und die Frage in zwei Sätze: „Erzählen Sie bitte, wie es Ihnen seit dem Irak geht.“",
+     "Regel 11 verletzt bei „Es klingt, als **hatten** Sie viel Stress und Angst.“ — Verwenden Sie Präsens: „Es klingt, als haben Sie viel Stress und Angst.“",
+     "Regel 1 verletzt bei „Erzählen Sie **bitte**“ — Verwenden Sie ein einfacheres Wort wie „sagen Sie“.",
+     "Inhalt weggelassen: Das Wort „Mörserangriffe“ aus dem Original fehlt.",
+     "Inhalt verändert: „Sie haben versucht, das Wichtigste zu bewältigen.“ weicht von „Sie haben versucht, die Situation zu überleben, anstatt sie zu kontrollieren“ ab.",
+     "Inhalt weggelassen: Der Hinweis auf die „ständige“ Gefahr und die „unvorhersehbaren und schwer zu erkennenden“ Angriffe ist nicht vollständig erhalten."
+    ]
+   },
+   {
+    "round": 2,
+    "draft": "Es klingt, als haben Sie viel Stress und Angst. Das war so im Irak. Immer wieder gab es Mörserangriffe. Die Angriffe waren schwer vorher zu sagen. Am Anfang waren Sie immer aufmerksam. Aber das ging nicht lange so. Sie mussten einen Weg finden. Sie mussten mit der ständigen Gefahr leben. Sie haben versucht, die Situation zu schaffen. Sie haben versucht, zu überleben. Sie haben nicht versucht, die Situation zu kontrollieren. Sagen Sie, wie es Ihnen seit dem Irak geht.",
+    "tool_critic": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "complexity": 0.9629809856414795,
+      "wiener_sachtextformel": 2.5382649789029537,
+      "avg_sentence_length_words": 6.583333333333333
+     }
+    },
+    "faithfulness": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "faithfulness": 0.75
+     }
+    },
+    "rule_critic": {
+     "passed": true,
+     "violations": [],
+     "content_issues": []
+    },
+    "feedback": []
+   }
+  ]
+ },
+ "178361": {
+  "final": "Wenn Sie Alkohol trinken, fühlen Sie sich müde. Sie können besser aufpassen.\n\nAlkohol stört Ihren Schlaf. Alkohol macht es schwer, gut zu denken.\n\nSie können weniger Alkohol trinken. Sie können ganz auf Alkohol verzichten. Das ist gut. Das ist besonders wichtig. Sie haben am nächsten Tag wichtige Aufgaben.\n\nMöchten Sie Unterstützung? Sie können besser schlafen. Sie können sich besser fühlen. Sie können besser aufpassen.\n\nTrinken Sie Alkohol vor wichtigen Aufgaben? Gibt es Gründe dafür? Gibt es Dinge, die Sie zum Trinken bringen? Sie können andere Wege finden. Die Wege helfen Ihnen. Sie können besser schlafen. Sie können sich besser fühlen.",
+  "final_round": 3,
+  "first_draft": "Wenn Sie Alkohol trinken, fühlen Sie sich oft müde. Sie können sich nicht gut konzentrieren. Alkohol stört Ihren Schlaf. Alkohol macht es schwer, klar zu denken.\n\nSie können weniger Alkohol trinken. Sie können ganz auf Alkohol verzichten. Das ist gut. Das ist besonders wichtig. Sie haben am nächsten Tag wichtige Aufgaben.\n\nSie haben immer noch Probleme? Sie können Ihren Schlaf verbessern. Sie können sich besser fühlen.\n\nTrinken Sie Alkohol vor wichtigen Aufgaben? Gibt es Gründe dafür?",
+  "rounds": 3,
+  "converged": false,
+  "trajectory": [
+   {
+    "round": 0,
+    "draft": "Wenn Sie Alkohol trinken, fühlen Sie sich oft müde. Sie können sich nicht gut konzentrieren. Alkohol stört Ihren Schlaf. Alkohol macht es schwer, klar zu denken.\n\nSie können weniger Alkohol trinken. Sie können ganz auf Alkohol verzichten. Das ist gut. Das ist besonders wichtig. Sie haben am nächsten Tag wichtige Aufgaben.\n\nSie haben immer noch Probleme? Sie können Ihren Schlaf verbessern. Sie können sich besser fühlen.\n\nTrinken Sie Alkohol vor wichtigen Aufgaben? Gibt es Gründe dafür?",
+    "tool_critic": {
+     "passed": false,
+     "violations": [
+      "Lesbarkeitsniveau zu hoch (Wiener Sachtextformel 6.1, Ziel ≤ 5.0)."
+     ],
+     "metrics": {
+      "complexity": 0.9353878498077393,
+      "wiener_sachtextformel": 6.055157142857144,
+      "avg_sentence_length_words": 5.428571428571429
+     }
+    },
+    "faithfulness": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "faithfulness": 0.7142857142857143
+     }
+    },
+    "rule_critic": {
+     "passed": false,
+     "violations": [
+      {
+       "rule": 2,
+       "quote": "konzentrieren",
+       "fix": "Verwende ein kürzeres Wort, z. B. „aufpassen“."
+      },
+      {
+       "rule": 2,
+       "quote": "verbessern",
+       "fix": "Verwende ein kürzeres Wort, z. B. „besser schlafen“."
+      },
+      {
+       "rule": 1,
+       "quote": "klar zu denken",
+       "fix": "Ersetze durch ein einfacheres Wort, z. B. „gut denken“."
+      }
+     ],
+     "content_issues": [
+      {
+       "type": "weggelassen",
+       "detail": "Der Hinweis auf das allgemeine Wohlbefinden fehlt."
+      },
+      {
+       "type": "weggelassen",
+       "detail": "Der Hinweis auf Aufmerksamkeit/Konzentration als separate Fähigkeit fehlt."
+      },
+      {
+       "type": "weggelassen",
+       "detail": "Die Frage nach konkreten Herausforderungen oder Auslösern für das Trinken vor Aufgaben fehlt."
+      }
+     ]
+    },
+    "feedback": [
+     "Lesbarkeitsniveau zu hoch (Wiener Sachtextformel 6.1, Ziel ≤ 5.0).",
+     "Regel 2 verletzt bei „konzentrieren“ — Verwende ein kürzeres Wort, z. B. „aufpassen“.",
+     "Regel 2 verletzt bei „verbessern“ — Verwende ein kürzeres Wort, z. B. „besser schlafen“.",
+     "Regel 1 verletzt bei „klar zu denken“ — Ersetze durch ein einfacheres Wort, z. B. „gut denken“.",
+     "Inhalt weggelassen: Der Hinweis auf das allgemeine Wohlbefinden fehlt.",
+     "Inhalt weggelassen: Der Hinweis auf Aufmerksamkeit/Konzentration als separate Fähigkeit fehlt.",
+     "Inhalt weggelassen: Die Frage nach konkreten Herausforderungen oder Auslösern für das Trinken vor Aufgaben fehlt."
+    ]
+   },
+   {
+    "round": 1,
+    "draft": "Wenn Sie Alkohol trinken, fühlen Sie sich oft müde. Sie können nicht gut aufpassen. Alkohol stört Ihren Schlaf. Alkohol macht es schwer, gut zu denken.\n\nSie können weniger Alkohol trinken. Sie können ganz auf Alkohol verzichten. Das ist gut. Das ist besonders wichtig. Sie haben am nächsten Tag wichtige Aufgaben.\n\nSie haben immer noch Probleme? Sie können besser schlafen. Sie können sich besser fühlen. Sie können besser aufpassen.\n\nTrinken Sie Alkohol vor wichtigen Aufgaben? Gibt es Gründe dafür? Gibt es Dinge, die Sie zum Trinken bringen?",
+    "tool_critic": {
+     "passed": false,
+     "violations": [
+      "Lesbarkeitsniveau zu hoch (Wiener Sachtextformel 5.6, Ziel ≤ 5.0)."
+     ],
+     "metrics": {
+      "complexity": 0.9240368604660034,
+      "wiener_sachtextformel": 5.646258139534884,
+      "avg_sentence_length_words": 5.375
+     }
+    },
+    "faithfulness": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "faithfulness": 0.6875
+     }
+    },
+    "rule_critic": {
+     "passed": false,
+     "violations": [
+      {
+       "rule": 14,
+       "quote": "Sie können nicht gut aufpassen.",
+       "fix": "Formuliere positiv, z. B. „Sie können Ihre Aufmerksamkeit verbessern.“"
+      },
+      {
+       "rule": 14,
+       "quote": "Sie haben immer noch Probleme?",
+       "fix": "Formuliere positiv, z. B. „Möchten Sie Unterstützung?“"
+      },
+      {
+       "rule": 9,
+       "quote": "Wenn Sie Alkohol trinken, fühlen Sie sich oft müde.",
+       "fix": "Teile in zwei Sätze: „Wenn Sie Alkohol trinken, fühlen Sie sich müde.“"
+      },
+      {
+       "rule": 1,
+       "quote": "Sie können ganz auf Alkohol verzichten.",
+       "fix": "Verwende ein einfacheres Wort, z. B. „Sie können ganz auf Alkohol verzichten.“ → „Sie können ganz auf Alkohol verzichten.“ (alternativ: „Sie können ganz auf Alkohol verzichten.“ bleibt, weil „verzichten“ ist komplex; besser: „Sie können ganz auf Alkohol verzichten.“ → „Sie können ganz auf Alkohol verzichten.“)"
+      }
+     ],
+     "content_issues": []
+    },
+    "feedback": [
+     "Lesbarkeitsniveau zu hoch (Wiener Sachtextformel 5.6, Ziel ≤ 5.0).",
+     "Regel 14 verletzt bei „Sie können nicht gut aufpassen.“ — Formuliere positiv, z. B. „Sie können Ihre Aufmerksamkeit verbessern.“",
+     "Regel 14 verletzt bei „Sie haben immer noch Probleme?“ — Formuliere positiv, z. B. „Möchten Sie Unterstützung?“",
+     "Regel 9 verletzt bei „Wenn Sie Alkohol trinken, fühlen Sie sich oft müde.“ — Teile in zwei Sätze: „Wenn Sie Alkohol trinken, fühlen Sie sich müde.“",
+     "Regel 1 verletzt bei „Sie können ganz auf Alkohol verzichten.“ — Verwende ein einfacheres Wort, z. B. „Sie können ganz auf Alkohol verzichten.“ → „Sie können ganz auf Alkohol verzichten.“ (alternativ: „Sie können ganz auf Alkohol verzichten.“ bleibt, weil „verzichten“ ist komplex; besser: „Sie können ganz auf Alkohol verzichten.“ → „Sie können ganz auf Alkohol verzichten.“)"
+    ]
+   },
+   {
+    "round": 2,
+    "draft": "Wenn Sie Alkohol trinken, fühlen Sie sich müde. Sie können Ihre Aufmerksamkeit verbessern.\n\nAlkohol stört Ihren Schlaf. Alkohol macht es schwer, gut zu denken.\n\nSie können weniger Alkohol trinken. Sie können ganz auf Alkohol verzichten. Das ist gut. Das ist besonders wichtig. Sie haben am nächsten Tag wichtige Aufgaben.\n\nMöchten Sie Unterstützung? Sie können besser schlafen. Sie können sich besser fühlen. Sie können besser aufpassen.\n\nTrinken Sie Alkohol vor wichtigen Aufgaben? Gibt es Gründe dafür? Gibt es Dinge, die Sie zum Trinken bringen?",
+    "tool_critic": {
+     "passed": false,
+     "violations": [
+      "Lesbarkeitsniveau zu hoch (Wiener Sachtextformel 6.5, Ziel ≤ 5.0)."
+     ],
+     "metrics": {
+      "complexity": 0.9323850870132446,
+      "wiener_sachtextformel": 6.521386144578312,
+      "avg_sentence_length_words": 5.1875
+     }
+    },
+    "faithfulness": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "faithfulness": 0.6875
+     }
+    },
+    "rule_critic": {
+     "passed": false,
+     "violations": [
+      {
+       "rule": 2,
+       "quote": "Sie können Ihre Aufmerksamkeit verbessern.",
+       "fix": "Verwende ein kürzeres Wort, z. B. „Sie können besser aufpassen.“"
+      },
+      {
+       "rule": 1,
+       "quote": "Sie können Ihre Aufmerksamkeit verbessern.",
+       "fix": "Ersetze das Wort „Aufmerksamkeit“ durch ein einfacheres Wort wie „Aufpassen“."
+      }
+     ],
+     "content_issues": [
+      {
+       "type": "weggelassen",
+       "detail": "Der Text erwähnt nicht, dass Alkohol den Schlafzyklus stört und die kognitiven Fähigkeiten beeinträchtigt. Er nennt auch nicht, dass man andere Möglichkeiten zur Verbesserung der Schlafqualität und des Wohlbefindens prüfen sollte."
+      }
+     ]
+    },
+    "feedback": [
+     "Lesbarkeitsniveau zu hoch (Wiener Sachtextformel 6.5, Ziel ≤ 5.0).",
+     "Regel 2 verletzt bei „Sie können Ihre Aufmerksamkeit verbessern.“ — Verwende ein kürzeres Wort, z. B. „Sie können besser aufpassen.“",
+     "Regel 1 verletzt bei „Sie können Ihre Aufmerksamkeit verbessern.“ — Ersetze das Wort „Aufmerksamkeit“ durch ein einfacheres Wort wie „Aufpassen“.",
+     "Inhalt weggelassen: Der Text erwähnt nicht, dass Alkohol den Schlafzyklus stört und die kognitiven Fähigkeiten beeinträchtigt. Er nennt auch nicht, dass man andere Möglichkeiten zur Verbesserung der Schlafqualität und des Wohlbefindens prüfen sollte."
+    ]
+   },
+   {
+    "round": 3,
+    "draft": "Wenn Sie Alkohol trinken, fühlen Sie sich müde. Sie können besser aufpassen.\n\nAlkohol stört Ihren Schlaf. Alkohol macht es schwer, gut zu denken.\n\nSie können weniger Alkohol trinken. Sie können ganz auf Alkohol verzichten. Das ist gut. Das ist besonders wichtig. Sie haben am nächsten Tag wichtige Aufgaben.\n\nMöchten Sie Unterstützung? Sie können besser schlafen. Sie können sich besser fühlen. Sie können besser aufpassen.\n\nTrinken Sie Alkohol vor wichtigen Aufgaben? Gibt es Gründe dafür? Gibt es Dinge, die Sie zum Trinken bringen? Sie können andere Wege finden. Die Wege helfen Ihnen. Sie können besser schlafen. Sie können sich besser fühlen.",
+    "tool_critic": {
+     "passed": false,
+     "violations": [
+      "Lesbarkeitsniveau zu hoch (Wiener Sachtextformel 5.2, Ziel ≤ 5.0)."
+     ],
+     "metrics": {
+      "complexity": 0.9335355162620544,
+      "wiener_sachtextformel": 5.2166000000000015,
+      "avg_sentence_length_words": 5.0
+     }
+    },
+    "faithfulness": {
+     "passed": true,
+     "violations": [],
+     "metrics": {
+      "faithfulness": 0.7
+     }
+    },
+    "rule_critic": {
+     "passed": false,
+     "violations": [
+      {
+       "rule": 2,
+       "quote": "Unterstützung",
+       "fix": "Verwende das kürzere Wort \"Hilfe\""
+      },
+      {
+       "rule": 5,
+       "quote": "Möchten Sie Unterstützung?",
+       "fix": "Formuliere aktiv, z.B. \"Möchten Sie Hilfe?\""
+      },
+      {
+       "rule": 1,
+       "quote": "Unterstützung",
+       "fix": "Ersetze durch das einfachere Wort \"Hilfe\""
+      }
+     ],
+     "content_issues": []
+    },
+    "feedback": [
+     "Lesbarkeitsniveau zu hoch (Wiener Sachtextformel 5.2, Ziel ≤ 5.0).",
+     "Regel 2 verletzt bei „Unterstützung“ — Verwende das kürzere Wort \"Hilfe\"",
+     "Regel 5 verletzt bei „Möchten Sie Unterstützung?“ — Formuliere aktiv, z.B. \"Möchten Sie Hilfe?\"",
+     "Regel 1 verletzt bei „Unterstützung“ — Ersetze durch das einfachere Wort \"Hilfe\""
+    ]
+   }
+  ]
+ }
+}

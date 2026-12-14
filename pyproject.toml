@@ -1,0 +1,47 @@
+[tool.poetry]
+name = "simplify-eval"
+version = "0.1.0"
+description = "LLM Evaluation Framework for German Einfache Sprache Simplification (DEtect Extension)"
+authors = ["Anonymous <anon@example.org>"]
+license = "MIT"
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.11"
+
+# Core data
+pandas = "^2.1"
+numpy = ">=1.24,<2.0"
+
+# LLM calls (mirrors llm-api pattern)
+langchain-openai = "^0.1"
+openai = "^1.0"
+python-dotenv = "^1.0"
+
+# NLI / embeddings
+transformers = ">=4.53,<5"
+torch = "^2.2"
+sentence-transformers = "^2.7"
+huggingface-hub = ">=0.30"
+
+# Text metrics
+textstat = "^0.7"
+bert-score = "^0.3"
+nltk = "^3.8"
+
+# Reporting
+matplotlib = "^3.8"
+tabulate = "^0.9"
+tqdm = "^4.66"
+scipy = "^1.12"
+krippendorff = "^0.8.2"
+wordfreq = "^3.1.1"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.0"
+black = "^24.0"
+isort = "^5.12"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

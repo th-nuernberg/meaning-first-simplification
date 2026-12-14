@@ -1,0 +1,402 @@
+{
+ "13842": {
+  "winner": "a",
+  "a_first": true
+ },
+ "14814": {
+  "winner": "b",
+  "a_first": false
+ },
+ "14316": {
+  "winner": "a",
+  "a_first": false
+ },
+ "14264": {
+  "winner": "a",
+  "a_first": false
+ },
+ "14360": {
+  "winner": "b",
+  "a_first": false
+ },
+ "14804": {
+  "winner": "a",
+  "a_first": true
+ },
+ "13732": {
+  "winner": "b",
+  "a_first": false
+ },
+ "13570": {
+  "winner": "a",
+  "a_first": true
+ },
+ "14308": {
+  "winner": "b",
+  "a_first": false
+ },
+ "13712": {
+  "winner": "b",
+  "a_first": true
+ },
+ "13970": {
+  "winner": "b",
+  "a_first": false
+ },
+ "15030": {
+  "winner": "b",
+  "a_first": true
+ },
+ "13844": {
+  "winner": "a",
+  "a_first": true
+ },
+ "14426": {
+  "winner": "a",
+  "a_first": false
+ },
+ "15118": {
+  "winner": "b",
+  "a_first": true
+ },
+ "14870": {
+  "winner": "b",
+  "a_first": true
+ },
+ "15166": {
+  "winner": "a",
+  "a_first": false
+ },
+ "178391": {
+  "winner": "b",
+  "a_first": true
+ },
+ "178301": {
+  "winner": "a",
+  "a_first": false
+ },
+ "178159": {
+  "winner": "b",
+  "a_first": true
+ },
+ "178465": {
+  "winner": "a",
+  "a_first": true
+ },
+ "178999": {
+  "winner": "b",
+  "a_first": true
+ },
+ "179155": {
+  "winner": "a",
+  "a_first": false
+ },
+ "179091": {
+  "winner": "b",
+  "a_first": false
+ },
+ "180223": {
+  "winner": "a",
+  "a_first": false
+ },
+ "15182": {
+  "winner": "a",
+  "a_first": false
+ },
+ "179013": {
+  "winner": "b",
+  "a_first": true
+ },
+ "177477": {
+  "winner": "a",
+  "a_first": true
+ },
+ "179923": {
+  "winner": "a",
+  "a_first": true
+ },
+ "180235": {
+  "winner": "b",
+  "a_first": false
+ },
+ "180025": {
+  "winner": "b",
+  "a_first": true
+ },
+ "179941": {
+  "winner": "a",
+  "a_first": false
+ },
+ "181365": {
+  "winner": "b",
+  "a_first": false
+ },
+ "180631": {
+  "winner": "a",
+  "a_first": true
+ },
+ "181307": {
+  "winner": "a",
+  "a_first": true
+ },
+ "181363": {
+  "winner": "a",
+  "a_first": true
+ },
+ "182251": {
+  "winner": "a",
+  "a_first": false
+ },
+ "181983": {
+  "winner": "a",
+  "a_first": true
+ },
+ "181441": {
+  "winner": "a",
+  "a_first": true
+ },
+ "181871": {
+  "winner": "a",
+  "a_first": true
+ },
+ "182401": {
+  "winner": "b",
+  "a_first": false
+ },
+ "181551": {
+  "winner": "a",
+  "a_first": true
+ },
+ "182889": {
+  "winner": "a",
+  "a_first": true
+ },
+ "183929": {
+  "winner": "a",
+  "a_first": true
+ },
+ "183825": {
+  "winner": "b",
+  "a_first": false
+ },
+ "181513": {
+  "winner": "a",
+  "a_first": true
+ },
+ "182149": {
+  "winner": "b",
+  "a_first": false
+ },
+ "183085": {
+  "winner": "a",
+  "a_first": false
+ },
+ "184615": {
+  "winner": "a",
+  "a_first": true
+ },
+ "183515": {
+  "winner": "b",
+  "a_first": false
+ },
+ "184161": {
+  "winner": "b",
+  "a_first": false
+ },
+ "185381": {
+  "winner": "b",
+  "a_first": true
+ },
+ "184191": {
+  "winner": "b",
+  "a_first": false
+ },
+ "185323": {
+  "winner": "b",
+  "a_first": false
+ },
+ "184587": {
+  "winner": "b",
+  "a_first": false
+ },
+ "185107": {
+  "winner": "b",
+  "a_first": false
+ },
+ "185715": {
+  "winner": "a",
+  "a_first": true
+ },
+ "184365": {
+  "winner": "b",
+  "a_first": false
+ },
+ "185689": {
+  "winner": "a",
+  "a_first": false
+ },
+ "187541": {
+  "winner": "a",
+  "a_first": true
+ },
+ "187597": {
+  "winner": "a",
+  "a_first": true
+ },
+ "187273": {
+  "winner": "b",
+  "a_first": false
+ },
+ "186291": {
+  "winner": "b",
+  "a_first": false
+ },
+ "187697": {
+  "winner": "b",
+  "a_first": false
+ },
+ "187861": {
+  "winner": "a",
+  "a_first": false
+ },
+ "187765": {
+  "winner": "b",
+  "a_first": true
+ },
+ "186007": {
+  "winner": "b",
+  "a_first": true
+ },
+ "187727": {
+  "winner": "b",
+  "a_first": true
+ },
+ "185847": {
+  "winner": "b",
+  "a_first": true
+ },
+ "189679": {
+  "winner": "a",
+  "a_first": true
+ },
+ "187923": {
+  "winner": "a",
+  "a_first": true
+ },
+ "188359": {
+  "winner": "a",
+  "a_first": true
+ },
+ "188135": {
+  "winner": "b",
+  "a_first": true
+ },
+ "188145": {
+  "winner": "a",
+  "a_first": true
+ },
+ "189601": {
+  "winner": "a",
+  "a_first": true
+ },
+ "189009": {
+  "winner": "a",
+  "a_first": false
+ },
+ "190049": {
+  "winner": "a",
+  "a_first": false
+ },
+ "190563": {
+  "winner": "a",
+  "a_first": false
+ },
+ "190327": {
+  "winner": "b",
+  "a_first": false
+ },
+ "190145": {
+  "winner": "a",
+  "a_first": true
+ },
+ "188025": {
+  "winner": "a",
+  "a_first": false
+ },
+ "189845": {
+  "winner": "b",
+  "a_first": false
+ },
+ "190103": {
+  "winner": "b",
+  "a_first": false
+ },
+ "190605": {
+  "winner": "b",
+  "a_first": true
+ },
+ "190831": {
+  "winner": "b",
+  "a_first": true
+ },
+ "190675": {
+  "winner": "b",
+  "a_first": false
+ },
+ "191861": {
+  "winner": "b",
+  "a_first": true
+ },
+ "190805": {
+  "winner": "a",
+  "a_first": true
+ },
+ "190365": {
+  "winner": "a",
+  "a_first": false
+ },
+ "190695": {
+  "winner": "a",
+  "a_first": false
+ },
+ "192991": {
+  "winner": "a",
+  "a_first": false
+ },
+ "191305": {
+  "winner": "b",
+  "a_first": false
+ },
+ "192425": {
+  "winner": "b",
+  "a_first": false
+ },
+ "191077": {
+  "winner": "a",
+  "a_first": true
+ },
+ "193595": {
+  "winner": "b",
+  "a_first": true
+ },
+ "193207": {
+  "winner": "b",
+  "a_first": false
+ },
+ "193099": {
+  "winner": "a",
+  "a_first": false
+ },
+ "193387": {
+  "winner": "a",
+  "a_first": true
+ },
+ "193043": {
+  "winner": "b",
+  "a_first": true
+ },
+ "193629": {
+  "winner": "a",
+  "a_first": false
+ }
+}
